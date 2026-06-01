@@ -43,5 +43,763 @@
     },
     "date": "2025-09-01",
     "imgSrc": "/images/car4.png"
+  },
+  {
+    "id": "niz-conference-2024",
+    "date": "2024-12-24",
+    "coverImage": "/images/news/niz-conference/cover.png",
+    "images": [
+      "/images/news/niz-conference/cover.png",
+      "/images/news/niz-conference/01.png",
+      "/images/news/niz-conference/02.png",
+      "/images/news/niz-conference/03.png",
+      "/images/news/niz-conference/04.png"
+    ],
+    "title": {
+      "ru": "Участие студентов и ППС БММИ в научно-практической конференции по НИЗ",
+      "en": "Participation of BMMI Students and Faculty in a Scientific and Practical Conference on NCDs",
+      "kg": "БММИ студенттеринин жана окутуучуларынын жугуштуу эмес оорулар боюнча илимий-практикалык конференцияга катышуусу"
+    },
+    "excerpt": {
+      "ru": "24 декабря 2024 года студенты и ППС БММИ приняли участие в научно-практической конференции, посвящённой проблемам и путям снижения заболеваемости неинфекционными заболеваниями.",
+      "en": "On December 24, 2024, BMMI students and faculty took part in a scientific and practical conference dedicated to the prevention and reduction of noncommunicable diseases.",
+      "kg": "2024-жылдын 24-декабрында БММИ студенттери жана окутуучулары жугуштуу эмес оорулардын алдын алуу жана азайтуу маселелерине арналган илимий-практикалык конференцияга катышты."
+    },
+    "content": {
+      "ru": [
+        "24 декабря 2024 года в городе Бишкек ППС кафедры приняли активное участие в организации и проведении научно-практической конференции для студентов на тему «Проблемы и пути снижения заболеваемости НИЗ в современных условиях».",
+        "Участники конференции обсудили вопросы распространённости неинфекционных заболеваний, пропаганды здорового образа жизни среди населения страны, вредные привычки и зависимость от вредного поведения, а также альтернативные решения по улучшению образа жизни и снижению заболеваемости НИЗ.",
+        "В рамках конференции были представлены доклады по актуальным темам. Ректор БММИ, д.м.н., профессор А.Э. Самигуллина выступила с докладом «Результаты исследования по оценке образа жизни студентов в КР».",
+        "К.м.н., доцент Н.Э. Джанузакова представила доклад на тему «Эпидемиология неинфекционных заболеваний». Зав. кафедрой медицинской психологии, психиатрии и психотерапии КРСУ им. Б.Н. Ельцина, к.м.н., доцент Л.Ю. Пантелеева выступила с докладом «Эпидемия несуицидальных самоповреждений у подростков и молодых людей: причины и подходы к терапии».",
+        "Заместитель председателя ОЮЛ «Национальная ассоциация по снижению вреда факторов риска для здоровья человека — Денсаулык» Гинтаутас-Юозас Кентра из Казахстана выступил с докладом «Концепция снижения вреда: основные понятия и подходы. Международный опыт».",
+        "Кроме того, в рамках конференции был проведён конкурс среди студентов БММИ «Лучшее эссе на тему НИЗ». Победители конкурса были награждены: три студента заняли призовые места, ещё два участника получили утешительные призы.",
+        "По итогам конкурса комиссия отобрала лучшие эссе по темам бронхиальной астмы, психического здоровья и ХОБЛ.",
+        "1 место заняла работа студента 9 семестра Абхилаша Редди / Abhilash Reedy на тему «The silent epidemic; unveiling the hardest-ever resonance of cardiovascular disease» — 97 баллов.",
+        "2 место заняла работа студента 8 семестра Эйнштейна Рамачандрана / Einstein Ramachandran на тему «Depression — a growing entity within yourself» — 91 балл.",
+        "3 место заняла работа студента 9 семестра Сагара Шармы / Sagar Sharma на тему «Stroke — the silent killer» — 85 баллов. Двум студентам были вручены утешительные призы за активное участие и энтузиазм."
+      ],
+      "en": [
+        "On December 24, 2024, in Bishkek, faculty members of the department actively participated in organizing and conducting a scientific and practical conference for students on the topic “Problems and Ways to Reduce the Incidence of Noncommunicable Diseases in Modern Conditions.”",
+        "The participants discussed the prevalence of noncommunicable diseases, promotion of a healthy lifestyle among the population, harmful habits and dependence on harmful behavior, as well as alternative solutions for improving lifestyle and reducing the incidence of NCDs.",
+        "Several presentations on relevant topics were delivered during the conference. Rector of BMMI, Doctor of Medical Sciences, Professor A.E. Samigullina presented a report titled “Results of a Study Assessing the Lifestyle of Students in the Kyrgyz Republic.”",
+        "Candidate of Medical Sciences, Associate Professor N.E. Dzhanuzakova presented a report on “Epidemiology of Noncommunicable Diseases.” L.Yu. Panteleeva, Head of the Department of Medical Psychology, Psychiatry and Psychotherapy at the Kyrgyz-Russian Slavic University named after B.N. Yeltsin, Candidate of Medical Sciences and Associate Professor, delivered a report titled “The Epidemic of Non-Suicidal Self-Injury among Adolescents and Young People: Causes and Approaches to Therapy.”",
+        "Gintautas-Juozas Kentra, Deputy Chairman of the Association of Legal Entities “National Association for Harm Reduction of Health Risk Factors — Densaulyk” from Kazakhstan, presented a report titled “The Concept of Harm Reduction: Basic Concepts and Approaches. International Experience.”",
+        "In addition, a student essay competition titled “Best Essay on NCDs” was held as part of the conference. The winners were awarded: three students received prize places and two participants received consolation prizes.",
+        "Based on the results of the competition, the committee selected the best essays on bronchial asthma, mental health, and COPD.",
+        "1st place was awarded to the work of 9th-semester student Abhilash Reedy on the topic “The silent epidemic; unveiling the hardest-ever resonance of cardiovascular disease” — 97 points.",
+        "2nd place was awarded to the work of 8th-semester student Einstein Ramachandran on the topic “Depression — a growing entity within yourself” — 91 points.",
+        "3rd place was awarded to the work of 9th-semester student Sagar Sharma on the topic “Stroke — the silent killer” — 85 points. Two students received consolation prizes for active participation and enthusiasm."
+      ],
+      "kg": [
+        "2024-жылдын 24-декабрында Бишкек шаарында кафедранын профессордук-окутуучулук курамы студенттер үчүн «Азыркы шарттарда жугуштуу эмес оорулардын деңгээлин төмөндөтүүнүн көйгөйлөрү жана жолдору» темасындагы илимий-практикалык конференцияны уюштурууга жана өткөрүүгө активдүү катышты.",
+        "Конференциянын катышуучулары жугуштуу эмес оорулардын жайылышы, өлкө калкы арасында сергек жашоо образын жайылтуу, зыяндуу адаттар жана зыяндуу жүрүм-турумга көз карандылык, ошондой эле жашоо образын жакшыртуу жана ЖЭО деңгээлин төмөндөтүү боюнча альтернативдүү чечимдерди талкуулашты.",
+        "Конференциянын алкагында актуалдуу темалар боюнча бир катар баяндамалар жасалды. БММИнин ректору, медицина илимдеринин доктору, профессор А.Э. Самигуллина «Кыргыз Республикасында студенттердин жашоо образын баалоо боюнча изилдөөнүн жыйынтыктары» темасында баяндама жасады.",
+        "Медицина илимдеринин кандидаты, доцент Н.Э. Джанузакова «Жугуштуу эмес оорулардын эпидемиологиясы» темасында баяндама жасады. Б.Н. Ельцин атындагы КРСУнун медициналык психология, психиатрия жана психотерапия кафедрасынын башчысы, медицина илимдеринин кандидаты, доцент Л.Ю. Пантелеева «Өспүрүмдөр жана жаштар арасындагы суициддик эмес өзүнө зыян келтирүү эпидемиясы: себептери жана терапиялык ыкмалар» темасында баяндама жасады.",
+        "Казакстандан келген «Денсаулык» — адамдын ден соолугу үчүн коркунуч факторлорунун зыянын азайтуу боюнча улуттук ассоциациясынын төрагасынын орун басары Гинтаутас-Юозас Кентра «Зыянды азайтуу концепциясы: негизги түшүнүктөр жана ыкмалар. Эл аралык тажрыйба» темасында баяндама жасады.",
+        "Мындан тышкары, конференциянын алкагында БММИ студенттеринин арасында «ЖЭО темасындагы эң мыкты эссе» конкурсу өткөрүлдү. Конкурстун жеңүүчүлөрү сыйланышты: үч студент байгелүү орундарды алды, дагы эки катышуучуга активдүү катышканы үчүн кызыктыруучу сыйлыктар тапшырылды.",
+        "Конкурстун жыйынтыгы боюнча комиссия бронхиалдык астма, психикалык ден соолук жана ӨСОА темалары боюнча эң мыкты эсселерди тандап алды.",
+        "1-орунду 9-семестрдин студенти Абхилаш Редди / Abhilash Reedy «The silent epidemic; unveiling the hardest-ever resonance of cardiovascular disease» темасындагы иши менен ээледи — 97 балл.",
+        "2-орунду 8-семестрдин студенти Эйнштейн Рамачандран / Einstein Ramachandran «Depression — a growing entity within yourself» темасындагы иши менен ээледи — 91 балл.",
+        "3-орунду 9-семестрдин студенти Сагар Шарма / Sagar Sharma «Stroke — the silent killer» темасындагы иши менен ээледи — 85 балл. Эки студентке активдүү катышуусу жана демилгелүүлүгү үчүн кызыктыруучу сыйлыктар тапшырылды."
+      ]
+    }
+  },
+  {
+    "id": "eurasian-menopause-and-andropause-congress-2025",
+    "date": "2025-09-26",
+    "coverImage": "/images/news/eurasian-menopause-and-andropause-congress-2025/cover.png",
+    "images": [
+      "/images/news/eurasian-menopause-and-andropause-congress-2025/cover.png",
+      "/images/news/eurasian-menopause-and-andropause-congress-2025/01.png",
+      "/images/news/eurasian-menopause-and-andropause-congress-2025/02.png",
+      "/images/news/eurasian-menopause-and-andropause-congress-2025/03.png"
+    ],
+    "title": {
+      "ru": "II Евразийский конгресс по менопаузе и андропаузе",
+      "en": "II Eurasian Congress on Menopause and Andropause",
+      "kg": "Менопауза жана андропауза боюнча II Евразиялык конгресс"
+    },
+    "excerpt": {
+      "ru": "Заведующий кафедрой клинических дисциплин БММИ А.А. Аскеров представил доклад на II Евразийском конгрессе по менопаузе и андропаузе в Алматы.",
+      "en": "A.A. Askerov, Head of the Department of Clinical Disciplines at BMMI, presented a report at the II Eurasian Congress on Menopause and Andropause in Almaty.",
+      "kg": "БММИнин клиникалык дисциплиналар кафедрасынын башчысы А.А. Аскеров Алматы шаарында өткөн менопауза жана андропауза боюнча II Евразиялык конгрессте баяндама жасады."
+    },
+    "content": {
+      "ru": [
+        "26–27 сентября 2025 года в Алматы, в отеле «Достук», прошёл II Евразийский конгресс по менопаузе и андропаузе.",
+        "На конгрессе д.м.н., заведующий кафедрой клинических дисциплин БММИ Аскеров А.А. представил доклад на тему «Ведение женщин с недержанием мочи в перименопаузальном периоде».",
+        "В рамках конгресса обсуждались исследования, направленные на выявление эффективных методов поддержания здоровья и качества жизни пациентов в период менопаузы и андропаузы.",
+        "Учёные и специалисты обсудили последние научные достижения в области гормональной терапии, нутрициологии, физической активности и психологической поддержки.",
+        "Мероприятие также стало площадкой для обмена опытом между врачами разных специальностей и способствовало развитию комплексного подхода к лечению климактерического синдрома."
+      ],
+      "en": [
+        "On September 26–27, 2025, the II Eurasian Congress on Menopause and Andropause was held in Almaty at the Dostuk Hotel.",
+        "At the congress, A.A. Askerov, Doctor of Medical Sciences and Head of the Department of Clinical Disciplines at BMMI, presented a report titled “Management of Women with Urinary Incontinence in the Perimenopausal Period.”",
+        "The congress focused on research aimed at identifying effective methods for maintaining health and quality of life during menopause and andropause.",
+        "Researchers and specialists discussed the latest scientific achievements in hormone therapy, nutrition, physical activity, and psychological support.",
+        "The event also provided a platform for exchanging experience among physicians of different specialties and contributed to the development of a comprehensive approach to treating climacteric syndrome."
+      ],
+      "kg": [
+        "2025-жылдын 26–27-сентябрында Алматы шаарындагы «Достук» мейманканасында менопауза жана андропауза боюнча II Евразиялык конгресс өттү.",
+        "Конгрессте медицина илимдеринин доктору, БММИнин клиникалык дисциплиналар кафедрасынын башчысы А.А. Аскеров «Перименопаузалык мезгилде заара кармай албоосу бар аялдарды алып баруу» темасында баяндама жасады.",
+        "Конгресстин алкагында менопауза жана андропауза мезгилинде бейтаптардын ден соолугун жана жашоо сапатын сактоонун натыйжалуу ыкмаларын аныктоого багытталган изилдөөлөр талкууланды.",
+        "Окумуштуулар жана адистер гормоналдык терапия, нутрициология, физикалык активдүүлүк жана психологиялык колдоо жаатындагы акыркы илимий жетишкендиктерди талкуулашты.",
+        "Иш-чара ар кандай адистиктеги дарыгерлердин тажрыйба алмашуусуна шарт түзүп, климактериялык синдромду дарылоого комплекстүү мамилени өнүктүрүүгө өбөлгө болду."
+      ]
+    }
+  },
+  {
+    "id": "umut-health-day-2025",
+    "date": "2025-04-07",
+    "coverImage": "/images/news/umut-health-day-2025/cover.png",
+    "images": [
+      "/images/news/umut-health-day-2025/cover.png",
+      "/images/news/umut-health-day-2025/01.png",
+      "/images/news/umut-health-day-2025/02.png",
+      "/images/news/umut-health-day-2025/03.png",
+      "/images/news/umut-health-day-2025/04.png",
+      "/images/news/umut-health-day-2025/05.png",
+      "/images/news/umut-health-day-2025/06.png",
+      "/images/news/umut-health-day-2025/07.png",
+      "/images/news/umut-health-day-2025/08.png",
+      "/images/news/umut-health-day-2025/09.png"
+    ],
+    "title": {
+      "ru": "Благотворительная акция БММИ в учреждении «УМУТ УЙУ» ко Всемирному дню здоровья",
+      "en": "BMMI Charity Event at UMUT UIU Dedicated to World Health Day",
+      "kg": "Бүткүл дүйнөлүк ден соолук күнүнө карата БММИнин «УМУТ УЙУ» мекемесиндеги кайрымдуулук акциясы"
+    },
+    "excerpt": {
+      "ru": "7 апреля 2025 года БММИ провёл благотворительную акцию в Бишкекском социально-стационарном учреждении для пожилых и лиц с инвалидностью «УМУТ УЙУ».",
+      "en": "On April 7, 2025, BMMI held a charity event at the Bishkek social residential institution for elderly people and persons with disabilities, UMUT UIU.",
+      "kg": "2025-жылдын 7-апрелинде БММИ Бишкек шаарындагы карыялар жана майыптыгы бар адамдар үчүн «УМУТ УЙУ» социалдык-стационардык мекемесинде кайрымдуулук акциясын өткөрдү."
+    },
+    "content": {
+      "ru": [
+        "7 апреля 2025 года Бишкекский международный медицинский институт провёл благотворительную акцию в муниципальном социальном учреждении для пожилых и лиц с инвалидностью города Бишкек «УМУТ УЙУ», посвящённую Всемирному дню здоровья.",
+        "В рамках акции преподаватели и студенты института оказали медицинскую помощь пожилым людям и лицам с инвалидностью, проживающим в данном учреждении.",
+        "Во время мероприятия были проведены электрокардиографические исследования, измерение уровня глюкозы в крови, измерение артериального давления, а также консультации врачей-терапевтов по вопросам здоровья.",
+        "Цель акции — не только оказание медицинской помощи, но и повышение осведомлённости о важности заботы о здоровье пожилых людей, а также укрепление связей между молодым и старшим поколениями.",
+        "Ректор БММИ Альфия Самигуллина отметила: «Мы считаем своим долгом поддерживать тех, кто нуждается в помощи и заботе. Эта акция — наш вклад в улучшение здоровья и качества жизни пожилых людей».",
+        "БММИ планирует и в дальнейшем проводить подобные мероприятия, направленные на поддержку социально уязвимых групп населения."
+      ],
+      "en": [
+        "On April 7, 2025, Bishkek International Medical Institute held a charity event at the municipal social residential institution for elderly people and persons with disabilities in Bishkek, UMUT UIU, dedicated to World Health Day.",
+        "As part of the event, faculty members and students of the institute provided medical assistance to elderly people and persons with disabilities living in the institution.",
+        "During the event, electrocardiographic examinations, blood glucose testing, blood pressure measurements, and consultations with general practitioners were carried out.",
+        "The purpose of the event was not only to provide medical assistance, but also to raise awareness about the importance of caring for the health of elderly people and strengthening ties between younger and older generations.",
+        "BMMI Rector Alfiya Samigullina noted: “We consider it our duty to support those who need help and care. This event is our contribution to improving the health and quality of life of elderly people.”",
+        "BMMI plans to continue holding similar events aimed at supporting socially vulnerable groups."
+      ],
+      "kg": [
+        "2025-жылдын 7-апрелинде Бишкек эл аралык медициналык институту Бүткүл дүйнөлүк ден соолук күнүнө карата Бишкек шаарындагы карыялар жана майыптыгы бар адамдар үчүн «УМУТ УЙУ» муниципалдык социалдык-стационардык мекемесинде кайрымдуулук акциясын өткөрдү.",
+        "Акциянын алкагында институттун окутуучулары жана студенттери аталган мекемеде жашаган карыяларга жана майыптыгы бар адамдарга медициналык жардам көрсөтүштү.",
+        "Иш-чаранын жүрүшүндө электрокардиографиялык изилдөөлөр, кандагы глюкозанын деңгээлин өлчөө, кан басымын өлчөө жана терапевт дарыгерлердин консультациялары өткөрүлдү.",
+        "Акциянын максаты — медициналык жардам көрсөтүү гана эмес, ошондой эле карыялардын ден соолугуна кам көрүүнүн маанилүүлүгү тууралуу маалымдуулукту жогорулатуу жана жаш муун менен улуу муундун ортосундагы байланышты бекемдөө.",
+        "БММИнин ректору Альфия Самигуллина: «Биз жардамга жана камкордукка муктаж адамдарды колдоону өз милдетибиз деп эсептейбиз. Бул акция — карыялардын ден соолугун жана жашоо сапатын жакшыртууга кошкон салымыбыз», — деп белгиледи.",
+        "БММИ мындан ары да социалдык жактан аялуу топторду колдоого багытталган ушундай иш-чараларды өткөрүүнү пландаштырууда."
+      ]
+    }
+  },
+  {
+    "id": "ufa-conference-2025",
+    "date": "2025-02-25",
+    "coverImage": "/images/news/ufa-conference-2025/cover.png",
+    "images": [
+      "/images/news/ufa-conference-2025/cover.png",
+      "/images/news/ufa-conference-2025/01.png",
+      "/images/news/ufa-conference-2025/02.png",
+      "/images/news/ufa-conference-2025/03.png"
+    ],
+    "title": {
+      "ru": "Участие преподавателя БММИ в международной научно-практической конференции в Уфе",
+      "en": "BMMI Faculty Member Participated in an International Scientific and Practical Conference in Ufa",
+      "kg": "БММИ окутуучусунун Уфа шаарындагы эл аралык илимий-практикалык конференцияга катышуусу"
+    },
+    "excerpt": {
+      "ru": "25 февраля 2025 года доцент кафедры общеобразовательных и медицинских дисциплин Н.А. Осмоналиева приняла участие в международной конференции в Уфе.",
+      "en": "On February 25, 2025, N.A. Osmonalieva, Associate Professor of the Department of General Education and Medical Disciplines, participated in an international conference in Ufa.",
+      "kg": "2025-жылдын 25-февралында жалпы билим берүү жана медициналык дисциплиналар кафедрасынын доценти Н.А. Осмоналиева Уфа шаарындагы эл аралык конференцияга катышты."
+    },
+    "content": {
+      "ru": [
+        "25 февраля 2025 года к.м.н., доцент кафедры общеобразовательных и медицинских дисциплин Осмоналиева Н.А. приняла участие в Международной научно-практической конференции «Инновационные научные исследования, теория, методология, тенденции развития» в городе Уфа.",
+        "В рамках мероприятия учёные и практикующие специалисты обсудили последние научные достижения, обменялись опытом и представили результаты своих исследований.",
+        "Осмоналиева Н.А. выступила с научно-исследовательской работой на тему «Актуальность и частота травматизма у пожилых людей в XXI веке. Закрытые повреждения грудной клетки у пожилых людей».",
+        "За представленную научно-исследовательскую работу Осмоналиева Н.А. была награждена сертификатом, благодарственным письмом, а также дипломами I и II степени."
+      ],
+      "en": [
+        "On February 25, 2025, N.A. Osmonalieva, Candidate of Medical Sciences and Associate Professor of the Department of General Education and Medical Disciplines, participated in the International Scientific and Practical Conference “Innovative Scientific Research, Theory, Methodology, Development Trends” in Ufa.",
+        "During the event, researchers and practicing specialists discussed the latest scientific achievements, exchanged experience, and presented the results of their research.",
+        "N.A. Osmonalieva presented a research paper titled “Relevance and Frequency of Injuries among Elderly People in the 21st Century. Closed Chest Injuries in Elderly People.”",
+        "For her research work, N.A. Osmonalieva was awarded a certificate, a letter of appreciation, and diplomas of the first and second degrees."
+      ],
+      "kg": [
+        "2025-жылдын 25-февралында медицина илимдеринин кандидаты, жалпы билим берүү жана медициналык дисциплиналар кафедрасынын доценти Н.А. Осмоналиева Уфа шаарында өткөн «Инновациялык илимий изилдөөлөр, теория, методология, өнүгүү тенденциялары» аттуу эл аралык илимий-практикалык конференцияга катышты.",
+        "Иш-чаранын алкагында окумуштуулар жана практик адистер акыркы илимий жетишкендиктерди талкуулап, тажрыйба алмашып, өз изилдөөлөрүнүн жыйынтыктарын сунушташты.",
+        "Н.А. Осмоналиева «XXI кылымда улгайган адамдардагы жаракат алуунун актуалдуулугу жана жыштыгы. Улгайган адамдардагы көкүрөк клеткасынын жабык жаракаттары» темасында илимий-изилдөө ишин сунуштады.",
+        "Илимий-изилдөө иши үчүн Н.А. Осмоналиева сертификат, ыраазычылык кат, ошондой эле I жана II даражадагы дипломдор менен сыйланды."
+      ]
+    }
+  },
+  {
+    "id": "surgery-orthopedics-conference-2025",
+    "date": "2025-12-16",
+    "coverImage": "/images/news/surgery-orthopedics-conference-2025/cover.png",
+    "images": [
+      "/images/news/surgery-orthopedics-conference-2025/cover.png",
+      "/images/news/surgery-orthopedics-conference-2025/01.png",
+      "/images/news/surgery-orthopedics-conference-2025/02.png",
+      "/images/news/surgery-orthopedics-conference-2025/03.png",
+      "/images/news/surgery-orthopedics-conference-2025/04.png",
+      "/images/news/surgery-orthopedics-conference-2025/05.png",
+      "/images/news/surgery-orthopedics-conference-2025/06.png",
+      "/images/news/surgery-orthopedics-conference-2025/07.png",
+      "/images/news/surgery-orthopedics-conference-2025/08.png",
+      "/images/news/surgery-orthopedics-conference-2025/09.png",
+      "/images/news/surgery-orthopedics-conference-2025/10.png",
+      "/images/news/surgery-orthopedics-conference-2025/11.png"
+    ],
+    "title": {
+      "ru": "Научно-практическая конференция «Актуальные вопросы хирургии и ортопедии»",
+      "en": "Scientific and Practical Conference “Current Issues of Surgery and Orthopedics”",
+      "kg": "«Хирургия жана ортопедиянын актуалдуу маселелери» илимий-практикалык конференциясы"
+    },
+    "excerpt": {
+      "ru": "16 декабря 2025 года в БММИ прошла научно-практическая конференция, посвящённая актуальным вопросам хирургии и ортопедии.",
+      "en": "On December 16, 2025, BMMI hosted a scientific and practical conference dedicated to current issues of surgery and orthopedics.",
+      "kg": "2025-жылдын 16-декабрында БММИде хирургия жана ортопедиянын актуалдуу маселелерине арналган илимий-практикалык конференция өттү."
+    },
+    "content": {
+      "ru": [
+        "16 декабря 2025 года в Бишкекском международном медицинском институте прошла научно-практическая конференция «Актуальные вопросы хирургии и ортопедии».",
+        "Конференция открылась приветственными словами администрации БММИ. С приветствием выступили ректор БММИ, д.м.н., профессор Самигуллина Альфия Эльдаровна, а также первый проректор по развитию и инвестициям БММИ, к. полит. наук, профессор БММИ Апезова Диляра Урумбаевна.",
+        "В рамках конференции были представлены доклады преподавателей по современным направлениям хирургии, гинекологической хирургии, регенеративной медицины в ортопедии, а также использованию интерактивного анатомического стола Пирогова в образовательном процессе.",
+        "С докладами выступили преподаватели кафедры общеобразовательных и медицинских дисциплин: Жапаралиева Аруке, Тагаева Диана, Даутов Курванжан и Закиров Умид.",
+        "Отдельная часть программы была посвящена докладам студентов БММИ. Студенты представили работы по химическим ожогам, синдрому Кушинга, реконструктивной хирургии, диафрагмальным грыжам, применению искусственного интеллекта в хирургии, онкологическим заболеваниям и трансплантации печени.",
+        "По итогам конкурса среди студентов БММИ в номинации «Лучший доклад по хирургии» были определены победители.",
+        "I место занял Mandloi Vishal с докладом «Диафрагмальные грыжи», группа GM-2-22s, 5 семестр.",
+        "II место заняла Anbuselvan Prabhavathy с докладом «Рак молочной железы», группа GM-4-22s, 5 семестр.",
+        "III место занял Eswaran Dinagaran с докладом «Реконструктивная хирургия», группа GM-1-22s, 5 семестр.",
+        "Также в рамках мероприятия состоялось награждение преподавателей БММИ по итогам деятельности за 2024–2025 учебный год и награждение студентов по итогам обучения."
+      ],
+      "en": [
+        "On December 16, 2025, Bishkek International Medical Institute hosted the scientific and practical conference “Current Issues of Surgery and Orthopedics.”",
+        "The conference opened with welcoming remarks from the BMMI administration. Speeches were delivered by BMMI Rector, Doctor of Medical Sciences, Professor Alfiya Eldarovna Samigullina, and First Vice-Rector for Development and Investment, Candidate of Political Sciences and Professor of BMMI, Dilyara Urumbayevna Apezova.",
+        "The conference included presentations by faculty members on modern areas of surgery, gynecological surgery, regenerative medicine in orthopedics, and the use of the Pirogov interactive anatomical table in the educational process.",
+        "Presentations were delivered by faculty members of the Department of General Education and Medical Disciplines: Aruke Zhaparalieva, Diana Tagaeva, Kurvanzhan Dautov, and Umid Zakirov.",
+        "A separate part of the program was dedicated to student presentations. BMMI students presented reports on chemical burns, Cushing’s syndrome, reconstructive surgery, diaphragmatic hernias, the use of artificial intelligence in surgery, oncological diseases, and liver transplantation.",
+        "Following the student competition in the nomination “Best Report in Surgery,” the winners were announced.",
+        "1st place was awarded to Mandloi Vishal for the report “Diaphragmatic Hernias,” group GM-2-22s, 5th semester.",
+        "2nd place was awarded to Anbuselvan Prabhavathy for the report “Breast Cancer,” group GM-4-22s, 5th semester.",
+        "3rd place was awarded to Eswaran Dinagaran for the report “Reconstructive Surgery,” group GM-1-22s, 5th semester.",
+        "The event also included awards for BMMI faculty members based on their performance during the 2024–2025 academic year, as well as awards for students based on their academic achievements."
+      ],
+      "kg": [
+        "2025-жылдын 16-декабрында Бишкек эл аралык медициналык институтунда «Хирургия жана ортопедиянын актуалдуу маселелери» аттуу илимий-практикалык конференция өттү.",
+        "Конференция БММИ администрациясынын куттуктоо сөздөрү менен ачылды. Куттуктоо сөздөрүн БММИнин ректору, медицина илимдеринин доктору, профессор Самигуллина Альфия Эльдаровна жана БММИнин өнүгүү жана инвестициялар боюнча биринчи проректору, саясий илимдеринин кандидаты, профессор Апезова Диляра Урумбаевна сүйлөштү.",
+        "Конференциянын алкагында хирургиянын заманбап багыттары, гинекологиялык хирургия, ортопедиядагы регенеративдик медицина жана Пирогов интерактивдүү анатомиялык столун окуу процессинде колдонуу боюнча баяндамалар сунушталды.",
+        "Жалпы билим берүү жана медициналык дисциплиналар кафедрасынын окутуучулары Жапаралиева Аруке, Тагаева Диана, Даутов Курванжан жана Закиров Умид баяндамалар менен чыгышты.",
+        "Программанын өзүнчө бөлүгү БММИ студенттеринин баяндамаларына арналды. Студенттер химиялык күйүктөр, Кушинг синдрому, реконструктивдик хирургия, диафрагмалык грыжалар, хирургияда жасалма интеллектти колдонуу, онкологиялык оорулар жана боор трансплантациясы боюнча иштерин сунушташты.",
+        "«Хирургия боюнча эң мыкты баяндама» номинациясы боюнча БММИ студенттеринин конкурсу жыйынтыкталып, жеңүүчүлөр аныкталды.",
+        "I орунду GM-2-22s тобунун 5-семестринин студенти Mandloi Vishal «Диафрагмалык грыжалар» темасындагы баяндамасы менен ээледи.",
+        "II орунду GM-4-22s тобунун 5-семестринин студенти Anbuselvan Prabhavathy «Эмчек рагы» темасындагы баяндамасы менен ээледи.",
+        "III орунду GM-1-22s тобунун 5-семестринин студенти Eswaran Dinagaran «Реконструктивдик хирургия» темасындагы баяндамасы менен ээледи.",
+        "Иш-чаранын алкагында 2024–2025-окуу жылынын жыйынтыгы боюнча БММИ окутуучулары жана студенттери да сыйланды."
+      ]
+    }
+  },
+  {
+    "id": "autism-awareness-program-2026",
+    "date": "2026-04-11",
+    "coverImage": "/images/news/autism-awareness-program-2026/cover.png",
+    "images": [
+      "/images/news/autism-awareness-program-2026/cover.png",
+      "/images/news/autism-awareness-program-2026/01.png",
+      "/images/news/autism-awareness-program-2026/02.png",
+      "/images/news/autism-awareness-program-2026/03.png",
+      "/images/news/autism-awareness-program-2026/04.png",
+      "/images/news/autism-awareness-program-2026/05.png",
+      "/images/news/autism-awareness-program-2026/06.png",
+      "/images/news/autism-awareness-program-2026/07.png"
+    ],
+    "title": {
+      "ru": "Студенты БММИ заняли 1 место на конференции Autism Awareness Program",
+      "en": "BMMI Students Won 1st Place at the Autism Awareness Program Conference",
+      "kg": "БММИ студенттери Autism Awareness Program конференциясында 1-орунду ээледи"
+    },
+    "excerpt": {
+      "ru": "11 апреля 2026 года команда студентов БММИ заняла 1 место на конференции Autism Awareness Program на базе Университета «Адам».",
+      "en": "On April 11, 2026, a team of BMMI students won 1st place at the Autism Awareness Program conference held at Adam University.",
+      "kg": "2026-жылдын 11-апрелинде БММИ студенттеринин командасы «Адам» университетинде өткөн Autism Awareness Program конференциясында 1-орунду ээледи."
+    },
+    "content": {
+      "ru": [
+        "11 апреля 2026 года на базе Университета «Адам» в городе Бишкек состоялась конференция на тему “Autism Awareness Program (AAP)”.",
+        "В мероприятии приняли участие 10 команд из различных университетов города Бишкек.",
+        "Конференция проходила в формате конкурсных презентаций, посвящённых вопросам аутизма, с последующим обсуждением и ответами на вопросы жюри.",
+        "По итогам конкурса 1 место заняла команда студентов БММИ: Patidar Jaya и Vyas Sidhi, группа GM-2-22s, 8 семестр.",
+        "Выступление было подготовлено под руководством старшего преподавателя кафедры общеобразовательных и медицинских дисциплин Юн Екатерины Александровны.",
+        "Команда продемонстрировала высокий уровень подготовки, уверенное владение материалом, грамотную подачу информации и отличные коммуникативные навыки при ответах на вопросы жюри, что обеспечило им наивысшую оценку среди участников."
+      ],
+      "en": [
+        "On April 11, 2026, the Autism Awareness Program (AAP) conference was held at Adam University in Bishkek.",
+        "Ten teams from various universities in Bishkek participated in the event.",
+        "The conference was held in the format of competitive presentations dedicated to autism-related issues, followed by discussion and answers to questions from the jury.",
+        "As a result of the competition, the BMMI student team consisting of Patidar Jaya and Vyas Sidhi, group GM-2-22s, 8th semester, won 1st place.",
+        "The presentation was prepared under the supervision of Ekaterina Alexandrovna Yun, Senior Lecturer of the Department of General Education and Medical Disciplines.",
+        "The team demonstrated a high level of preparation, confident knowledge of the material, clear presentation, and excellent communication skills when answering the jury’s questions, which earned them the highest score among all participants."
+      ],
+      "kg": [
+        "2026-жылдын 11-апрелинде Бишкек шаарындагы «Адам» университетинин базасында “Autism Awareness Program (AAP)” темасында конференция өттү.",
+        "Иш-чарага Бишкек шаарындагы ар түрдүү университеттерден 10 команда катышты.",
+        "Конференция аутизм маселелерине арналган конкурстук презентациялар форматында өтүп, андан соң талкуу жана калыстар тобунун суроолоруна жооп берүү менен уланды.",
+        "Конкурстун жыйынтыгы боюнча БММИ студенттеринин командасы — GM-2-22s тобунун 8-семестринин студенттери Patidar Jaya жана Vyas Sidhi — 1-орунду ээледи.",
+        "Баяндама жалпы билим берүү жана медициналык дисциплиналар кафедрасынын улук окутуучусу Юн Екатерина Александровнанын жетекчилиги астында даярдалды.",
+        "Команда жогорку даярдык деңгээлин, материалды ишенимдүү өздөштүргөнүн, маалыматты сабаттуу сунуштаганын жана калыстар тобунун суроолоруна жооп берүүдө мыкты коммуникативдик жөндөмдөрүн көрсөтүп, катышуучулардын ичинен эң жогорку баага ээ болду."
+      ]
+    }
+  },
+  {
+    "id": "nicotine-dependence-conference-2026",
+    "date": "2026-01-14",
+    "coverImage": "/images/news/nicotine-dependence-conference-2026/cover.png",
+    "images": [
+      "/images/news/nicotine-dependence-conference-2026/cover.png",
+      "/images/news/nicotine-dependence-conference-2026/01.png",
+      "/images/news/nicotine-dependence-conference-2026/02.png",
+      "/images/news/nicotine-dependence-conference-2026/03.png",
+      "/images/news/nicotine-dependence-conference-2026/04.png",
+      "/images/news/nicotine-dependence-conference-2026/05.png",
+      "/images/news/nicotine-dependence-conference-2026/06.png",
+      "/images/news/nicotine-dependence-conference-2026/07.png",
+      "/images/news/nicotine-dependence-conference-2026/08.png"
+    ],
+    "title": {
+      "ru": "Научно-практическая конференция по профилактике рисков, связанных с никотиновой зависимостью",
+      "en": "Scientific and Practical Conference on Preventing Risks Related to Nicotine Dependence",
+      "kg": "Никотинге көз карандылык менен байланышкан тобокелдиктерди алдын алуу боюнча илимий-практикалык конференция"
+    },
+    "excerpt": {
+      "ru": "14 января 2026 года в БММИ прошла конференция о роли врача в управлении факторами риска и профилактике рисков, связанных с никотиновой зависимостью.",
+      "en": "On January 14, 2026, BMMI hosted a conference on the physician’s role in managing risk factors and preventing risks related to nicotine dependence.",
+      "kg": "2026-жылдын 14-январында БММИде дарыгердин тобокелдик факторлорун башкаруудагы ролу жана никотинге көз карандылык менен байланышкан тобокелдиктерди алдын алуу боюнча конференция өттү."
+    },
+    "content": {
+      "ru": [
+        "14 января 2026 года в БММИ прошла научно-практическая конференция «Роль врача в управлении факторами риска. Профилактика и клиническое ведение пациентов с рисками, связанными с никотиновой зависимостью».",
+        "Ректор БММИ, доктор медицинских наук, профессор А.Э. Самигуллина выступила с докладом «Результаты исследования по оценке распространённости факторов риска НИЗ среди студентов вузов города Бишкек».",
+        "Среди докладчиков была Анастасия Калашникова, региональный директор по странам Центральной Азии в Healthy Initiatives. Её выступление было посвящено теме «Никотиновая зависимость: ложная простота и реальные вызовы для общественного здоровья».",
+        "Спикер Намазбекова Асель Намазбековна, врач и научный сотрудник Национального института общественного здоровья при Министерстве здравоохранения Кыргызской Республики, представила доклад «Сравнительный анализ факторов риска сердечно-сосудистых заболеваний в Индии и Кыргызстане».",
+        "На конференции также выступил Дмитрий Янин — ведущий специалист и защитник интересов общественного здравоохранения, активно участвующий в инициативах ВОЗ и GAES. Его доклад был посвящён международному опыту в преодолении табачной зависимости.",
+        "В рамках мероприятия был представлен интерактивный замер угарного газа (CO) под названием «Увидеть невидимое», призванный стать важным мотиватором для тех, кто хочет бросить курить.",
+        "За активное участие в выполнении научно-исследовательской работы студенты БММИ были награждены сертификатами.",
+        "Сертификаты получили студенты 3, 5 и 7 семестров из групп GM-3-24s, GM-4-24s, GM-1-23s, GM-2-23s, GM-3-23s, GM-4-23s, GM-5-23s, GM-6-23s, GM-1-22s и GM-2-22s.",
+        "Конференция подчеркнула важность профилактики факторов риска, связанных с никотиновой зависимостью, и роль врача в формировании культуры ответственного отношения к здоровью."
+      ],
+      "en": [
+        "On January 14, 2026, BMMI hosted the scientific and practical conference “The Role of the Physician in Managing Risk Factors. Prevention and Clinical Management of Patients with Risks Related to Nicotine Dependence.”",
+        "BMMI Rector, Doctor of Medical Sciences, Professor A.E. Samigullina presented a report titled “Results of a Study Assessing the Prevalence of NCD Risk Factors among University Students in Bishkek.”",
+        "Among the speakers was Anastasia Kalashnikova, Regional Director for Central Asian countries at Healthy Initiatives. Her presentation focused on “Nicotine Dependence: False Simplicity and Real Challenges for Public Health.”",
+        "Speaker Asel Namazbekovna Namazbekova, physician and researcher at the National Institute of Public Health under the Ministry of Health of the Kyrgyz Republic, presented a report titled “Comparative Analysis of Cardiovascular Disease Risk Factors in India and Kyrgyzstan.”",
+        "Dmitry Yanin, a leading specialist and public health advocate actively involved in WHO and GAES initiatives, also spoke at the conference. His report focused on international experience in overcoming tobacco dependence.",
+        "As part of the event, an interactive carbon monoxide (CO) measurement titled “Seeing the Invisible” was presented as an important motivator for those who want to quit smoking.",
+        "BMMI students were awarded certificates for their active participation in research work.",
+        "Certificates were awarded to students of the 3rd, 5th, and 7th semesters from groups GM-3-24s, GM-4-24s, GM-1-23s, GM-2-23s, GM-3-23s, GM-4-23s, GM-5-23s, GM-6-23s, GM-1-22s, and GM-2-22s.",
+        "The conference emphasized the importance of preventing risk factors related to nicotine dependence and the physician’s role in promoting a responsible attitude toward health."
+      ],
+      "kg": [
+        "2026-жылдын 14-январында БММИде «Дарыгердин тобокелдик факторлорун башкаруудагы ролу. Никотинге көз карандылык менен байланышкан тобокелдиктери бар бейтаптарды алдын алуу жана клиникалык алып баруу» аттуу илимий-практикалык конференция өттү.",
+        "БММИнин ректору, медицина илимдеринин доктору, профессор А.Э. Самигуллина «Бишкек шаарындагы жогорку окуу жайлардын студенттери арасында ЖЭО тобокелдик факторлорунун жайылышын баалоо боюнча изилдөөнүн жыйынтыктары» темасында баяндама жасады.",
+        "Баяндамачылардын арасында Healthy Initiatives уюмунда Борбор Азия өлкөлөрү боюнча регионалдык директор Анастасия Калашникова болду. Анын баяндамасы «Никотинге көз карандылык: жалган жөнөкөйлүк жана коомдук саламаттык үчүн чыныгы чакырыктар» темасына арналды.",
+        "Кыргыз Республикасынын Саламаттык сактоо министрлигинин алдындагы Улуттук коомдук саламаттык институтунун дарыгери жана илимий кызматкери Намазбекова Асель Намазбековна «Индия жана Кыргызстандагы жүрөк-кан тамыр ооруларынын тобокелдик факторлорунун салыштырма анализи» темасында баяндама жасады.",
+        "Конференцияда Дүйнөлүк саламаттык сактоо уюмунун жана GAES демилгелерине активдүү катышкан коомдук саламаттыкты коргоо боюнча адис Дмитрий Янин да сөз сүйлөдү. Анын баяндамасы тамекиге көз карандылыкты жеңүүдөгү эл аралык тажрыйбага арналды.",
+        "Иш-чаранын алкагында тамекини таштагысы келгендер үчүн маанилүү мотивация берүүчү «Көрүнбөгөндү көрүү» аттуу көмүр кычкыл газын (CO) интерактивдүү өлчөө көрсөтүлдү.",
+        "Илимий-изилдөө ишине активдүү катышкан БММИ студенттери сертификаттар менен сыйланды.",
+        "Сертификаттар GM-3-24s, GM-4-24s, GM-1-23s, GM-2-23s, GM-3-23s, GM-4-23s, GM-5-23s, GM-6-23s, GM-1-22s жана GM-2-22s топторунун 3, 5 жана 7-семестр студенттерине тапшырылды.",
+        "Конференция никотинге көз карандылык менен байланышкан тобокелдик факторлорун алдын алуунун маанилүүлүгүн жана дарыгердин ден соолукка жоопкерчиликтүү мамилени калыптандыруудагы ролун белгиледи."
+      ]
+    }
+  },
+  {
+    "id": "medical-congress-istanbul-2024",
+    "date": "2024-07-05",
+    "coverImage": "/images/news/medical-congress-istanbul-2024/cover.png",
+    "images": [
+      "/images/news/medical-congress-istanbul-2024/cover.png",
+      "/images/news/medical-congress-istanbul-2024/01.png",
+      "/images/news/medical-congress-istanbul-2024/02.png"
+    ],
+    "title": {
+      "ru": "Медицинский конгресс в Стамбуле",
+      "en": "Medical Congress in Istanbul",
+      "kg": "Стамбулдагы медициналык конгресс"
+    },
+    "excerpt": {
+      "ru": "5–8 июля 2024 года ректор БММИ А.А. Самигуллина и заведующий кафедрой А.А. Аскеров приняли участие в 1-м международном медицинском конгрессе тюркоязычных стран.",
+      "en": "On July 5–8, 2024, BMMI Rector A.A. Samigullina and Head of Department A.A. Askerov participated in the 1st International Medical Congress of Turkic-speaking countries.",
+      "kg": "2024-жылдын 5–8-июлунда БММИнин ректору А.А. Самигуллина жана кафедра башчысы А.А. Аскеров түрк тилдүү өлкөлөрдүн 1-эл аралык медициналык конгрессине катышты."
+    },
+    "content": {
+      "ru": [
+        "5–8 июля 2024 года ректор института, д.м.н., профессор Самигуллина А.А. и заведующий кафедрой, д.м.н. Аскеров А.А. приняли участие в работе 1-го международного медицинского конгресса тюркоязычных стран.",
+        "Медицинский конгресс в Стамбуле стал важной площадкой для профессионального обмена, обсуждения актуальных вопросов медицины и укрепления международных научных связей.",
+        "Участие представителей БММИ в подобных мероприятиях способствует развитию международного сотрудничества, расширению профессиональных контактов и внедрению передового опыта в образовательную и научную деятельность института."
+      ],
+      "en": [
+        "On July 5–8, 2024, Rector of the Institute, Doctor of Medical Sciences, Professor A.A. Samigullina, and Head of Department, Doctor of Medical Sciences A.A. Askerov, participated in the 1st International Medical Congress of Turkic-speaking countries.",
+        "The medical congress in Istanbul became an important platform for professional exchange, discussion of current medical issues, and strengthening international scientific ties.",
+        "The participation of BMMI representatives in such events contributes to the development of international cooperation, expansion of professional contacts, and implementation of advanced experience in the institute’s educational and scientific activities."
+      ],
+      "kg": [
+        "2024-жылдын 5–8-июлунда институттун ректору, медицина илимдеринин доктору, профессор А.А. Самигуллина жана кафедра башчысы, медицина илимдеринин доктору А.А. Аскеров түрк тилдүү өлкөлөрдүн 1-эл аралык медициналык конгрессине катышты.",
+        "Стамбулдагы медициналык конгресс кесиптик тажрыйба алмашуу, медицинанын актуалдуу маселелерин талкуулоо жана эл аралык илимий байланыштарды бекемдөө үчүн маанилүү аянтча болду.",
+        "БММИ өкүлдөрүнүн мындай иш-чараларга катышуусу эл аралык кызматташтыкты өнүктүрүүгө, кесиптик байланыштарды кеңейтүүгө жана алдыңкы тажрыйбаны институттун билим берүү жана илимий ишмердүүлүгүнө киргизүүгө өбөлгө түзөт."
+      ]
+    }
+  },
+  {
+    "id": "ene-jana-bala-forum-2025",
+    "date": "2025-06-28",
+    "coverImage": "/images/news/ene-jana-bala-forum-2025/cover.png",
+    "images": [
+      "/images/news/ene-jana-bala-forum-2025/cover.png",
+      "/images/news/ene-jana-bala-forum-2025/01.png",
+      "/images/news/ene-jana-bala-forum-2025/02.png"
+    ],
+    "title": {
+      "ru": "Международный форум «Эне жана бала»",
+      "en": "International Forum “Ene jana Bala”",
+      "kg": "«Эне жана бала» эл аралык форуму"
+    },
+    "excerpt": {
+      "ru": "28–29 июня 2025 года на Иссык-Куле прошёл юбилейный 15-й Международный форум «Эне жана бала» — «Наука и передовой опыт».",
+      "en": "On June 28–29, 2025, the 15th anniversary International Forum “Ene jana Bala” — “Science and Best Practice” was held at Issyk-Kul.",
+      "kg": "2025-жылдын 28–29-июнунда Ысык-Көлдө «Эне жана бала» — «Илим жана алдыңкы тажрыйба» аттуу 15-юбилейлик эл аралык форум өттү."
+    },
+    "content": {
+      "ru": [
+        "28–29 июня 2025 года на Иссык-Куле успешно прошёл юбилейный 15-й Международный форум «Эне жана бала» — «Наука и передовой опыт».",
+        "Форум был проведён в рамках сотрудничества в области здравоохранения под эгидой Министерства здравоохранения Кыргызской Республики, Кыргызской ассоциации акушеров-гинекологов и неонатологов, Кыргызской ассоциации репродуктологов и эмбриологов и Бишкекского международного медицинского института.",
+        "В научно-практическом мероприятии приняли участие ведущие учёные и специалисты из Кыргызстана, России, Узбекистана, Туркменистана, Южной Кореи и Сербии.",
+        "Среди участников были профессор Сергей Петрович Синчихин из Астраханского государственного медицинского университета, доцент Лела Сергеевна Джохадзе из Российского национального исследовательского медицинского университета им. Н.Н. Пирогова, профессор Гульчехра Акмаловна Ихтиярова из Бухарского государственного медицинского института, Мая Дурдыева из Ашхабада, профессор Шин Хен Тэ из Южной Кореи и Александра Вейнович из Сербии.",
+        "Как отметил главный внештатный акушер-гинеколог Министерства здравоохранения Кыргызской Республики, профессор БММИ, д.м.н. Арсен Аскерович Аскеров, обсуждаемые на форуме концептуальные вопросы отражают самые актуальные клинические темы и позволяют в рамках непрерывного медицинского образования готовить специалистов республики в соответствии с высокими международными стандартами."
+      ],
+      "en": [
+        "On June 28–29, 2025, the 15th anniversary International Forum “Ene jana Bala” — “Science and Best Practice” was successfully held at Issyk-Kul.",
+        "The forum was organized as part of healthcare cooperation under the auspices of the Ministry of Health of the Kyrgyz Republic, the Kyrgyz Association of Obstetricians-Gynecologists and Neonatologists, the Kyrgyz Association of Reproductologists and Embryologists, and Bishkek International Medical Institute.",
+        "Leading scientists and specialists from Kyrgyzstan, Russia, Uzbekistan, Turkmenistan, South Korea, and Serbia took part in the scientific and practical event.",
+        "Participants included Professor Sergey Petrovich Sinchikhin from Astrakhan State Medical University, Associate Professor Lela Sergeevna Dzhokhadze from Pirogov Russian National Research Medical University, Professor Gulchekhra Akmalovna Ikhtiyarova from Bukhara State Medical Institute, Maya Durdyeva from Ashgabat, Professor Shin Hyun Tae from South Korea, and Aleksandra Vejnovic from Serbia.",
+        "As Arsen Askerovich Askerov, Chief External Obstetrician-Gynecologist of the Ministry of Health of the Kyrgyz Republic, Professor of BMMI and Doctor of Medical Sciences, noted, the conceptual issues discussed at the forum reflect the most relevant clinical topics and help train specialists of the republic according to high international standards within the framework of continuing medical education."
+      ],
+      "kg": [
+        "2025-жылдын 28–29-июнунда Ысык-Көлдө «Эне жана бала» — «Илим жана алдыңкы тажрыйба» аттуу 15-юбилейлик эл аралык форум ийгиликтүү өттү.",
+        "Форум Кыргыз Республикасынын Саламаттык сактоо министрлигинин, Кыргыз акушер-гинекологдор жана неонатологдор ассоциациясынын, Кыргыз репродуктологдор жана эмбриологдор ассоциациясынын жана Бишкек эл аралык медициналык институтунун колдоосу менен саламаттык сактоо тармагындагы кызматташтыктын алкагында өткөрүлдү.",
+        "Илимий-практикалык иш-чарага Кыргызстан, Россия, Өзбекстан, Түркмөнстан, Түштүк Корея жана Сербиядан келген алдыңкы окумуштуулар жана адистер катышты.",
+        "Катышуучулардын арасында Астрахань мамлекеттик медициналык университетинен профессор Сергей Петрович Синчихин, Н.Н. Пирогов атындагы Россия улуттук изилдөө медициналык университетинен доцент Лела Сергеевна Джохадзе, Бухара мамлекеттик медициналык институтунан профессор Гульчехра Акмаловна Ихтиярова, Ашхабаддан Мая Дурдыева, Түштүк Кореядан профессор Шин Хен Тэ жана Сербиядан Александра Вейнович болду.",
+        "Кыргыз Республикасынын Саламаттык сактоо министрлигинин башкы штаттан тышкаркы акушер-гинекологу, БММИнин профессору, медицина илимдеринин доктору Арсен Аскерович Аскеров белгилегендей, форумда талкууланган концептуалдык маселелер эң актуалдуу клиникалык темаларды чагылдырып, үзгүлтүксүз медициналык билим берүүнүн алкагында республиканын адистерин жогорку эл аралык стандарттарга ылайык даярдоого мүмкүнчүлүк берет."
+      ]
+    }
+  },
+  {
+    "id": "azmi-surgx-olympiad-2026",
+    "date": "2026-04-21",
+    "coverImage": "/images/news/azmi-surgx-olympiad-2026/cover.png",
+    "images": [
+      "/images/news/azmi-surgx-olympiad-2026/cover.png",
+      "/images/news/azmi-surgx-olympiad-2026/01.png",
+      "/images/news/azmi-surgx-olympiad-2026/02.png",
+      "/images/news/azmi-surgx-olympiad-2026/03.png",
+      "/images/news/azmi-surgx-olympiad-2026/04.png",
+      "/images/news/azmi-surgx-olympiad-2026/05.png",
+      "/images/news/azmi-surgx-olympiad-2026/06.png",
+      "/images/news/azmi-surgx-olympiad-2026/07.png",
+      "/images/news/azmi-surgx-olympiad-2026/08.png",
+      "/images/news/azmi-surgx-olympiad-2026/09.png"
+    ],
+    "title": {
+      "ru": "Участие студентов БММИ в Международной олимпиаде SurgX в АЗМИ",
+      "en": "BMMI Students Participated in the International SurgX Olympiad at AZMI",
+      "kg": "БММИ студенттеринин АЗМИдеги SurgX эл аралык олимпиадасына катышуусу"
+    },
+    "excerpt": {
+      "ru": "21 апреля 2026 года команда БММИ приняла участие в Международной олимпиаде по дисциплине SurgX на базе АЗМИ в городе Кант.",
+      "en": "On April 21, 2026, the BMMI team participated in the International SurgX Olympiad held at AZMI in Kant.",
+      "kg": "2026-жылдын 21-апрелинде БММИ командасы Кант шаарындагы АЗМИ базасында өткөн SurgX дисциплинасы боюнча эл аралык олимпиадага катышты."
+    },
+    "content": {
+      "ru": [
+        "21 апреля 2026 года на базе АЗМИ в городе Кант состоялась Международная олимпиада по дисциплине «SurgX» среди студентов вузов городов Бишкек и Манас.",
+        "В олимпиаде приняли участие 10 команд. Конкурсная программа включала несколько этапов: блиц-викторину, направленную на проверку базовых знаний, а также интерактивные задания.",
+        "От БММИ в мероприятии приняла участие команда в составе: Patidar Deep, 6 семестр; Kusuma Raju, 8 семестр; Eswaran Dinagaran, 8 семестр; Yazvi, 6 семестр.",
+        "Подготовка команды осуществлялась под руководством преподавателя кафедры общеобразовательных и медицинских дисциплин Жапаралиевой Аруке.",
+        "По итогам участия команда БММИ была награждена сертификатами за активное участие в олимпиаде."
+      ],
+      "en": [
+        "On April 21, 2026, the International SurgX Olympiad among students of universities from Bishkek and Manas was held at AZMI in Kant.",
+        "Ten teams participated in the olympiad. The competition program included several stages: a blitz quiz aimed at testing basic knowledge and interactive tasks.",
+        "BMMI was represented by a team consisting of Patidar Deep, 6th semester; Kusuma Raju, 8th semester; Eswaran Dinagaran, 8th semester; and Yazvi, 6th semester.",
+        "The team was prepared under the guidance of Aruke Zhaparalieva, lecturer of the Department of General Education and Medical Disciplines.",
+        "As a result of their participation, the BMMI team was awarded certificates for active participation in the olympiad."
+      ],
+      "kg": [
+        "2026-жылдын 21-апрелинде Кант шаарындагы АЗМИ базасында Бишкек жана Манас шаарларынын жогорку окуу жайларынын студенттери арасында «SurgX» дисциплинасы боюнча эл аралык олимпиада өттү.",
+        "Олимпиадага 10 команда катышты. Конкурстук программа бир нече этаптан турду: базалык билимди текшерүүгө багытталган блиц-викторина жана интерактивдүү тапшырмалар.",
+        "БММИден иш-чарага Patidar Deep, 6-семестр; Kusuma Raju, 8-семестр; Eswaran Dinagaran, 8-семестр; Yazvi, 6-семестр курамындагы команда катышты.",
+        "Команданы даярдоо жалпы билим берүү жана медициналык дисциплиналар кафедрасынын окутуучусу Жапаралиева Арукенин жетекчилиги астында жүргүзүлдү.",
+        "Катышуунун жыйынтыгында БММИ командасы олимпиадага активдүү катышканы үчүн сертификаттар менен сыйланды."
+      ]
+    }
+  },
+  {
+    "id": "kgma-medical-skills-olympiad-2026",
+    "date": "2026-04-20",
+    "coverImage": "/images/news/kgma-medical-skills-olympiad-2026/cover.png",
+    "images": [
+      "/images/news/kgma-medical-skills-olympiad-2026/cover.png",
+      "/images/news/kgma-medical-skills-olympiad-2026/01.png",
+      "/images/news/kgma-medical-skills-olympiad-2026/02.png",
+      "/images/news/kgma-medical-skills-olympiad-2026/03.png",
+      "/images/news/kgma-medical-skills-olympiad-2026/04.png",
+      "/images/news/kgma-medical-skills-olympiad-2026/05.png"
+    ],
+    "title": {
+      "ru": "Команда БММИ приняла участие в олимпиаде Medical Skills в КГМА",
+      "en": "BMMI Team Participated in the Medical Skills Olympiad at KSMA",
+      "kg": "БММИ командасы КММАдагы Medical Skills олимпиадасына катышты"
+    },
+    "excerpt": {
+      "ru": "20–22 апреля 2026 года на базе КГМА им. И.К. Ахунбаева прошла олимпиада Medical Skills, где команда БММИ заняла 6 место.",
+      "en": "On April 20–22, 2026, the Medical Skills Olympiad was held at I.K. Akhunbaev KSMA, where the BMMI team took 6th place.",
+      "kg": "2026-жылдын 20–22-апрелинде И.К. Ахунбаев атындагы КММА базасында Medical Skills олимпиадасы өтүп, БММИ командасы 6-орунду ээледи."
+    },
+    "content": {
+      "ru": [
+        "20–22 апреля 2026 года на базе КГМА им. И.К. Ахунбаева прошла олимпиада «Medical Skills», в которой приняли участие 16 команд.",
+        "Программа включала теоретические и практические этапы: видеопрезентации команд, блиц-викторину, интерактивный конкурс «4 картинки — 1 слово», а также решение ситуационных задач.",
+        "Участники также прошли ознакомление с практическими станциями в симуляционном центре.",
+        "От БММИ выступила команда студентов: Gungun Jain, Abu Sufian, Hardik Choudhary, Faraz Khan, Vishwakarma Kapindra, Khan Suzen, Anita, Nezy Jain, Deepak Sharma и Gokanakonda Gnanasri.",
+        "Команда выступила под руководством преподавателей-наставников Амира кызы Мээрим, Юн Екатерины и Ураимовой Эльнуры.",
+        "По итогам олимпиады команда БММИ заняла 6 место. Участие способствовало развитию профессиональных компетенций студентов и укреплению межвузовского взаимодействия."
+      ],
+      "en": [
+        "On April 20–22, 2026, the Medical Skills Olympiad was held at I.K. Akhunbaev Kyrgyz State Medical Academy, with 16 teams participating.",
+        "The program included theoretical and practical stages: team video presentations, a blitz quiz, the interactive contest “4 Pictures — 1 Word,” and solving situational tasks.",
+        "Participants also became familiar with practical stations at the simulation center.",
+        "BMMI was represented by a student team consisting of Gungun Jain, Abu Sufian, Hardik Choudhary, Faraz Khan, Vishwakarma Kapindra, Khan Suzen, Anita, Nezy Jain, Deepak Sharma, and Gokanakonda Gnanasri.",
+        "The team participated under the guidance of mentors Amira kyzy Meerim, Ekaterina Yun, and Elnura Uraimova.",
+        "As a result of the olympiad, the BMMI team took 6th place. Participation contributed to the development of students’ professional competencies and strengthened interuniversity cooperation."
+      ],
+      "kg": [
+        "2026-жылдын 20–22-апрелинде И.К. Ахунбаев атындагы Кыргыз мамлекеттик медициналык академиясынын базасында 16 команда катышкан «Medical Skills» олимпиадасы өттү.",
+        "Программа теориялык жана практикалык этаптарды камтыды: командалардын видеопрезентациялары, блиц-викторина, «4 сүрөт — 1 сөз» интерактивдүү конкурсу жана кырдаалдык тапшырмаларды чечүү.",
+        "Катышуучулар симуляциялык борбордогу практикалык станциялар менен да таанышышты.",
+        "БММИден Gungun Jain, Abu Sufian, Hardik Choudhary, Faraz Khan, Vishwakarma Kapindra, Khan Suzen, Anita, Nezy Jain, Deepak Sharma жана Gokanakonda Gnanasri курамындагы студенттик команда катышты.",
+        "Команда Амира кызы Мээрим, Юн Екатерина жана Ураимова Эльнура аттуу окутуучу-наставниктердин жетекчилиги астында катышты.",
+        "Олимпиаданын жыйынтыгында БММИ командасы 6-орунду ээледи. Катышуу студенттердин кесиптик компетенцияларын өнүктүрүүгө жана жогорку окуу жайлар аралык кызматташтыкты бекемдөөгө өбөлгө түздү."
+      ]
+    }
+  },
+  {
+    "id": "pakistan-embassy-chess-tournament-2026",
+    "date": "2026-04-10",
+    "coverImage": "/images/news/pakistan-embassy-chess-tournament-2026/cover.png",
+    "images": [
+      "/images/news/pakistan-embassy-chess-tournament-2026/cover.png",
+      "/images/news/pakistan-embassy-chess-tournament-2026/01.png",
+      "/images/news/pakistan-embassy-chess-tournament-2026/02.png",
+      "/images/news/pakistan-embassy-chess-tournament-2026/03.png"
+    ],
+    "title": {
+      "ru": "Студенты БММИ приняли участие в шахматном турнире в Посольстве Пакистана",
+      "en": "BMMI Students Participated in a Chess Tournament at the Embassy of Pakistan",
+      "kg": "БММИ студенттери Пакистан элчилигиндеги шахмат турниринде катышты"
+    },
+    "excerpt": {
+      "ru": "10 апреля 2026 года победители шахматного турнира БММИ были приглашены в Посольство Пакистана для участия в шахматном турнире среди иностранных студентов.",
+      "en": "On April 10, 2026, winners of the BMMI chess tournament were invited to the Embassy of Pakistan to participate in a chess tournament for international students.",
+      "kg": "2026-жылдын 10-апрелинде БММИдеги шахмат турниринин жеңүүчүлөрү чет элдик студенттер арасындагы шахмат турниринде катышуу үчүн Пакистан элчилигине чакырылды."
+    },
+    "content": {
+      "ru": [
+        "По завершении шахматного турнира, проведённого 8–9 апреля 2026 года на базе БММИ, победители соревнований были приглашены в Посольство Пакистана.",
+        "10 апреля 2026 года в Посольстве Пакистана был организован шахматный турнир для иностранных студентов, обучающихся в высших учебных заведениях города Бишкек.",
+        "От БММИ в мероприятии приняли участие Syed Zulgarnain, группа GM-4-24s; Shah Khan Mohd Aааrih Wiguar, группа GM-6-23s; и Raja Tamsil, группа GM-4-22s.",
+        "Студенты БММИ, проявившие себя в шахматных баталиях, были награждены почётными грамотами за активное участие и продемонстрированные навыки игры в шахматы."
+      ],
+      "en": [
+        "After the chess tournament held on April 8–9, 2026, at BMMI, the winners were invited to the Embassy of Pakistan.",
+        "On April 10, 2026, the Embassy of Pakistan organized a chess tournament for international students studying at higher educational institutions in Bishkek.",
+        "BMMI was represented by Syed Zulgarnain, group GM-4-24s; Shah Khan Mohd Aaaarih Wiguar, group GM-6-23s; and Raja Tamsil, group GM-4-22s.",
+        "BMMI students who distinguished themselves in chess competitions were awarded certificates of honor for active participation and demonstrated chess skills."
+      ],
+      "kg": [
+        "2026-жылдын 8–9-апрелинде БММИ базасында өткөрүлгөн шахмат турнири аяктагандан кийин жеңүүчүлөр Пакистан элчилигине чакырылды.",
+        "2026-жылдын 10-апрелинде Пакистан элчилигинде Бишкек шаарындагы жогорку окуу жайларында окуган чет элдик студенттер үчүн шахмат турнири уюштурулду.",
+        "БММИден иш-чарага Syed Zulgarnain, GM-4-24s тобу; Shah Khan Mohd Aaaarih Wiguar, GM-6-23s тобу; жана Raja Tamsil, GM-4-22s тобу катышты.",
+        "Шахмат оюнунда өз жөндөмүн көрсөткөн БММИ студенттери активдүү катышканы жана шахмат боюнча чеберчилиги үчүн ардак грамоталар менен сыйланды."
+      ]
+    }
+  },
+  {
+    "id": "student-debates-modern-medicine-2026",
+    "date": "2026-03-18",
+    "coverImage": "/images/news/student-debates-modern-medicine-2026/cover.png",
+    "images": [
+      "/images/news/student-debates-modern-medicine-2026/cover.png",
+      "/images/news/student-debates-modern-medicine-2026/01.png",
+      "/images/news/student-debates-modern-medicine-2026/02.png",
+      "/images/news/student-debates-modern-medicine-2026/03.png",
+      "/images/news/student-debates-modern-medicine-2026/04.png",
+      "/images/news/student-debates-modern-medicine-2026/05.png",
+      "/images/news/student-debates-modern-medicine-2026/06.png",
+      "/images/news/student-debates-modern-medicine-2026/07.png"
+    ],
+    "title": {
+      "ru": "В БММИ прошли студенческие дебаты о спорных вопросах современной медицины",
+      "en": "BMMI Held Student Debates on Controversial Issues in Modern Medicine",
+      "kg": "БММИде заманбап медицинанын талаштуу маселелери боюнча студенттик дебаттар өттү"
+    },
+    "excerpt": {
+      "ru": "18 марта 2026 года на базе БММИ прошли студенческие дебаты на тему «Спорные вопросы современной медицины».",
+      "en": "On March 18, 2026, BMMI hosted student debates on the topic “Controversial Issues in Modern Medicine.”",
+      "kg": "2026-жылдын 18-мартында БММИ базасында «Заманбап медицинанын талаштуу маселелери» темасында студенттик дебаттар өттү."
+    },
+    "content": {
+      "ru": [
+        "18 марта 2026 года на базе БММИ прошли студенческие дебаты на тему «Спорные вопросы современной медицины».",
+        "В дебатах приняли участие студенты БММИ. Участвовали две команды: команда А и команда В.",
+        "В состав команды А вошли Gnanasri Gokanakonda, группа GM-1-22s; Dinagaran Eswaran, группа GM-1-22s; Kusuma Raju, группа GM-3-22s; Gungun Jain, группа GM-1-23f; Likhitha Avula, группа GM-1-25s.",
+        "В состав команды В вошли Vishal Mandloi, группа GM-2-22s; Deep Patidar, группа GM-3-23s; Swapnil Damor, группа GM-1-23s; Hardik Chaudhary, группа GM-1-23s; Sangitha, группа GM-6-23s.",
+        "В ходе дебатов были рассмотрены три темы: легализация эвтаназии для пациентов с терминальными заболеваниями, допустимость абортов в третьем триместре при любых обстоятельствах, а также использование энергетических напитков и психотропных препаратов как средств повышения учебной успеваемости.",
+        "Обсуждение показало, что вопрос эвтаназии остаётся сложным и неоднозначным: сторонники подчёркивали гуманность и право выбора, тогда как противники обращали внимание на риски и моральные ограничения.",
+        "По теме абортов в третьем триместре участники пришли к выводу, что проведение абортов на поздних сроках может быть оправдано только в исключительных медицинских случаях, а не при любых обстоятельствах.",
+        "По вопросу энергетических напитков и психотропных препаратов участники отметили, что краткосрочные преимущества возможны, однако они сопровождаются значительными рисками для здоровья и спорными этическими аспектами.",
+        "Победителем дебатов стала команда В: Vishal Mandloi, Deep Patidar, Swapnil Damor, Hardik Chaudhary и Sangitha."
+      ],
+      "en": [
+        "On March 18, 2026, BMMI hosted student debates on the topic “Controversial Issues in Modern Medicine.”",
+        "BMMI students participated in the debates. Two teams took part: Team A and Team B.",
+        "Team A included Gnanasri Gokanakonda, group GM-1-22s; Dinagaran Eswaran, group GM-1-22s; Kusuma Raju, group GM-3-22s; Gungun Jain, group GM-1-23f; and Likhitha Avula, group GM-1-25s.",
+        "Team B included Vishal Mandloi, group GM-2-22s; Deep Patidar, group GM-3-23s; Swapnil Damor, group GM-1-23s; Hardik Chaudhary, group GM-1-23s; and Sangitha, group GM-6-23s.",
+        "During the debates, three topics were discussed: whether euthanasia should be legalized for patients with terminal illnesses, whether third-trimester abortions are acceptable under any circumstances, and whether energy drinks and psychotropic drugs can be considered a means of improving academic performance.",
+        "The discussion showed that euthanasia remains a complex and controversial issue: supporters emphasized humanity and the right to choose, while opponents focused on risks and moral limitations.",
+        "Regarding third-trimester abortions, participants concluded that late-term abortions may be justified only in exceptional medical cases, not under any circumstances.",
+        "On the issue of energy drinks and psychotropic drugs, participants noted that short-term advantages may be possible, but they are accompanied by significant health risks and controversial ethical aspects.",
+        "Team B won the debates: Vishal Mandloi, Deep Patidar, Swapnil Damor, Hardik Chaudhary, and Sangitha."
+      ],
+      "kg": [
+        "2026-жылдын 18-мартында БММИ базасында «Заманбап медицинанын талаштуу маселелери» темасында студенттик дебаттар өттү.",
+        "Дебаттарга БММИ студенттери катышты. Эки команда катышты: А командасы жана В командасы.",
+        "А командасынын курамына Gnanasri Gokanakonda, GM-1-22s тобу; Dinagaran Eswaran, GM-1-22s тобу; Kusuma Raju, GM-3-22s тобу; Gungun Jain, GM-1-23f тобу; Likhitha Avula, GM-1-25s тобу кирди.",
+        "В командасынын курамына Vishal Mandloi, GM-2-22s тобу; Deep Patidar, GM-3-23s тобу; Swapnil Damor, GM-1-23s тобу; Hardik Chaudhary, GM-1-23s тобу; Sangitha, GM-6-23s тобу кирди.",
+        "Дебаттардын жүрүшүндө үч тема талкууланды: терминалдык оорулары бар бейтаптар үчүн эвтаназияны мыйзамдаштыруу, үчүнчү триместрде абортко бардык жагдайларда уруксат берүү маселеси, ошондой эле окуудагы жетишкендикти жогорулатуу үчүн энергетикалык суусундуктарды жана психотроптук препараттарды колдонуу.",
+        "Талкуу эвтаназия маселеси татаал жана бир тараптуу эмес экенин көрсөттү: колдоочулар гумандуулукту жана тандоо укугун белгилешсе, каршы тарап тобокелдиктерге жана моралдык чектөөлөргө көңүл бурду.",
+        "Үчүнчү триместрдеги аборт маселеси боюнча катышуучулар кеч мөөнөттөгү аборттор бардык жагдайларда эмес, өзгөчө медициналык учурларда гана негиздүү болушу мүмкүн деген тыянакка келишти.",
+        "Энергетикалык суусундуктар жана психотроптук препараттар боюнча катышуучулар кыска мөөнөттүү артыкчылыктар болушу мүмкүн экенин, бирок алар ден соолук үчүн олуттуу тобокелдиктер жана этикалык талаштуу аспекттер менен коштолорун белгилешти.",
+        "Дебаттарда В командасы жеңишке жетти: Vishal Mandloi, Deep Patidar, Swapnil Damor, Hardik Chaudhary жана Sangitha."
+      ]
+    }
+  },
+  {
+    "id": "bmmi-chess-tournament-2026",
+    "date": "2026-04-08",
+    "coverImage": "/images/news/bmmi-chess-tournament-2026/cover.png",
+    "images": [
+      "/images/news/bmmi-chess-tournament-2026/cover.png",
+      "/images/news/bmmi-chess-tournament-2026/01.png",
+      "/images/news/bmmi-chess-tournament-2026/02.png",
+      "/images/news/bmmi-chess-tournament-2026/03.png",
+      "/images/news/bmmi-chess-tournament-2026/04.png",
+      "/images/news/bmmi-chess-tournament-2026/05.png",
+      "/images/news/bmmi-chess-tournament-2026/06.png",
+      "/images/news/bmmi-chess-tournament-2026/07.png",
+      "/images/news/bmmi-chess-tournament-2026/08.png",
+      "/images/news/bmmi-chess-tournament-2026/09.png",
+      "/images/news/bmmi-chess-tournament-2026/10.png"
+    ],
+    "title": {
+      "ru": "Интеллектуальная битва на досках: в БММИ прошёл шахматный турнир",
+      "en": "Battle of Minds on the Board: BMMI Held a Chess Tournament",
+      "kg": "Тактадагы интеллектуалдык таймаш: БММИде шахмат турнири өттү"
+    },
+    "excerpt": {
+      "ru": "8–9 апреля 2026 года на базе БММИ состоялся шахматный турнир, объединивший студентов, увлечённых интеллектуальной игрой.",
+      "en": "On April 8–9, 2026, BMMI hosted a chess tournament that brought together students passionate about the intellectual game.",
+      "kg": "2026-жылдын 8–9-апрелинде БММИ базасында интеллектуалдык оюнга кызыккан студенттерди бириктирген шахмат турнири өттү."
+    },
+    "content": {
+      "ru": [
+        "С 8 по 9 апреля 2026 года на базе Бишкекского международного медицинского института состоялось захватывающее шахматное состязание.",
+        "В эти дни в институте прошёл шахматный турнир, который объединил студентов, увлечённых этой древней интеллектуальной игрой.",
+        "От начинающих до опытных игроков — каждый участник получил возможность проявить себя на шахматной арене.",
+        "Атмосфера турнира была наполнена азартом и духом соперничества, но при этом сохранялась дружеская и поддерживающая обстановка.",
+        "Участники продемонстрировали не только тактическое мышление, но и выдержку, ведь каждая партия требовала максимальной концентрации.",
+        "Шахматный турнир стал настоящим праздником для ума и отличной возможностью для студентов БММИ показать свои интеллектуальные способности вне учебных аудиторий."
+      ],
+      "en": [
+        "From April 8 to 9, 2026, an exciting chess competition was held at Bishkek International Medical Institute.",
+        "During these days, the institute hosted a chess tournament that brought together students passionate about this ancient intellectual game.",
+        "From beginners to experienced players, every participant had the opportunity to show their skills on the chessboard.",
+        "The atmosphere of the tournament was filled with excitement and competitive spirit, while remaining friendly and supportive.",
+        "Participants demonstrated not only tactical thinking, but also patience and self-control, as every game required maximum concentration.",
+        "The chess tournament became a true celebration of intellect and a great opportunity for BMMI students to demonstrate their abilities outside the classroom."
+      ],
+      "kg": [
+        "2026-жылдын 8–9-апрелинде Бишкек эл аралык медициналык институтунун базасында кызыктуу шахмат мелдеши өттү.",
+        "Бул күндөрү институтта шахмат турнири уюштурулуп, бул байыркы интеллектуалдык оюнга кызыккан студенттерди бириктирди.",
+        "Жаңы баштагандардан тартып тажрыйбалуу оюнчуларга чейин ар бир катышуучу шахмат тактасында өз жөндөмүн көрсөтүүгө мүмкүнчүлүк алды.",
+        "Турнирдин атмосферасы атаандаштык духуна жана кызыгууга толуп турду, ошол эле учурда достук жана колдоо маанайы сакталды.",
+        "Катышуучулар тактикалык ой жүгүртүүнү гана эмес, сабырдуулукту да көрсөтүштү, анткени ар бир партия максималдуу көңүл бурууну талап кылды.",
+        "Шахмат турнири акыл үчүн чыныгы майрам болуп, БММИ студенттерине окуу аудиторияларынан тышкары интеллектуалдык жөндөмдөрүн көрсөтүүгө мыкты мүмкүнчүлүк берди."
+      ]
+    }
+  },
+  {
+    "id": "green-future-eco-conference-2026",
+    "date": "2026-04-22",
+    "coverImage": "/images/news/green-future-eco-conference-2026/cover.png",
+    "images": [
+      "/images/news/green-future-eco-conference-2026/cover.png",
+      "/images/news/green-future-eco-conference-2026/01.png",
+      "/images/news/green-future-eco-conference-2026/02.png",
+      "/images/news/green-future-eco-conference-2026/03.png",
+      "/images/news/green-future-eco-conference-2026/04.png",
+      "/images/news/green-future-eco-conference-2026/05.png",
+      "/images/news/green-future-eco-conference-2026/06.png"
+    ],
+    "title": {
+      "ru": "Студенты БММИ приняли участие в международной эко-конференции «Форум зелёного будущего»",
+      "en": "BMMI Students Participated in the International Eco-Conference “Green Future Forum”",
+      "kg": "БММИ студенттери «Жашыл келечек форуму» эл аралык эко-конференциясына катышты"
+    },
+    "excerpt": {
+      "ru": "22 апреля 2026 года студенты БММИ приняли участие в международной студенческой эко-конференции в рамках проекта ERASMUS+ GREEN KG.",
+      "en": "On April 22, 2026, BMMI students participated in an international student eco-conference as part of the ERASMUS+ GREEN KG project.",
+      "kg": "2026-жылдын 22-апрелинде БММИ студенттери ERASMUS+ GREEN KG долбоорунун алкагында эл аралык студенттик эко-конференцияга катышты."
+    },
+    "content": {
+      "ru": [
+        "22 апреля 2026 года на базе Международного университета Кыргызстана состоялась международная студенческая эко-конференция в рамках проекта ERASMUS+ GREEN KG «Форум зелёного будущего: студенты — лидеры устойчивых изменений».",
+        "От Бишкекского международного медицинского института в мероприятии приняли участие студенты Deep Patidar, 6 семестр, GM 3-23, и Vishal Mandloi, 8 семестр, GM 2-22s.",
+        "Научное руководство и сопровождение осуществлял преподаватель-наставник Максутали уулу Айбек.",
+        "Участие студентов в конференции способствовало расширению их знаний в области устойчивого развития, экологических инициатив и международного сотрудничества.",
+        "Мероприятие также помогло студентам развить исследовательские и коммуникативные навыки, необходимые для участия в современных междисциплинарных проектах."
+      ],
+      "en": [
+        "On April 22, 2026, the International University of Kyrgyzstan hosted the international student eco-conference “Green Future Forum: Students as Leaders of Sustainable Change” as part of the ERASMUS+ GREEN KG project.",
+        "Bishkek International Medical Institute was represented by students Deep Patidar, 6th semester, GM 3-23, and Vishal Mandloi, 8th semester, GM 2-22s.",
+        "Scientific guidance and support were provided by mentor-teacher Aibek Maksutali uulu.",
+        "Participation in the conference helped students expand their knowledge in sustainable development, environmental initiatives, and international cooperation.",
+        "The event also contributed to the development of students’ research and communication skills needed for participation in modern interdisciplinary projects."
+      ],
+      "kg": [
+        "2026-жылдын 22-апрелинде Кыргызстандын эл аралык университетинин базасында ERASMUS+ GREEN KG долбоорунун алкагында «Жашыл келечек форуму: студенттер — туруктуу өзгөрүүлөрдүн лидерлери» аттуу эл аралык студенттик эко-конференция өттү.",
+        "Бишкек эл аралык медициналык институтунан иш-чарага Deep Patidar, 6-семестр, GM 3-23 жана Vishal Mandloi, 8-семестр, GM 2-22s катышты.",
+        "Илимий жетекчилик жана коштоо окутуучу-наставник Максутали уулу Айбек тарабынан жүргүзүлдү.",
+        "Студенттердин конференцияга катышуусу алардын туруктуу өнүгүү, экологиялык демилгелер жана эл аралык кызматташтык жаатындагы билимдерин кеңейтүүгө өбөлгө түздү.",
+        "Иш-чара ошондой эле студенттердин заманбап дисциплиналар аралык долбоорлорго катышуу үчүн зарыл болгон изилдөөчүлүк жана коммуникативдик көндүмдөрүн өнүктүрүүгө жардам берди."
+      ]
+    }
   }
 ]

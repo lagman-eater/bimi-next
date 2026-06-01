@@ -1,10 +1,42 @@
 import { notFound } from "next/navigation";
-import { getDictionary } from "./dictionaries";
+import { getTranslations } from "next-intl/server"; // Add getTranslations
+import type { Metadata } from "next";
 import HomePageMain from "../../components/HomePageMain/HomePageMain";
 import { NextPage } from "next";
+import { getDictionary } from "./dictionaries";
 
 interface PageProps {
   params: { lang: "en" | "ru" | "kg" };
+}
+
+// Homepage-specific localized metadata (overrides layout)
+export async function generateMetadata({
+  params,
+}: PageProps): Promise<Metadata> {
+  const { lang } = params;
+  const t = await getTranslations({ locale: lang, namespace: "meta-home" });
+
+  const baseUrl = "https://bimi.edu.kg"; // Your domain
+
+  return {
+    title: t("title"),
+    description: t("description"),
+    keywords: t("keywords"),
+    alternates: {
+      canonical: `${baseUrl}/${lang}`,
+    },
+    openGraph: {
+      title: t("title"),
+      description: t("description"),
+      url: `${baseUrl}/${lang}`,
+      images: [`${baseUrl}/images/og-image.jpg`],
+    },
+    twitter: {
+      title: t("title"),
+      description: t("description"),
+      images: [`${baseUrl}/images/og-image.jpg`],
+    },
+  };
 }
 
 const Home: NextPage<PageProps> = async ({ params }) => {

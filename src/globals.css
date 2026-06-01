@@ -2,6 +2,149 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Custom properties must be defined BEFORE @layer base to resolve @apply */
+@layer base {
+  :root {
+    --background: 0 0% 100%; /* White */
+    --foreground: 221 67% 20%; /* bimi-dark-blue */
+    --card: 0 0% 100%;
+    --card-foreground: 221 67% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 221 67% 20%;
+    /* Primary brand colors - Aligned with bimi-blue */
+    --primary: 229 82% 42%; /* #1C41B0 */
+    --primary-foreground: 0 0% 100%; /* White */
+    --primary-dark: 221 67% 20%; /* #0F2149, bimi-dark-blue */
+    --primary-light: 229 82% 52%; /* Lighter bimi-blue, ~#4062D6 */
+    --secondary: 214 95% 93%;
+    --secondary-foreground: 221 67% 20%;
+    --muted: 214 32% 91%;
+    --muted-foreground: 221 67% 40%;
+    --accent: 229 82% 95%; /* Very light bimi-blue, ~#E7EBFC */
+    --accent-foreground: 229 82% 42%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 32% 91%; /* Enables border-border */
+    --input: 214 32% 91%;
+    --ring: 229 82% 42%; /* bimi-blue */
+    --radius: 0.5rem;
+    /* Header specific */
+    --header-bg: 0 0% 100%;
+    --header-bg-blur: 0 0% 100% / 0.8;
+    --header-shadow: 0 4px 4px rgba(0, 0, 0, 0.25); /* Your custom header shadow */
+    --header-border: 214 32% 91%;
+    /* Menu */
+    --menu-hover: 231 99% 57%; /* bimi-hover-blue, #2857FE */
+    --menu-active: 229 82% 42%; /* bimi-blue */
+    /* Gradients */
+    --gradient-primary: linear-gradient(
+      135deg,
+      hsl(229 82% 42%),
+      hsl(229 82% 52%)
+    );
+    --gradient-subtle: linear-gradient(
+      180deg,
+      hsl(0 0% 100%),
+      hsl(214 95% 97%)
+    );
+    --gradient-glass: linear-gradient(
+      135deg,
+      hsl(0 0% 100% / 0.9),
+      hsl(0 0% 100% / 0.7)
+    );
+    /* Animations */
+    --transition-base: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-spring: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 221 67% 20%; /* bimi-dark-blue */
+    --sidebar-primary: 229 82% 42%; /* bimi-blue */
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 229 82% 95%; /* Light bimi-blue */
+    --sidebar-accent-foreground: 229 82% 42%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 229 82% 42%; /* bimi-blue */
+  }
+
+  .dark {
+    --background: 221 67% 20%; /* bimi-dark-blue */
+    --foreground: 210 40% 98%;
+    --card: 221 67% 20%;
+    --card-foreground: 210 40% 98%;
+    --popover: 221 67% 20%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 229 82% 42%; /* bimi-blue */
+    --primary-foreground: 0 0% 98%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 229 82% 42%; /* bimi-blue */
+    --sidebar-background: 221 67% 20%; /* bimi-dark-blue */
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 229 82% 42%; /* bimi-blue */
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 217.2 32.6% 17.5%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 217.2 32.6% 17.5%;
+    --sidebar-ring: 229 82% 42%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
 @keyframes burgerSlideOpen {
   from {
     left: -100%;
@@ -20,12 +163,35 @@
   }
 }
 
+.animate-fade-in {
+  animation: fade-in 0.6s ease-out forwards;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+.animate-pulse {
+  animation: pulse 4s ease-in-out infinite;
+}
+
 .animate-burgerSlideOpen {
   animation: burgerSlideOpen 0.3s linear forwards;
 }
 
 .animate-burgerSlideClose {
   animation: burgerSlideClose 0.3s linear forwards;
+}
+
+.delay-100 {
+  animation-delay: 100ms;
+}
+.delay-200 {
+  animation-delay: 200ms;
+}
+.delay-1000 {
+  animation-delay: 1000ms;
 }
 
 .swiper-button-next,

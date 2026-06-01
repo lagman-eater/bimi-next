@@ -12,48 +12,53 @@ export default function Staff({ messages, lang }: StaffProps) {
     {
       name: messages.Institute.Org.Adm.List.Item1.Name,
       post: messages.Institute.Org.Adm.List.Item1.Text,
-      img: "/images/orgAdm1.png",
+      img: "/images/institute/administration/staff/optimized/orgAdm1.webp",
     },
     {
       name: messages.Institute.Org.Adm.List.Item2.Name,
       post: messages.Institute.Org.Adm.List.Item2.Text,
-      img: "/images/orgAdmZh.png",
+      img: "/images/institute/administration/staff/optimized/orgAdmZh.webp",
     },
     {
       name: messages.Institute.Org.Adm.List.Item6.Name,
       post: messages.Institute.Org.Adm.List.Item6.Text,
-      img: "/images/orgAdm6.png",
+      img: "/images/institute/administration/staff/optimized/orgAdm6.webp",
     },
     {
       name: messages.Institute.Org.Adm.List.Item3.Name,
       post: messages.Institute.Org.Adm.List.Item3.Text,
-      img: "/images/nurzat.png",
+      img: "/images/institute/administration/staff/optimized/nurzat.webp",
     },
     {
       name: messages.Institute.Org.Adm.List.Item8.Name,
       post: messages.Institute.Org.Adm.List.Item8.Text,
-      img: "/images/saltanat.png",
+      img: "/images/institute/administration/staff/optimized/saltanat.webp",
     },
     {
       name: messages.Institute.Org.Adm.List.Item4.Name,
       post: messages.Institute.Org.Adm.List.Item4.Text,
-      img: "/images/orgAdm4.png",
-    },
-    {
-      name: messages.Institute.Org.Adm.List.Item5.Name,
-      post: messages.Institute.Org.Adm.List.Item5.Text,
-      img: "/images/orgAdm5.png",
+      img: "/images/institute/administration/staff/optimized/orgAdm4.webp",
     },
     {
       name: messages.Institute.Org.Adm.List.Item7.Name,
       post: messages.Institute.Org.Adm.List.Item7.Text,
-      img: "/images/orgAdm7.png",
+      img: "/images/institute/administration/staff/optimized/orgAdm7.webp",
+    },
+    {
+      name: messages.Institute.Org.Adm.List.Item5.Name,
+      post: messages.Institute.Org.Adm.List.Item5.Text,
+      img: "/images/institute/administration/staff/optimized/orgAdm5.webp",
     },
     {
       name: messages.Institute.Org.Adm.List.Item9.Name,
       post: messages.Institute.Org.Adm.List.Item9.Text,
-      img: "/images/orgAdm9.png",
+      img: "/images/institute/administration/staff/optimized/orgAdm9.webp",
     },
+    {
+      name: messages.Institute.Org.Adm.List.Item10.Name,
+      post: messages.Institute.Org.Adm.List.Item10.Text,
+      img: "/images/institute/administration/staff/optimized/pic1.webp",
+    }
   ];
   return (
     <section className="w-full px-4 sm:px-10 py-10">
@@ -75,10 +80,10 @@ export default function Staff({ messages, lang }: StaffProps) {
                 className="w-full h-full object-cover object-center"
               />
             </div>
-            <p className="text-[18px] sm:text-[20px] font-bold font-[PT_Serif] text-[#0f2149] mt-4 mb-2">
+            <p className="text-[18px] sm:text-[20px] font-bold font-[PT_Serif] text-[#0f2149] mt-4 mb-2 text-start">
               {staff.name}
             </p>
-            <p className="text-[15px] sm:text-[16px] font-normal font-[PT_Sans] text-[rgb(70,70,70)] pt-1">
+            <p className="text-[15px] sm:text-[16px] font-normal font-[PT_Sans] text-[rgb(70,70,70)] pt-1 text-start">
               {staff.post}
             </p>
           </div>

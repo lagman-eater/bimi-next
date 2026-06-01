@@ -12,25 +12,29 @@ export default function Management({ messages, lang }: ManagementProps) {
     {
       name: messages.Institute.Org.Man.List.Item1.Name,
       title: messages.Institute.Org.Man.List.Item1.Text,
-      img: "/images/ildar_sam_resized.JPG",
+      img: "/images/institute/administration/management/ildar_sam_resized.JPG",
     },
     {
       name: messages.Institute.Org.Man.List.Item2.Name,
       title: messages.Institute.Org.Man.List.Item2.Text,
       email: "rector@bimi.edu.kg",
       moreLink: "/en/institute/rector_eng",
-      img: "/images/rector.png",
+      img: "/images/institute/administration/management/rector.png",
     },
     {
       name: messages.Institute.Org.Man.List.Item3.Name,
       title: messages.Institute.Org.Man.List.Item3.Text,
-      email: "vice.rector@bimi.edu.kg",
-      img: "/images/vice-rector.png",
+      img: "/images/institute/administration/management/orgMan2.png",
     },
     {
       name: messages.Institute.Org.Man.List.Item4.Name,
       title: messages.Institute.Org.Man.List.Item4.Text,
-      img: "/images/orgMan4.png",
+      img: "/images/institute/administration/management/orgMan4.png",
+    },
+    {
+      name: messages.Institute.Org.Man.List.Item5.Name,
+      title: messages.Institute.Org.Man.List.Item5.Text,
+      img: "/images/institute/administration/management/orgMan5.png",
     },
   ];
   return (

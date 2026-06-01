@@ -3,15 +3,23 @@
 import { useEffect, useRef } from "react";
 import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Autoplay, Pagination } from "swiper/modules";
+import { Navigation, Autoplay } from "swiper/modules";
+import dynamic from "next/dynamic";
+import AOS from "aos";
+import { PlayCircle } from "lucide-react";
+import NewsList from "../News/NewsList";
+
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import styles from "./HomePageMain.module.css";
-import dynamic from "next/dynamic";
-import AOS from "aos";
 import "aos/dist/aos.css";
-import NewsList from "../News/NewsList";
+
+import styles from "./HomePageMain.module.css";
+
+const GeneralMedicineCarousel = dynamic(
+  () => import("./GeneralMedicineCarousel"),
+  { ssr: false }
+);
 
 export default function HomePageMain({
   messages,
@@ -22,22 +30,64 @@ export default function HomePageMain({
 }) {
   const prevRef = useRef<HTMLDivElement>(null);
   const nextRef = useRef<HTMLDivElement>(null);
-  const videoRef = useRef<HTMLDivElement>(null);
-
-  const GeneralMedicineCarousel = dynamic(
-    () => import("./GeneralMedicineCarousel"),
-    { ssr: false }
-  );
-
-  const images = [
-    "/images/car1.png",
-    "/images/car2.png",
-    "/images/car3.png",
-    "/images/car4.png",
-    "/images/car5.png",
-  ];
 
   const dict = messages.HomePageMain;
+  const slideSuffix = lang === "en" ? "Eng" : "Ru";
+
+  const mainVideoSrc =
+    lang === "ru"
+      ? "/videos/main/vid1RU.mp4"
+      : lang === "kg"
+      ? "/videos/main/vid1KG.mp4"
+      : "/videos/main/vid1EN.mp4";
+
+  // const mainVideoDict = dict.MainVideo || {
+  //   Eyebrow:
+  //     lang === "ru"
+  //       ? "Видео о БММИ"
+  //       : lang === "kg"
+  //       ? "БММИ жөнүндө видео"
+  //       : "BMMI Video",
+  //   Title:
+  //     lang === "ru"
+  //       ? "Бишкекский международный медицинский институт"
+  //       : lang === "kg"
+  //       ? "Бишкек эл аралык медициналык институту"
+  //       : "Bishkek International Medical Institute",
+  //   Description:
+  //     lang === "ru"
+  //       ? "Короткое видео о жизни института, образовательной среде и возможностях для студентов БММИ."
+  //       : lang === "kg"
+  //       ? "Институттун жашоосу, билим берүү чөйрөсү жана БММИ студенттери үчүн мүмкүнчүлүктөр тууралуу кыска видео."
+  //       : "A short video about institute life, the educational environment, and opportunities for BMMI students.",
+  //   Items:
+  //     lang === "ru"
+  //       ? [
+  //           "Современная образовательная среда",
+  //           "Практическая подготовка студентов",
+  //           "Активная студенческая жизнь",
+  //           "Международное медицинское образование",
+  //         ]
+  //       : lang === "kg"
+  //       ? [
+  //           "Заманбап билим берүү чөйрөсү",
+  //           "Студенттердин практикалык даярдыгы",
+  //           "Активдүү студенттик жашоо",
+  //           "Эл аралык медициналык билим берүү",
+  //         ]
+  //       : [
+  //           "Modern educational environment",
+  //           "Practical student training",
+  //           "Active student life",
+  //           "International medical education",
+  //         ],
+  // };
+
+  const viewAllNewsLabel = {
+    ru: "Посмотреть все новости",
+    en: "View all news",
+    kg: "Бардык жаңылыктарды көрүү",
+  };
 
   useEffect(() => {
     if (typeof window !== "undefined") {
@@ -47,47 +97,18 @@ export default function HomePageMain({
     }
   }, []);
 
-  useEffect(() => {
-    const videoContainer = videoRef.current;
-    const placeholder = videoContainer?.querySelector(
-      ".about__video-placeholder"
-    );
-    if (!videoContainer || !placeholder) return;
-
-    const handleClick = () => {
-      const iframe = document.createElement("iframe");
-      iframe.setAttribute("width", "100%");
-      iframe.setAttribute("height", "100%");
-      iframe.setAttribute(
-        "src",
-        "https://www.youtube.com/embed/SfmUbr7PXBg?autoplay=1&rel=0&showinfo=0&modestbranding=1"
-      );
-      iframe.setAttribute("title", "BIMI Video");
-      iframe.setAttribute("frameborder", "0");
-      iframe.setAttribute("allow", "autoplay; fullscreen");
-
-      videoContainer.innerHTML = "";
-      videoContainer.appendChild(iframe);
-    };
-
-    videoContainer.addEventListener("click", handleClick);
-    return () => {
-      videoContainer.removeEventListener("click", handleClick);
-    };
-  }, []);
-
   const buttonItems = [
     {
       label: dict.Upper.List.Item1,
-      href: "/en/institute/institute/normative-documents",
+      href: `/${lang}/institute/normative-documents`,
     },
     {
       label: dict.Upper.List.Item2,
-      href: "/en/abiturients/rules-for-docs",
+      href: `/${lang}/abiturients/rules-for-docs`,
     },
     {
       label: dict.Upper.List.Item3,
-      href: "/en/hrc/main",
+      href: `/${lang}/hrc/main`,
     },
     {
       label: dict.Upper.List.Item4,
@@ -97,23 +118,19 @@ export default function HomePageMain({
   ];
 
   const renderButtons = () => (
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 px-4 max-w-[900px] mx-auto">
+    <div className="mx-auto grid max-w-6xl grid-cols-1 gap-4 px-4 sm:grid-cols-2 lg:grid-cols-4">
       {buttonItems.map(({ label, href, external }) => (
-        <div
+        <a
           key={label}
-          className="item_block w-full h-[100px] bg-white rounded-lg shadow-[0_4px_20px_rgba(107,139,175,0.25)]"
+          href={href}
+          className="group flex min-h-[104px] items-center justify-center rounded-[2rem] border border-border bg-background px-5 py-5 text-center text-base font-bold leading-6 text-[#17395F] shadow-sm transition-all duration-200 hover:-translate-y-1 hover:border-primary/30 hover:bg-[#304C9C] hover:text-white hover:shadow-md"
+          {...(external && {
+            target: "_blank",
+            rel: "noopener noreferrer",
+          })}
         >
-          <a
-            href={href}
-            className="first-slide-btn block w-full h-full font-pt-serif text-lg text-[#17395F] rounded-lg text-center leading-[28px] pt-7 px-5 transition duration-300 hover:bg-[#1c41b0] hover:text-white"
-            {...(external && {
-              target: "_blank",
-              rel: "noopener noreferrer",
-            })}
-          >
-            {label}
-          </a>
-        </div>
+          {label}
+        </a>
       ))}
     </div>
   );
@@ -121,7 +138,6 @@ export default function HomePageMain({
   return (
     <>
       <div className="relative lg:min-h-[300px]">
-        {/* Swiper Carousel */}
         <Swiper
           className={`${styles.mySwiper} swiper`}
           modules={[Navigation, Autoplay]}
@@ -152,26 +168,26 @@ export default function HomePageMain({
         >
           <SwiperSlide>
             <Image
-              src="/images/1SlideEng.png"
-              alt="Mountains wide view"
+              src={`/images/1Slide${slideSuffix}.png`}
+              alt="BIMI slide"
               width={1200}
               height={500}
-              className="w-full h-full object-cover transition-opacity duration-200"
-              priority
-            />
-          </SwiperSlide>
-          <SwiperSlide>
-            <Image
-              src="/images/3SlideEng.png"
-              alt="Admission wide view"
-              width={1200}
-              height={500}
-              className="w-full h-full object-cover transition-opacity duration-200"
+              className="h-full w-full object-cover transition-opacity duration-200"
               priority
             />
           </SwiperSlide>
 
-          {/* Navigation Buttons */}
+          <SwiperSlide>
+            <Image
+              src={`/images/3Slide${slideSuffix}.png`}
+              alt="BIMI admission slide"
+              width={1200}
+              height={500}
+              className="h-full w-full object-cover transition-opacity duration-200"
+              priority
+            />
+          </SwiperSlide>
+
           <div ref={nextRef} className="swiper-button-next">
             <Image
               src="/images/slider-btn-right.png"
@@ -180,6 +196,7 @@ export default function HomePageMain({
               height={44}
             />
           </div>
+
           <div ref={prevRef} className="swiper-button-prev">
             <Image
               src="/images/slider-btn-left.png"
@@ -190,9 +207,8 @@ export default function HomePageMain({
           </div>
         </Swiper>
 
-        {/* Floating Button Block for lg+ screens */}
         <div
-          className="hidden lg:flex absolute bottom-[-50px] left-0 w-full justify-center z-10"
+          className="absolute bottom-[-52px] left-0 z-10 hidden w-full justify-center lg:flex"
           data-aos="fade-down"
           data-aos-duration="500"
           data-aos-delay="300"
@@ -201,51 +217,84 @@ export default function HomePageMain({
         </div>
       </div>
 
-      <section className="bg-[#F5F6F7] py-16 flex justify-center">
-        <div className="flex flex-col lg:flex-row justify-evenly items-center w-[93%]">
-          <div className="flex flex-col w-full lg:w-[40%] justify-evenly">
-            {/* Inline Buttons on small screens */}
-            <div className="block lg:hidden mb-6">{renderButtons()}</div>
+      <section className="bg-gradient-to-b from-primary/5 via-background to-background px-4 py-16 md:py-20">
+        <div className="container mx-auto">
+          <div className="grid items-center gap-10 lg:grid-cols-[0.95fr_1.05fr]">
+            <div className="order-2 lg:order-1">
+              <div className="block lg:hidden">{renderButtons()}</div>
 
-            <h1 className="text-[48px] font-bold text-[#023072] font-serif mt-10">
-              {dict.Middle.Title}
-            </h1>
-            <div className="flex flex-col mt-6 space-y-6 text-[#3F3F3F] text-[16px] leading-6 font-pt-sans text-justify">
-              <p>{dict.Middle.Text1}</p>
-              <p>{dict.Middle.Text2}</p>
-              <p>{dict.Middle.Text3}</p>
-              <p>{dict.Middle.Text4}</p>
+              <h1 className="text-4xl font-extrabold tracking-tight text-foreground md:text-5xl">
+                {dict.Middle.Title}
+              </h1>
+
+              <div className="mt-6 space-y-5 text-base leading-8 text-muted-foreground">
+                <p>{dict.Middle.Text1}</p>
+                <p>{dict.Middle.Text2}</p>
+                <p>{dict.Middle.Text3}</p>
+                <p>{dict.Middle.Text4}</p>
+              </div>
             </div>
-          </div>
 
-          {/* Video Preview */}
-          <div
-            ref={videoRef}
-            className="about__video relative w-full lg:w-[50%] h-[390px] mt-12 lg:mt-0 overflow-hidden rounded-[10px] cursor-pointer"
-          >
-            <div className="about__video-placeholder absolute w-full h-full top-0 left-0 flex items-center justify-center overflow-hidden rounded-[10px]">
-              <img
-                src="/images/second-slide-video.png"
-                alt="BIMI Video Preview"
-                className="w-full h-full object-cover"
-              />
-              <svg
-                className="about__video-play absolute w-[66px] h-[66px] transition-transform duration-200 ease-in-out"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 66 66"
+            <div className="order-1 overflow-hidden rounded-[2rem] border border-border bg-background p-3 shadow-sm lg:order-2">
+              <video
+                controls
+                preload="metadata"
+                playsInline
+                className="aspect-video w-full rounded-[1.5rem] bg-black object-cover"
               >
-                <circle cx="33" cy="33" r="33" fill="#2857FE" />
-                <path
-                  d="M45.5 30.402c2 1.155 2 4.041 0 5.196L29 45.124c-2 1.155-4.5-.288-4.5-2.598V23.474c0-2.31 2.5-3.753 4.5-2.598l16.5 9.526Z"
-                  fill="#fff"
-                />
-              </svg>
+                <source src={mainVideoSrc} type="video/mp4" />
+              </video>
             </div>
           </div>
         </div>
       </section>
-      <section className="w-full bg-[#F0F4FA] bg-[url('/images/third-slide-bg.png')] bg-no-repeat bg-center bg-[length:20%_24%] py-10">
+
+      {/* <section className="relative overflow-hidden bg-gradient-to-b from-background via-primary/5 to-background px-4 py-16 md:py-20">
+        <div className="pointer-events-none absolute left-1/2 top-10 h-72 w-72 -translate-x-1/2 rounded-full bg-primary/10 blur-3xl" />
+
+        <div className="container relative mx-auto">
+          <div className="grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr]">
+            <div>
+              <p className="mb-5 inline-flex rounded-full border border-primary/20 bg-background/80 px-4 py-2 text-sm font-semibold text-primary shadow-sm backdrop-blur">
+                {mainVideoDict.Eyebrow}
+              </p>
+
+              <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-foreground md:text-5xl">
+                {mainVideoDict.Title}
+              </h2>
+
+              <p className="mt-6 max-w-2xl text-base leading-8 text-muted-foreground md:text-lg">
+                {mainVideoDict.Description}
+              </p>
+
+              <div className="mt-6 grid gap-3 sm:grid-cols-2">
+                {mainVideoDict.Items.map((item: string) => (
+                  <div
+                    key={item}
+                    className="flex gap-3 rounded-2xl bg-background p-4 text-sm leading-6 text-muted-foreground shadow-sm"
+                  >
+                    <PlayCircle className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span>{item}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="overflow-hidden rounded-[2rem] border border-border bg-background p-3 shadow-sm">
+              <video
+                controls
+                preload="metadata"
+                playsInline
+                className="aspect-video w-full rounded-[1.5rem] bg-black object-cover"
+              >
+                <source src={mainVideoSrc} type="video/mp4" />
+              </video>
+            </div>
+          </div>
+        </div>
+      </section> */}
+
+      <section className="w-full bg-[#F0F4FA] bg-[url('/images/third-slide-bg.png')] bg-center bg-no-repeat bg-[length:20%_24%] py-10">
         <div className="px-4 sm:px-10">
           <div
             className="col-12 mb-8"
@@ -253,15 +302,14 @@ export default function HomePageMain({
             data-aos-duration="500"
             data-aos-delay="300"
           >
-            <h1 className="text-[30px] sm:text-[36px] font-bold font-[PT_Serif] text-[#023072] ml-2 sm:ml-6">
+            <h1 className="ml-2 font-[PT_Serif] text-[30px] font-bold text-[#023072] sm:ml-6 sm:text-[36px]">
               {dict.Info.Title1}
               <br className="hidden sm:block" />
               {dict.Info.Title2}
             </h1>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-            {/* Left Image */}
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
             <div
               data-aos="fade-down"
               data-aos-duration="500"
@@ -269,14 +317,13 @@ export default function HomePageMain({
             >
               <img
                 src="/images/car1.png"
-                alt="Right side"
-                className="w-full h-auto rounded-[5px] shadow-md"
+                alt="BIMI"
+                className="h-auto w-full rounded-[2rem] shadow-md"
               />
             </div>
 
-            {/* Left Text Block */}
             <div
-              className="text-[#3F3F3F] font-[PT_Sans] text-justify space-y-4 text-[16px] sm:text-[20px] leading-6"
+              className="space-y-4 text-justify font-[PT_Sans] text-[16px] leading-7 text-[#3F3F3F] sm:text-[20px]"
               data-aos="fade-down"
               data-aos-duration="500"
               data-aos-delay="200"
@@ -286,9 +333,8 @@ export default function HomePageMain({
               <p>{dict.Info.Text3}</p>
             </div>
 
-            {/* Right Text Block */}
             <div
-              className="text-[#3F3F3F] font-[PT_Sans] text-justify space-y-4 text-[16px] sm:text-[20px] leading-6"
+              className="space-y-4 text-justify font-[PT_Sans] text-[16px] leading-7 text-[#3F3F3F] sm:text-[20px]"
               data-aos="fade-down"
               data-aos-duration="500"
               data-aos-delay="0"
@@ -297,7 +343,6 @@ export default function HomePageMain({
               <p>{dict.Info.Text5}</p>
             </div>
 
-            {/* Right Image */}
             <div
               data-aos="fade-down"
               data-aos-duration="500"
@@ -305,23 +350,25 @@ export default function HomePageMain({
             >
               <img
                 src="/images/car3.png"
-                alt="Left side"
-                className="w-full h-auto rounded-[5px] shadow-md"
+                alt="BIMI"
+                className="h-auto w-full rounded-[2rem] shadow-md"
               />
             </div>
           </div>
         </div>
       </section>
+
       <section
         className="w-full bg-[#F0F4FA] py-12"
         data-aos="fade-down"
         data-aos-duration="500"
         data-aos-delay="300"
       >
-        <div className=" mx-auto px-4 sm:px-10">
+        <div className="mx-auto px-4 sm:px-10">
           <GeneralMedicineCarousel />
         </div>
       </section>
+
       <section
         className="w-full bg-white"
         data-aos="fade-up"
@@ -333,35 +380,36 @@ export default function HomePageMain({
           labelNews={messages.HomePageMain.News.Title}
           more={messages.Institute.News.ListMain.More}
           lang={lang}
+          limit={3}
+          withHero={false}
+          showViewAll
+          viewAllLabel={viewAllNewsLabel[lang]}
         />
       </section>
 
       <section
-        className="w-full h-[53vh] mt-12 mb-24 flex items-center justify-center bg-[url('/images/8sllideBG.png')] bg-no-repeat bg-cover bg-center"
+        className="mb-24 mt-12 flex h-[53vh] w-full items-center justify-center bg-[url('/images/8sllideBG.png')] bg-cover bg-center bg-no-repeat"
         data-aos="fade-down"
         data-aos-duration="500"
         data-aos-delay="300"
       >
-        <div className="w-[90%] max-w-7xl flex flex-row justify-between items-center">
-          {/* Left Side */}
-          <div className="text-white w-[55%] sm:w-[60%] md:w-[65%]">
-            <p className="text-[28px] sm:text-[36px] md:text-[44px] lg:text-[48px] font-bold font-montserrat mb-6 leading-tight">
+        <div className="flex w-[90%] max-w-7xl flex-row items-center justify-between">
+          <div className="w-[55%] text-white sm:w-[60%] md:w-[65%]">
+            <p className="mb-6 font-montserrat text-[28px] font-bold leading-tight sm:text-[36px] md:text-[44px] lg:text-[48px]">
               {dict.Enrollment.Title1}
               <br />
               {dict.Enrollment.Title2}
             </p>
-            <div>
-              <a
-                href={`/${lang}/abiturients/rules-for-docs`}
-                className="inline-flex justify-center items-center w-[220px] h-[50px] sm:h-[55px] text-[16px] font-pt-sans font-semibold text-[#1C41B0] bg-white rounded-[15px] shadow-[0_4px_20px_rgba(107,139,175,0.25)] hover:bg-[#1C41B0] hover:text-white transition-all duration-300"
-              >
-                {dict.Enrollment.More}
-              </a>
-            </div>
+
+            <a
+              href={`/${lang}/abiturients/rules-for-docs`}
+              className="inline-flex h-[50px] w-[220px] items-center justify-center rounded-[15px] bg-white text-[16px] font-semibold text-[#1C41B0] shadow-[0_4px_20px_rgba(107,139,175,0.25)] transition-all duration-300 hover:bg-[#1C41B0] hover:text-white sm:h-[55px]"
+            >
+              {dict.Enrollment.More}
+            </a>
           </div>
 
-          {/* Right Side Image */}
-          <div className="w-[40%] sm:w-[35%] md:w-[30%] flex justify-end">
+          <div className="flex w-[40%] justify-end sm:w-[35%] md:w-[30%]">
             <img
               src="/images/eight-slide-img.png"
               alt="Admission visual"

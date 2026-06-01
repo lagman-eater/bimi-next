@@ -8,12 +8,14 @@ import { usePathname } from "next/navigation";
 interface Props {
   lang: string;
   labels: {
+    Schedule: string;
     PointRating: string;
     Life: string;
     Curriculum: string;
     Questionnaire: string;
+    TrustBox: string;
   };
-  messages: any
+  messages: any;
 }
 
 export default function StudentsSidebar({ lang, labels, messages }: Props) {
@@ -33,6 +35,12 @@ export default function StudentsSidebar({ lang, labels, messages }: Props) {
         {messages.Header.HeaderList.ListTitle2}
       </h2>
       <nav className="flex flex-col gap-2">
+        <Link
+          href={`/${lang}/students/schedule`}
+          className={`${active("schedule")} ${linkClass}`}
+        >
+          {labels.Schedule}
+        </Link>
         <Link
           href={`/${lang}/students/point-rating`}
           className={`${active("point-rating")} ${linkClass}`}
@@ -56,6 +64,12 @@ export default function StudentsSidebar({ lang, labels, messages }: Props) {
           className={`${active("questionnaire")} ${linkClass}`}
         >
           {labels.Questionnaire}
+        </Link>
+        <Link
+          href={`/${lang}/students/trust-box`}
+          className={`${active("trust-box")} ${linkClass}`}
+        >
+          {labels.TrustBox}
         </Link>
       </nav>
     </aside>

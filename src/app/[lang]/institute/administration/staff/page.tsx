@@ -7,5 +7,6 @@ export default async function StaffPage({
   params: { lang: "en" | "ru" | "kg" };
 }) {
   const messages = await getDictionary(lang);
+
   return <Staff messages={messages} lang={lang} />;
 }

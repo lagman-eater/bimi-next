@@ -7,4 +7,7 @@ const nextConfig = {
   },
 };
 
-module.exports = nextConfig;
+// Wrap with next-intl plugin (required for getTranslations and i18n config)
+const withNextIntl = require('next-intl/plugin')(/* optional: './src/i18n/request.ts' */)(nextConfig);
+
+module.exports = withNextIntl;

@@ -1,0 +1,35 @@
+.gradient-line {
+  border-left: 2px solid;
+  border-image: linear-gradient(
+    180deg,
+    rgba(40, 87, 254, 0.1) 0%,
+    #2857fe 51.04%,
+    rgba(40, 87, 254, 0.1) 100%
+  );
+  border-image-slice: 1;
+  height: 160px;
+}
+
+.gradient-line-white {
+  border-left: 2px solid;
+  border-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.1) 0%,
+    #ffffff 51.04%,
+    rgba(255, 255, 255, 0.1) 100%
+  );
+  border-image-slice: 1;
+  height: 160px;
+}
+
+.gradient-line {
+  @apply h-[2px] w-full;
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    #2857fe 30%,
+    #2857fe 70%,
+    transparent 100%
+  );
+  /* or whatever colors/opacities you want */
+}

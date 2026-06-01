@@ -75,57 +75,131 @@ export default function Curriculum({
       </div>
 
       {/* Semesters */}
-      <div className="space-y-10">
-        {semesterKeys.map((semKey) => (
-          <div key={semKey}>
-            <h2 className="text-[24px] font-semibold font-[PT_Serif] text-[#0f2149] mb-4">
-              {semLabels[semKey as keyof typeof semLabels]}
-            </h2>
+      {selectedYear === "internship" ? (
+        <div>
+          {/* Internship main description */}
+          <p className="text-gray-700 text-[18px] mb-6">
+            {curriculum.Content.internship.MainText}
+          </p>
 
-            <div className="space-y-4">
-              {semesters[semKey as keyof typeof semesters]?.map(
-                (
-                  subject: {
-                    title: string;
-                    pdf?: string;
-                    details: { title: string; description: string }[];
-                  },
-                  idx: number
-                ) => {
-                  const key = `${semKey}-${idx}`;
-                  const isOpen = openItems[key];
+          {/* Grouped subjects */}
+          {curriculum.Content.internship.Groups.map(
+            (
+              group: {
+                title: string;
+                subjects: {
+                  title: string;
+                  pdf?: string;
+                  details: { title: string; description: string }[];
+                }[];
+              },
+              groupIdx: number
+            ) => (
+              <div key={groupIdx} className="mb-10">
+                <h2 className="text-[24px] font-semibold font-[PT_Serif] text-[#0f2149] mb-4">
+                  {group.title}
+                </h2>
 
-                  return (
-                    <div
-                      key={key}
-                      className="border border-gray-300 rounded-lg overflow-hidden"
-                    >
-                      <button
-                        onClick={() => toggleItem(key)}
-                        className="w-full text-left px-4 py-3 bg-gray-100 hover:bg-gray-200 font-semibold text-[18px] flex justify-between items-center"
+                <div className="space-y-4">
+                  {group.subjects.map((subject, subjIdx) => {
+                    const key = `group-${groupIdx}-subject-${subjIdx}`;
+                    const isOpen = openItems[key];
+
+                    return (
+                      <div
+                        key={key}
+                        className="border border-gray-300 rounded-lg overflow-hidden"
                       >
-                        <span>{subject.title}</span>
-                        {subject.pdf && (
-                          <a
-                            href={subject.pdf}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            onClick={(e) => e.stopPropagation()}
-                            className="ml-2 text-bimi-blue hover:text-blue-800"
-                            title="Open PDF"
-                          >
-                            <FiFileText size={20} />
-                          </a>
-                        )}
-                      </button>
+                        <button
+                          onClick={() => toggleItem(key)}
+                          className="w-full text-left px-4 py-3 bg-gray-100 hover:bg-gray-200 font-semibold text-[18px] flex justify-between items-center"
+                        >
+                          <span>{subject.title}</span>
+                          {subject.pdf && (
+                            <a
+                              href={subject.pdf}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              onClick={(e) => e.stopPropagation()}
+                              className="ml-2 text-bimi-blue hover:text-blue-800"
+                              title="Open PDF"
+                            >
+                              <FiFileText size={20} />
+                            </a>
+                          )}
+                        </button>
 
-                      {isOpen && (
-                        <div className="px-4 py-3 bg-white space-y-3">
-                          {subject.details.map(
-                            (
-                              item: { title: string; description: string },
-                              i: number
-                            ) => (
+                        {isOpen && (
+                          <div className="px-4 py-3 bg-white space-y-3">
+                            {subject.details?.length > 0 ? (
+                              subject.details.map((detail, i) => (
+                                <div key={i}>
+                                  <p className="text-[16px] text-gray-700">
+                                    <span className="font-semibold">
+                                      {detail.title}
+                                    </span>
+                                    {": "}
+                                    {detail.description}
+                                  </p>
+                                </div>
+                              ))
+                            ) : (
+                              <p className="text-[16px] text-gray-600 italic">
+                                No details provided.
+                              </p>
+                            )}
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            )
+          )}
+        </div>
+      ) : (
+        // ✅ Existing regular year semester rendering here (unchanged)
+        <div className="space-y-10">
+          {semesterKeys.map((semKey) => (
+            <div key={semKey}>
+              <h2 className="text-[24px] font-semibold font-[PT_Serif] text-[#0f2149] mb-4">
+                {semLabels[semKey as keyof typeof semLabels]}
+              </h2>
+
+              <div className="space-y-4">
+                {semesters[semKey as keyof typeof semesters]?.map(
+                  (subject, idx) => {
+                    const key = `${semKey}-${idx}`;
+                    const isOpen = openItems[key];
+
+                    return (
+                      <div
+                        key={key}
+                        className="border border-gray-300 rounded-lg overflow-hidden"
+                      >
+                        <button
+                          onClick={() => toggleItem(key)}
+                          className="w-full text-left px-4 py-3 bg-gray-100 hover:bg-gray-200 font-semibold text-[18px] flex justify-between items-center"
+                        >
+                          <span>{subject.title}</span>
+                          {subject.pdf && (
+                            <a
+                              href={subject.pdf}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              onClick={(e) => e.stopPropagation()}
+                              className="ml-2 text-bimi-blue hover:text-blue-800"
+                              title="Open PDF"
+                            >
+                              <FiFileText size={20} />
+                            </a>
+                          )}
+                        </button>
+
+                        {isOpen && (
+                          <div className="px-4 py-3 bg-white space-y-3">
+                            {subject.details.map((item, i) => (
                               <div key={i}>
                                 <p className="text-[16px] text-gray-700">
                                   <span className="font-semibold">
@@ -135,18 +209,18 @@ export default function Curriculum({
                                   {item.description}
                                 </p>
                               </div>
-                            )
-                          )}
-                        </div>
-                      )}
-                    </div>
-                  );
-                }
-              )}
+                            ))}
+                          </div>
+                        )}
+                      </div>
+                    );
+                  }
+                )}
+              </div>
             </div>
-          </div>
-        ))}
-      </div>
+          ))}
+        </div>
+      )}
     </section>
   );
 }

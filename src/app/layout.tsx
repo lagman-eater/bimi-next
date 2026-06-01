@@ -1,15 +1,56 @@
 import { ReactNode } from "react";
+import type { Metadata } from "next";
+import { Inter } from "next/font/google";
+import "../globals.css";
 
-export const metadata = {
-  title: "Your Site Title",
-  description: "Your site description here",
+const inter = Inter({ subsets: ["latin", "cyrillic"] });
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://bimi.edu.kg"),
+  title: {
+    default: "BIMI Medical Institute",
+    template: "%s | BIMI Medical Institute",
+  },
+  description:
+    "Bishkek International Medical Institute offers world-class medical education and training programs.",
+  keywords:
+    "medical institute, BIMI, medical education, healthcare training, Bishkek, Kyrgyzstan",
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+    apple: "/favicon.ico",
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "BIMI Medical Institute",
+    images: [
+      {
+        url: "/images/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "BIMI Medical Institute",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/images/og-image.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  manifest: "/manifest.json",
+  themeColor: "#023072",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
-      <head />
-      <body>{children}</body>
+      <body className={`${inter.className} min-h-screen bg-background`}>
+        {children}
+      </body>
     </html>
   );
 }

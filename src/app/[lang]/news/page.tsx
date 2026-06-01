@@ -1,6 +1,5 @@
 import { getDictionary } from "@/app/[lang]/dictionaries";
 import NewsList from "@/components/News/NewsList";
-import newsData from "../../../../data/news.json";
 
 type Lang = "en" | "ru" | "kg";
 
@@ -9,15 +8,9 @@ interface NewsPageProps {
 }
 
 export async function generateStaticParams() {
-  const langs = ["en", "ru", "kg"];
-  const slugs = newsData.map((newsItem) => newsItem.id);
-
-  return langs.flatMap((lang) =>
-    slugs.map((slug) => ({
-      lang,
-      slug,
-    }))
-  );
+  return ["en", "ru", "kg"].map((lang) => ({
+    lang,
+  }));
 }
 
 export default async function NewsPage({ params }: NewsPageProps) {

@@ -1,4 +1,14 @@
 {
+  "meta": {
+    "title": "BIMI Medical Institute",
+    "description": "Bishkek International Medical Institute offers world-class medical education and training programs in Bishkek, Kyrgyzstan.",
+    "keywords": "medical institute, BIMI, medical education, healthcare training, Bishkek, Kyrgyzstan"
+  },
+  "meta-home": {
+    "title": "Home - BIMI Medical Institute | Excellence in Medical Education",
+    "description": "Discover BIMI Medical Institute: Leading medical education in Bishkek. Explore programs for students, applicants, and research opportunities.",
+    "keywords": "medical institute Bishkek, BIMI home, medical education programs, student life, applicant guide"
+  },
   "Header": {
     "HeaderTitle1": "BISHKEK INTERNATIONAL",
     "HeaderTitle2": "MEDICAL INSTITUTE",
@@ -18,7 +28,7 @@
         "Item3": "Students Life",
         "Item4": "Curriculum",
         "Item5": "Questionnaire",
-        "Item6": "AVN"
+        "Item6": "Trust Box"
       },
       "ListTitle3": "Abiturients",
       "List3": {
@@ -32,6 +42,108 @@
       "ListTitle6": {
         "Title": "Harm reduction concept",
         "Short Title": "HRC"
+      }
+    }
+  },
+  "HeaderNew": {
+    "HeaderMenu": "Menu",
+    "Apply": "Apply now",
+    "Register": "Register",
+    "Language": "Language",
+    "HeaderTitle1": "BISHKEK INTERNATIONAL",
+    "HeaderTitle2": "MEDICAL INSTITUTE",
+    "HeaderList": {
+      "Top": {
+        "Applicant": {
+          "Title": "For Applicants",
+          "Item1": "Admission rules",
+          "Item2": "Required documents for admission",
+          "Item3": "Tuition fees",
+          "Item4": "Visa",
+          "Item5": "Dormitory",
+          "Item6": "Admissions office"
+        },
+        "Student": {
+          "Title": "For Students",
+          "Item1": "Academic process",
+          "Item2": "Internship",
+          "Item3": "Electronic educational resources",
+          "Item4": "Academic issues",
+          "Item5": "Student documents",
+          "Item6": "Financial information",
+          "Item7": "Additional education",
+          "Item8": "Dormitory",
+          "Item9": "Medical examination",
+          "Item10": "Trust box"
+        },
+        "Graduate": {
+          "Title": "For Graduates",
+          "Item1": "Top graduates",
+          "Item2": "Survey",
+          "Item3": "Graduate employment analysis"
+        },
+        "Clinic": {
+          "Title": "BIMI Clinic",
+          "Item1": "About the clinic",
+          "Item2": "Licenses",
+          "Item3": "ISO"
+        },
+        "Contacts": "Contacts"
+      },
+      "Bottom": {
+        "Institute": {
+          "Title": "Institute",
+          "Item1": "About BIMI",
+          "Item2": "Structure",
+          "Item3": "Administration",
+          "Item4": "Founding documents",
+          "Item5": "Education quality assurance policy",
+          "Item6": "Public governing bodies",
+          "Item7": "Regulatory legal documents",
+          "Item8": "Financial Activities",
+          "Item9": "Regulatory framework",
+          "Item10": "Structural divisions"
+        },
+        "Education": {
+          "Title": "Education",
+          "Item1": "Implemented educational program",
+          "Item2": "Expected outcomes",
+          "Item3": "Regulatory documents",
+          "Item4": "Learning and assessment procedures",
+          "Item5": "Internship",
+          "Item6": "Academic mobility"
+        },
+        "Science": {
+          "Title": "Scientific activity",
+          "Item1": "Research work",
+          "Item2": "Publications",
+          "Item3": "Conferences",
+          "Item4": "Clubs",
+          "Item5": "Grants"
+        },
+        "International": {
+          "Title": "International cooperation",
+          "Item1": "Partner universities",
+          "Item2": "Academic mobility",
+          "Item3": "Joint programs",
+          "Item4": "Partners"
+        },
+        "StudentLife": {
+          "Title": "Student life",
+          "Item1": "Studies",
+          "Item2": "Practices",
+          "Item3": "Student Research Project",
+          "Item4": "Sports",
+          "Item5": "Cultural events",
+          "Item6": "Student senate",
+          "Item7": "Educational guidance work"
+        },
+        "News": {
+          "Title": "News",
+          "Item1": "News",
+          "Item2": "Announcements",
+          "Item3": "Photo gallery"
+        }
       }
     }
   },
@@ -131,6 +243,8 @@
     "Item3": {
       "Title": "Contacts",
       "Number": "+996 997 887 887",
+      "Number2": "+996 559 905 080",
+      "NumberText": "First Vice-Rector of BIMI",
       "Adress1": "128, Shabdan Batyra Bishkek,",
       "Adress2": "720022 Kyrgyz Republic"
     },
@@ -139,19 +253,700 @@
     }
   },
   "Students": {
+    "AcademicProcess": {
+      "OpenButton": "Open",
+      "Hero": {
+        "Eyebrow": "For Students",
+        "Title": "Academic Process",
+        "Description": "This section contains key information to help students navigate the academic process: class and exam schedules, academic calendar, elective courses, the point-rating system, and the student memo."
+      },
+      "SectionsTitle": "Sections",
+      "Sections": [
+        "Class Schedule",
+        "Exam Schedule",
+        "Academic Calendar",
+        "Elective Courses",
+        "Point-Rating System",
+        "Student Memo"
+      ],
+      "ClassSchedule": {
+        "Title": "Class Schedule",
+        "Subtitle": "Stay informed about your academic schedule at any time.",
+        "Description": "The current class schedule is available on the institute’s educational portal and is also displayed on the information board “Class Schedule”.",
+        "HowToTitle": "How to view the schedule",
+        "Steps": [
+          "Go to the Aiebilim educational portal",
+          "Log in to your personal account as a student or teacher",
+          "Open the “Schedule” section"
+        ],
+        "ImportantTitle": "Important",
+        "Important": [
+          "The schedule is available only after login",
+          "The schedule is updated regularly — we recommend checking for updates"
+        ],
+        "Button": "Open portal",
+        "Href": "https://ebilim.bimi.edu.kg/"
+      },
+      "ExamSchedule": {
+        "Title": "Exam Schedule",
+        "Subtitle": "Get ready for your exams in advance — calmly and without unnecessary stress.",
+        "Description": "The latest exam session schedule is available in PDF format — easy to view, download, and print.",
+        "Button": "Open Exam Schedule",
+        "Href": "https://drive.google.com/drive/folders/1htp9k7BDb-wPw8EYzg_JzJX2nPf8mNiE?usp=sharing"
+      },
+      "AcademicCalendar": {
+        "Title": "Academic Calendar",
+        "Subtitle": "The academic calendar is your key guide throughout the academic year.",
+        "Description": "The calendar includes semester dates, exam periods, holidays, and important stages of the academic process.",
+        "ListTitle": "What you will find",
+        "Items": [
+          "Study periods — semesters",
+          "Midterm and final assessments",
+          "State examinations — final certification",
+          "Holidays and days off",
+          "Important academic dates"
+        ],
+        "FallButton": "Academic Calendar for the Fall Semester",
+        "SpringButton": "Academic Calendar for the Spring Semester",
+        "FallHref": "#",
+        "SpringHref": "#"
+      },
+      "ElectiveCourses": {
+        "Title": "Elective Courses",
+        "Subtitle": "Create your own personalized learning path.",
+        "Description": "Elective courses give you the opportunity to choose subjects based on your professional interests, goals, and future specialization.",
+        "Notes": [
+          "Don’t miss the deadlines for selecting electives",
+          "Take a step toward your specialization — complete the survey and confirm your course selection"
+        ],
+        "CoursesButton": "Explore the list of elective courses",
+        "SurveyButton": "Take the survey",
+        "CoursesHref": "/students/academic-process/elective-courses",
+        "CatalogButton": "Elective Courses Catalog",
+        "SurveyHref": "#"
+      },
+      "RatingSystem": {
+        "Title": "Point-Rating System",
+        "Subtitle": "Track your performance. Plan your success.",
+        "Description": "The point-rating system is a transparent assessment system that allows you to monitor your achievements at every stage of your studies and understand how your final grade is formed.",
+        "Documents": [
+          {
+            "Label": "Regulation on the Point-Rating System, 2025",
+            "Description": "For students enrolled in the 2025–2026 academic year and later cohorts",
+            "Href": "/pdf/students/academic-process/Положение о БРС 2025 год.pdf"
+          },
+          {
+            "Label": "Regulation on the Point-Rating System, 2023",
+            "Description": "For students enrolled before the 2025–2026 academic year",
+            "Href": "/pdf/students/academic-process/Положение о БРС 2023 года.pdf"
+          },
+          {
+            "Label": "Student Guide on the Point-Rating System",
+            "Description": "For students enrolled from the 2025–2026 academic year",
+            "Href": "/pdf/students/academic-process/Памятка по Положение о Бально-рейтинговой системе 2025  английский вариант.png"
+          },
+          {
+            "Label": "Guidelines on the Point-Rating System",
+            "Description": "For students enrolled before the 2025–2026 academic year",
+            "Href": "/pdf/students/academic-process/Памятка по БРС 2023 английский .png"
+          }
+        ]
+      },
+      "StudentMemo": {
+        "Title": "Student Memo (BMMI)",
+        "Subtitle": "Your safety is our priority.",
+        "Description": "Kyrgyzstan is a safe and welcoming country. Following simple rules will help you feel confident and avoid unpleasant situations.",
+        "RulesTitle": "Basic rules",
+        "Rules": [
+          "Follow the laws of the Kyrgyz Republic",
+          "Respect local traditions and culture",
+          "Avoid conflict situations",
+          "Do not participate in unauthorized rallies or gatherings"
+        ],
+        "SafetyTitle": "Stay alert — stay safe",
+        "SafetyText": "Following simple rules ensures your safety and successful studies.",
+        "EmergencyTitle": "Emergency services",
+        "Emergency": [
+          "101 — Fire Service",
+          "102 — Police",
+          "103 — Ambulance",
+          "104 — Gas Service",
+          "112 — Emergency Service"
+        ],
+        "Href": "/pdf/students/academic-process/Памятка студенту английском.png"
+      }
+    },
+    "AcademicQuestions": {
+      "Hero": {
+        "Eyebrow": "For Students",
+        "Title": "Academic Questions",
+        "Description": "Main regulatory documents governing the educational process."
+      },
+      "Intro": {
+        "Title": "Academic Documents",
+        "Description": "This section contains key regulations, guides, and programs related to the point-rating system, organization of the educational process, and final state attestation."
+      },
+      "OpenButton": "Open document",
+      "Note": "If the document does not open, please check your internet connection or contact the institute administration.",
+      "Sections": {
+        "RatingSystem": {
+          "Title": "Point-Rating System",
+          "Description": "Documents on the point-rating system for students of different enrollment years.",
+          "Groups": [
+            {
+              "Title": "For students enrolled in the 2025–2026 academic year and later",
+              "Description": "Use the 2025 documents."
+            },
+            {
+              "Title": "For students enrolled before the 2025–2026 academic year",
+              "Description": "Use the 2023 documents."
+            }
+          ],
+          "Items": {
+            "BrsRegulation2025": {
+              "Title": "Regulations on the Point-Rating System, 2025",
+              "Description": "Regulatory document on the point-rating system for students enrolled in the 2025–2026 academic year and later cohorts."
+            },
+            "BrsMemo2025": {
+              "Title": "Guide to the Point-Rating System, 2025",
+              "Description": "Student guide on using the point-rating system for 2025."
+            },
+            "BrsRegulation2023": {
+              "Title": "Regulations on the Point-Rating System, 2023",
+              "Description": "Regulatory document on the point-rating system for students enrolled before the 2025–2026 academic year."
+            },
+            "BrsMemo2023": {
+              "Title": "Guide to the Point-Rating System, 2023",
+              "Description": "Student guide on using the point-rating system for 2023."
+            }
+          }
+        },
+        "EducationalProcess": {
+          "Title": "Educational Process",
+          "Description": "Documents regulating the organization of the educational process.",
+          "Items": {
+            "EctsRegulation": {
+              "Title": "Regulations on the organization of the educational process based on the credit technology system",
+              "Description": "Document on organizing the educational process based on the ECTS credit technology system."
+            }
+          }
+        },
+        "FinalAttestation": {
+          "Title": "Final State Attestation",
+          "Description": "Documents on final state attestation and the FSA program.",
+          "Items": {
+            "IgaRegulation": {
+              "Title": "Regulations on FSA",
+              "Description": "Regulations on final state attestation."
+            },
+            "GakProgram2023": {
+              "Title": "FSA Program 2023",
+              "Description": "Final State Attestation program for 2023."
+            }
+          }
+        }
+      }
+    },
+    "AdditionalEducation": {
+      "Hero": {
+        "Eyebrow": "For Students",
+        "Title": "Additional Education",
+        "Description": "Develop your professional and personal competencies beyond the main educational program by expanding your knowledge and practical skills in relevant fields.",
+        "Features": [
+          "New knowledge and skills",
+          "Professional and personal growth"
+        ]
+      },
+      "Intro": {
+        "Title": "Additional Courses and Electives",
+        "Description": "The courses are delivered in the format of elective classes and are aimed at deepening knowledge, developing practical skills, and building additional competencies."
+      },
+      "CourseLabel": "Elective course",
+      "InstructorLabel": "Instructor",
+      "ViewProgramButton": "View program",
+      "NoProgramImage": "Program will be added later",
+      "CloseModal": "Close modal",
+      "Courses": {
+        "EmergencyCare": {
+          "Title": "Emergency Medical Care",
+          "Description": "Development of practical skills in providing first aid and emergency medical assistance.",
+          "Instructor": "Amira Meerim"
+        },
+        "Pediatrics": {
+          "Title": "Contemporary Issues in Early Childhood Development",
+          "Description": "Early intervention: key aspects and international experience.",
+          "Instructor": "Yun Ekaterina"
+        },
+        "Ecg": {
+          "Title": "ECG Interpretation",
+          "Description": "From basic knowledge to expert-level electrocardiogram analysis.",
+          "Instructor": "Zakirov Umid"
+        },
+        "MedicalEnglish": {
+          "Title": "Medical English",
+          "Description": "Development of professional medical vocabulary and communication skills.",
+          "Instructor": "Maksutali Aibek"
+        },
+        "InternalMedicine": {
+          "Title": "Internal Medicine",
+          "Description": "Advanced knowledge in diagnosis, treatment, and prevention of internal diseases.",
+          "Instructor": "Abdyldaev Ruslan"
+        },
+        "Chess": {
+          "Title": "Chess",
+          "Description": "Development of logical thinking, strategic planning, and concentration.",
+          "Instructor": "Maksutali Aibek",
+          "Period": "Study period: September – May"
+        }
+      },
+      "Conditions": {
+        "Title": "Participation Conditions",
+        "Items": [
+          "Training is provided free of charge.",
+          "Participation is voluntary.",
+          "Students are advised to contact the instructor to choose a suitable course."
+        ]
+      },
+      "Apply": {
+        "Title": "Want to enroll in a course?",
+        "Description": "Contact the instructor or submit an application via the educational portal.",
+        "Button": "Apply Now"
+      }
+    },
+    "ElectiveCourses": {
+      "Breadcrumbs": {
+        "AcademicProcess": "Academic Process",
+        "Current": "Selection of Elective Courses"
+      },
+      "BackButton": "Back to Academic Process",
+      "Hero": {
+        "Eyebrow": "Academic Process",
+        "Title": "Selection of Elective Courses",
+        "Description": "Complete the survey for selecting elective courses for the upcoming academic semester."
+      },
+      "Intro": {
+        "Title": "Dear students,",
+        "Description": "To build your individual educational trajectory, you need to complete a survey for selecting elective courses for the upcoming academic semester."
+      },
+      "Important": {
+        "Title": "Important",
+        "Items": [
+          "You must complete the survey strictly according to your current semester of study.",
+          "You are selecting courses for the next, upcoming semester, not the current one.",
+          "Each student may complete the survey only once."
+        ]
+      },
+      "Semesters": {
+        "Eyebrow": "Survey",
+        "Title": "Choose your semester",
+        "SemesterLabel": "Semester",
+        "Button": "Take the survey",
+        "NotAvailable": "The link will be added later",
+        "NotAvailableButton": "Coming soon",
+        "OddLabel": "Fall semesters",
+        "EvenLabel": "Spring semesters",
+        "OddSemester": "Fall semester",
+        "EvenSemester": "Spring semester",
+        "Note": "Choose only your current semester of study. If you are unsure, please contact your academic group advisor."
+      },
+      "Help": {
+        "Title": "Have questions?",
+        "Description": "If you experience any difficulties in selecting courses or completing the survey, please contact your academic group advisor."
+      }
+    },
+    "ElectronicEducationalResources": {
+      "Hero": {
+        "Eyebrow": "For Students",
+        "Title": "Electronic Educational Resources",
+        "Description": "Study smarter — all your learning materials are always at your fingertips."
+      },
+      "Main": {
+        "Title": "Electronic Educational Resources",
+        "Description": "Electronic educational resources of BIMI are available on the Aiebilim educational portal, providing a complete collection of study materials for your academic success."
+      },
+      "Benefits": {
+        "Title": "Benefits",
+        "Items": [
+          "24/7 access from any device",
+          "Up-to-date and well-structured content",
+          "Easy navigation by disciplines"
+        ]
+      },
+      "Actions": {
+        "PortalButton": "Go to Aiebilim Portal",
+        "GuideButton": "User Guide",
+        "PortalHref": "https://ebilim.bimi.edu.kg/Library/List",
+        "GuideHref": "#"
+      },
+      "OpenResourceButton": "Open database",
+      "Research4Life": {
+        "Eyebrow": "International electronic resources",
+        "Title": "International electronic resources",
+        "Description": "BIMI is a member of an international initiative supported by the World Health Organization, providing access to scientific publications through five thematic programs.",
+        "MainPortalButton": "Go to portal",
+        "Intro": {
+          "Title": "Research4Life — WHO-supported program",
+          "Description": "An international initiative supported by the World Health Organization, giving BIMI students and faculty access to more than 129,000 scientific books and journals for classes, essays, and research activities.",
+          "StatLabel": "scientific publications"
+        },
+        "Resources": {
+          "Hinari": {
+            "Tag": "Research for Health",
+            "Title": "Hinari",
+            "Description": "Medicine and biomedicine — clinical research, pharmacology, and public health."
+          },
+          "Agora": {
+            "Tag": "Research in Agriculture",
+            "Title": "AGORA",
+            "Description": "Nutrition and agricultural sciences — food, nutrition, and food security."
+          },
+          "Oare": {
+            "Tag": "Environment Research",
+            "Title": "OARE",
+            "Description": "Medical ecology and public health — environmental impact on human health."
+          },
+          "Ardi": {
+            "Tag": "Innovation & Development",
+            "Title": "ARDI",
+            "Description": "Innovation and development — patents, technologies, and applied research."
+          },
+          "Goali": {
+            "Tag": "Global Justice Research",
+            "Title": "GOALI",
+            "Description": "Law and social sciences — forensic medicine, bioethics, and medical law."
+          },
+          "Research4Life": {
+            "Tag": "Main portal",
+            "Title": "Research4Life",
+            "Description": "The central portal of the initiative — a single entry point to all five programs."
+          }
+        }
+      },
+      "Databases": {
+        "Eyebrow": "Databases",
+        "Title": "Databases",
+        "Description": "Biomedical publications and evidence-based medicine — global standards of scientific information.",
+        "Resources": {
+          "PubMed": {
+            "Tag": "National Library of Medicine",
+            "Title": "PubMed",
+            "Description": "One of the world’s largest biomedical publication databases of the U.S. National Library of Medicine."
+          },
+          "Medline": {
+            "Tag": "National Library of Medicine",
+            "Title": "MEDLINE",
+            "Description": "A major international biomedical bibliographic database of the U.S. National Library of Medicine."
+          },
+          "Cochrane": {
+            "Tag": "Evidence-based medicine",
+            "Title": "Cochrane Library",
+            "Description": "Systematic reviews and meta-analyses — a gold standard for evidence-based medicine."
+          }
+        }
+      },
+      "AccessNote": {
+        "Title": "How to get access",
+        "Description": "Research4Life resources and additional databases are available through BIMI’s institutional account. To obtain login credentials, please contact the institute library or your research supervisor."
+      }
+    },
+    "Practice": {
+      "PracticePrograms": {
+        "BackButton": "Back to Practice",
+        "Hero": {
+          "Eyebrow": "Practice",
+          "Title": "Practice Programs",
+          "Description": "View practice programs for the main stages of clinical training."
+        },
+        "Intro": {
+          "Title": "Practice Program Documents",
+          "Description": "This section contains practice programs for BIMI students. Select the required program and open the PDF document."
+        },
+        "DownloadButton": "Open",
+        "Note": "If the document does not open, please check your internet connection or contact the institute administration.",
+        "Items": {
+          "JuniorMedicalStaff": {
+            "Title": "Assistant to Junior Medical Staff",
+            "Description": "Practice program for developing basic medical skills."
+          },
+          "NurseAssistant": {
+            "Title": "Assistant Nurse",
+            "Description": "Practice program for developing assistant nurse skills."
+          },
+          "ParamedicAssistant": {
+            "Title": "Assistant Paramedic in Emergency Care",
+            "Description": "Practice program focused on emergency and urgent medical care."
+          },
+          "HospitalDoctorAssistant": {
+            "Title": "Assistant Hospital Doctor",
+            "Description": "Practice program for participating in the work of a hospital doctor."
+          },
+          "FmcDoctorAssistant": {
+            "Title": "Assistant Doctor at FMC / Polyclinic",
+            "Description": "Practice program for work in a family medicine center or polyclinic."
+          }
+        }
+      },
+      "PracticeAgreements": {
+        "BackButton": "Back to Practice",
+        "Hero": {
+          "Eyebrow": "Practice",
+          "Title": "Agreements with Clinics",
+          "Description": "View agreements between BIMI and clinical practice bases."
+        },
+        "Intro": {
+          "Title": "Clinical Base Documents",
+          "Description": "This section contains cooperation agreements with medical organizations where students complete educational and clinical practice."
+        },
+        "DownloadButton": "Open",
+        "Note": "If the document does not open, please check your internet connection or contact the institute administration.",
+        "Items": {
+          "Ncomid": {
+            "Title": "National Center for Maternal and Child Health",
+            "Description": "Cooperation agreement with the National Center for Maternal and Child Health."
+          },
+          "Csm6": {
+            "Title": "Family Medicine Center No. 6",
+            "Description": "Agreement with Family Medicine Center No. 6."
+          },
+          "BimiClinic": {
+            "Title": "BIMI Clinic",
+            "Description": "Agreement between BIMI and BIMI Clinic."
+          },
+          "ForensicCenter": {
+            "Title": "Republican Center for Forensic Medical Expertise",
+            "Description": "Agreement with the Republican Center for Forensic Medical Expertise."
+          },
+          "UmutUyu": {
+            "Title": "“Umut Uyu” Social Care Institution",
+            "Description": "Cooperation agreement with “Umut Uyu” Social Care Institution."
+          },
+          "EmergencyCenter": {
+            "Title": "Bishkek Emergency Medical Center",
+            "Description": "Cooperation agreement with Bishkek Emergency Medical Center."
+          },
+          "RatinovCenter": {
+            "Title": "Dr. Ratinov’s Center for Vertebrology and Rehabilitation",
+            "Description": "Agreement with Dr. Ratinov’s Center for Vertebrology and Rehabilitation."
+          },
+          "MusaevaCenter": {
+            "Title": "Musaeva Medical Center",
+            "Description": "Agreement with Musaeva Medical Center."
+          },
+          "PsychiatryCenter": {
+            "Title": "Republican Center for Psychiatry and Narcology",
+            "Description": "Agreement with the Republican Center for Psychiatry and Narcology."
+          },
+          "MotherhoodInstitute": {
+            "Title": "Institute of Motherhood Maternity Hospital",
+            "Description": "Agreement with the Institute of Motherhood Maternity Hospital."
+          },
+          "InfectiousHospital": {
+            "Title": "Republican Clinical Infectious Diseases Hospital",
+            "Description": "Agreement with the Republican Clinical Infectious Diseases Hospital."
+          },
+          "TuberculosisCenter": {
+            "Title": "Chui–Bishkek Tuberculosis Center",
+            "Description": "Agreement with the Chui–Bishkek Tuberculosis Center."
+          },
+          "ExpertClinic": {
+            "Title": "Expert Medical Clinic",
+            "Description": "Agreement with Expert Medical Clinic."
+          }
+        }
+      },
+      "Hero": {
+        "Eyebrow": "For Students",
+        "Title": "Clinical Practice",
+        "Description": "Gain real medical experience during your studies."
+      },
+      "Intro": {
+        "Title": "Clinical Practice",
+        "Description": "Clinical practice is a key stage of training where you consolidate knowledge, develop clinical thinking, and build professional skills as a future doctor."
+      },
+      "StagesPreview": {
+        "Title": "Practice Stages",
+        "Description": "The program is structured step-by-step — from basic medical skills to full participation in a doctor’s work, ensuring consistent development of professional competencies at every stage."
+      },
+      "PracticeBasesPreview": {
+        "Title": "Practice Bases",
+        "Description": "Educational and clinical practice is conducted at BIMI simulation labs and at clinical bases of partner medical institutions."
+      },
+      "Actions": {
+        "Eyebrow": "Practice sections",
+        "Title": "Choose the section you need"
+      },
+      "Cards": {
+        "Stages": {
+          "Title": "Practice Stages",
+          "Description": "View how practice is distributed by semesters and which professional skills are developed at each stage.",
+          "Button": "View Practice Stages"
+        },
+        "Bases": {
+          "Title": "Practice Bases",
+          "Description": "Learn about the clinical bases and medical institutions where students complete their practice.",
+          "Button": "View Bases"
+        },
+        "Agreements": {
+          "Title": "Agreement",
+          "Description": "Section with agreements between BIMI and clinical practice bases.",
+          "Button": "Download Agreement"
+        },
+        "Regulation": {
+          "Title": "Practice Regulation",
+          "Description": "Open the regulation on educational and clinical practice.",
+          "Button": "View Practice Regulation",
+          "Href": "/pdf/Положение об учебно-производственной  практике.pdf",
+          "External": false
+        },
+        "Programs": {
+          "Title": "Practice Programs",
+          "Description": "View practice programs for the main stages of clinical training.",
+          "Button": "View Practice Programs"
+        }
+      }
+    },
+    "FinancialInformation": {
+      "Hero": {
+        "Eyebrow": "For Students",
+        "Title": "Financial Information",
+        "Description": "Payment terms, payment schedule, and important financial information for BIMI students."
+      },
+      "Intro": {
+        "Title": "Payment Terms",
+        "Description": "We offer flexible payment terms for the convenience of our students. Timely payment ensures continuous study and access to all opportunities at the institute."
+      },
+      "Sections": {
+        "Advance": {
+          "Title": "Advance payment before the start of the academic year",
+          "Description": "BIMI students, including newly admitted ones, are required to pay an advance of at least 50% of the annual payment before the start of the academic year."
+        },
+        "Contract": {
+          "Title": "Annual payment by contract",
+          "Description": "Payment is made twice a year in advance, in equal installments. The student may also choose to pay for the entire academic year upfront."
+        },
+        "Admission": {
+          "Title": "Admission to BIMI or transfer",
+          "Description": "The order of admission or transfer to the next course is issued only after the advance payment is made. Without the advance payment, the decision is invalid."
+        },
+        "Refunds": {
+          "Title": "Refunds",
+          "Description": "If the contract is terminated due to reasons not caused by BIMI, the paid amount is non-refundable."
+        }
+      },
+      "PaymentSchedule": {
+        "Title": "Payment schedule",
+        "Items": [
+          {
+            "Title": "First payment",
+            "Description": "Paid before the start of the academic year."
+          },
+          {
+            "Title": "Second payment",
+            "Description": "Paid no later than February 1st of the current academic year."
+          }
+        ]
+      },
+      "PriceList": {
+        "Title": "Price List",
+        "Description": "The price list will be available as a PDF document after the current file is provided.",
+        "Button": "Open price list",
+        "DisabledButton": "PDF will be added later"
+      },
+      "Important": {
+        "Title": "Important",
+        "Description": "The order of admission or transfer to the next course is issued only after the advance payment is made."
+      },
+      "Final": {
+        "Title": "Timely payment guarantees your education",
+        "Description": "Timely payment is the guarantee of your education and access to all the opportunities at BIMI."
+      }
+    },
+    "MedicalExamination": {
+      "Hero": {
+        "Eyebrow": "For Students",
+        "Title": "Student Medical Check-up",
+        "Description": "Taking care of your health for a successful future."
+      },
+      "Intro": {
+        "Title": "Student Medical Check-up",
+        "Description": "Health is the foundation of academic success, active living, and achieving goals. At BMMI, every student undergoes an annual preventive medical check-up."
+      },
+      "Checkup": {
+        "Eyebrow": "What the check-up includes",
+        "Title": "Main examinations",
+        "TestsTitle": "5 essential lab and diagnostic tests",
+        "Tests": [
+          "X-ray — fluorography",
+          "Blood tests for viral hepatitis markers",
+          "Blood test for malaria",
+          "Blood test for HIV",
+          "Blood test for syphilis"
+        ],
+        "SpecialistsTitle": "Examinations by specialists",
+        "Specialists": [
+          "Therapist",
+          "Dermatologist"
+        ]
+      },
+      "Insurance": {
+        "Title": "For international students",
+        "Description": "As per the Medical Insurance Law of the Kyrgyz Republic, international students are required to have a mandatory health insurance policy (OMS), which allows access to medical services on par with Kyrgyz citizens, including preventive check-ups."
+      },
+      "Important": {
+        "Title": "Important",
+        "Description": "To undergo a medical examination, a foreign student must have a PIN — Personal Identification Number of Kyrgyzstan, an OMS policy, and a medical book."
+      },
+      "Final": {
+        "Title": "Take care of your health",
+        "Description": "Your health is your greatest asset. Regular medical check-ups help you stay active, confident, and successful in your studies."
+      }
+    },
+    "NewTrustBox": {
+      "Hero": {
+        "Eyebrow": "For Students and Teachers",
+        "Title": "Trust Box",
+        "Description": "Your voice matters."
+      },
+      "Main": {
+        "Title": "Trust Box — Your Voice Matters!",
+        "Description": "We value every student's opinion, and your comfort and safety are our top priorities. If you have any questions, suggestions, or concerns that you would like to share anonymously, feel free to use our Trust Box, located in the corridor."
+      },
+      "Safety": {
+        "Title": "Safe and confidential",
+        "Description": "The Trust Box is a safe way to express your thoughts without any worries about confidentiality."
+      },
+      "Email": {
+        "Title": "Write to us directly",
+        "Description": "Additionally, for your convenience, you can also write directly to our email."
+      },
+      "Dialogue": {
+        "Title": "We are open to dialogue",
+        "Description": "Do not hesitate to share your ideas, suggestions, or concerns. We are always open to constructive dialogue."
+      },
+      "Final": {
+        "Title": "Your words help us improve",
+        "Description": "Every message matters. Your opinion helps improve the educational environment, comfort, and safety of students."
+      },
+      "ImageAlt": "BMMI Trust Box"
+    },
+    "Tabs": {
+      "Schedule": "Schedule",
+      "PointRating": "Point Rating System",
+      "Life": "Student Life",
+      "Curriculum": "Curriculum",
+      "Questionnaire": "Questionnaire",
+      "TrustBox": "Trust Box"
+    },
     "PointRating": {
-      "Title": "Point Rating System",
-      "Text": "Table of the Point-Rating System"
+      "Title": "Grading and rating system for evaluating students' knowledge.",
+      "Text": "Table of the Point-Rating System",
+      "Text1": "ECTS Table",
+      "Text2": "Grading and Rating System for Evaluating Student Performance",
+      "Text3": "Rating Plan"
     },
     "Life": {
       "Title": "Students life",
       "Text": "This page is under development!"
-    },
-    "Tabs": {
-      "PointRating": "Point Rating System",
-      "Life": "Student Life",
-      "Curriculum": "Curriculum",
-      "Questionnaire": "Questionnaire"
     },
     "Bread": {
       "Title1": "Schedule",
@@ -167,9 +962,10 @@
     },
     "Schedule": {
       "Title": "Schedule of classes",
-      "Text1": "Schedule first half of academic yerar 2021-2022",
+      "Text1": "Schedule first half of academic year 2025-2026",
       "Text2": "Direction: General medicine",
-      "Text3": "1 course full-time education"
+      "Text3": "1 course full-time education",
+      "pdf": ""
     },
     "Curriculum": {
       "Title": "5-year curriculum",
@@ -179,7 +975,8 @@
         "second": "Second Year",
         "third": "Third Year",
         "fourth": "Fourth Year",
-        "fifth": "Fifth Year"
+        "fifth": "Fifth Year",
+        "internship": "Internship"
       },
       "Semesters": {
         "Sem1": "Semester 1",
@@ -3425,6 +4222,848 @@
               ]
             }
           ]
+        },
+        "internship": {
+          "MainText": "The internship year is designed to consolidate clinical skills and knowledge across various disciplines.",
+          "Groups": [
+            {
+              "title": "Block of specialized disciplines (I.B.1.0)",
+              "subjects": [
+                {
+                  "title": "Organization of General Medical Practice in the Kyrgyz Republic. Organization of Medical Care in Outpatient Settings. Electronic Outpatient Card (I.B.1.1)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Clinical Laboratory Diagnostics (I.B.1.2)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Functional Diagnostics (I.B.1.3)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Emergency and Urgent Care: Anesthesiology and Resuscitation. Provision of Medical Care in Emergency Conditions (I.B.1.4)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "2"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "3.2"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allergology and Immunology (I.B.1.5)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Otorhinolaryngology (I.B.1.6)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Ophthalmology (I.B.1.7)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Urology (I.B.1.8)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Oncology (I.B.1.9)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "2"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "3.2"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Neurology (I.B.1.10)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "\"Therapy\" Block (I.B.2.0)",
+              "subjects": [
+                {
+                  "title": "Cardiology (I.B.2.1)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pulmonology (I.B.2.2)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Endocrinology (I.B.2.3)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Gastroenterology (I.B.2.4)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Nephrology (I.B.2.5)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Hematology (I.B.2.6)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rheumatology (I.B.2.7)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Clinical Pharmacology (I.B.2.8)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "\"Surgery\" Block (I.B.3.0)",
+              "subjects": [
+                {
+                  "title": "Emergency Surgery (I.B.3.1)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "2"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "3.2"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elective Surgery (I.B.3.2)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Surgery of Purulent Infections (I.B.3.3)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pediatric Surgery (I.B.3.4)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Outpatient and Polyclinic Surgery (I.B.3.5)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "\"Pediatrics\" Block (I.B.4.0)",
+              "subjects": [
+                {
+                  "title": "Physiology and Pathology of Early Childhood (I.B.4.1)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pulmonology (I.B.4.2)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cardiology (I.B.4.3)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Nephrology (I.B.4.4)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Gastroenterology (I.B.4.5)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pediatric Infectious Diseases (I.B.4.6)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Outpatient Pediatrics (I.B.4.7)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "2"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "3.2"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "\"Obstetrics and Gynecology\" Block (I.B.5.0)",
+              "subjects": [
+                {
+                  "title": "Organization of Medical Care in Women's Consultation, Antenatal Care (I.B.5.1)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pregnancy Pathology (I.B.5.2)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Physiology and Pathology of Labor (I.B.5.3)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Physiology and Pathology of the Postpartum Period (I.B.5.4)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Operative Gynecology (I.B.5.5)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Gynecological Endoscopy (I.B.5.6)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Gynecologic Oncology (I.B.5.7)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Elective Disciplines for Interns (I.KPV.0)",
+              "subjects": [
+                {
+                  "title": "Healthcare Organization and Public Health (I.KPV.1)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Infectious Diseases (I.KPV.2)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "General Professional Skills and Competencies (I.OPU.0)",
+              "subjects": [
+                {
+                  "title": "Section 1. Cardiopulmonary and Cerebral Resuscitation (I.SPU.1)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Section 2. Shock. Acute Disorders of Water-Electrolyte Balance and Acid-Base Status. Hemorrhages (I.SPU.2)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                },
+                {
+                  "title": "Section 3. Acute Respiratory Failure (I.SPU.3)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": "credit"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Educational Simulation Course (I.OSK.0)",
+              "subjects": [
+                {
+                  "title": "Educational Simulation Course",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "4"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "6.4"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "State (Final) Certification (I.IGA.0)",
+              "subjects": [
+                {
+                  "title": "Assessments (Midterm, Final) (I.IGA.1)",
+                  "pdf": "",
+                  "details": [
+                    {
+                      "title": "Duration of preparation (weeks)",
+                      "description": "1"
+                    },
+                    {
+                      "title": "Credits ECTS",
+                      "description": "1.6"
+                    },
+                    {
+                      "title": "Form of assessment",
+                      "description": ""
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       }
     },
@@ -3457,6 +5096,17 @@
       "TextBlack": "express only your own opinion: please do not consult with anyone whilefilling out the questionnaire!",
       "TextLink1": "Questionnaire for a first-year student",
       "TextLink2": "Teacher through the eyes of students"
+    },
+    "TrustBox": {
+      "Title": "Trust Box",
+      "Text1": "Dear students!",
+      "Text2": "Here you can contact the administration anonymously",
+      "Name": "Name (optionally)",
+      "Email": "Email (optionally)",
+      "Message": "Message",
+      "Button": "Send",
+      "MessageSuccess": "Message sent successfully!",
+      "MessageFail": "Something went wrong. Please try again."
     }
   },
   "Abiturients": {
@@ -3552,13 +5202,587 @@
       "Title": "APPLY FOR ADMISSION",
       "Text": "BMMI is looking for candidates from around the world who want a quality medical education.Training in the specialty \"Medicine\" is conducted by the specialist programs and lasts 5 years.The graduate is awarded the qualification \"Physician\"",
       "TitleBot": "Consultation with the admissions committee"
+    },
+    "AdmissionOffice": {
+      "OpenButton": "Open",
+      "Hero": {
+        "Eyebrow": "Applicants",
+        "Title": "Admission Office",
+        "Description": "Reports on the activities of the BMMI Admission Office."
+      },
+      "Documents": [
+        {
+          "Title": "Admission Office Report 2023–2024",
+          "Description": "Report on the work of the Admission Office for the 2023–2024 academic year.",
+          "Href": "https://drive.google.com/file/d/1bfmeTYFsk_ZrZtK3spZWUWwCE_jmIfVu/view?usp=sharing"
+        },
+        {
+          "Title": "Admission Office Report 2024–2025",
+          "Description": "Report on the work of the Admission Office for the 2024–2025 academic year.",
+          "Href": "https://drive.google.com/file/d/1V2CefETpxhTYV2Evin0sh_WyT2SOwRwa/view?usp=sharing"
+        },
+        {
+          "Title": "Admission Office Report 2025-2026 y",
+          "Description": "Report on the work of the Admission Office for the 2025–2026 academic year.",
+          "Href": "https://drive.google.com/file/d/1c1QEofb4DpPUy-QlLjRLi8k8_FrWm4N_/view?usp=sharing"
+        }
+      ]
+    },
+    "Visa": {
+      "Hero": {
+        "Eyebrow": "Applicants",
+        "Title": "Visa",
+        "Description": "Information for international students on obtaining and extending a student visa for studying at BMMI."
+      },
+      "VisaType": {
+        "Title": "Student Visa Type “S”",
+        "Description": "International students studying at BMMI must obtain a student visa type “S”. The student visa is issued for study purposes for up to 90 calendar days, with subsequent extension."
+      },
+      "PrimaryVisa": {
+        "Title": "Documents for obtaining the initial visa",
+        "FirstCourse": {
+          "Title": "For first-year applicants",
+          "Items": [
+            "Photograph",
+            "Passport",
+            "Certificate of education"
+          ]
+        },
+        "Transfer": {
+          "Title": "For transfer students",
+          "Items": [
+            "Photograph",
+            "Passport",
+            "Transcript from the previous place of study"
+          ]
+        }
+      },
+      "Verification": {
+        "Title": "Document verification",
+        "Description": "All documents and certificates are subject to verification. If forged documents or low-quality documents are submitted, the visa will be refused."
+      },
+      "Extension": {
+        "Title": "Documents for visa extension",
+        "Description": "The following documents must be submitted for visa extension.",
+        "Items": [
+          "Valid passport",
+          "Copy of the agreement between the student and BMMI",
+          "Certificate of tuition payment",
+          "Medical insurance",
+          "Medical certificate 086/u",
+          "Medical report on the results of HIV antibody testing",
+          "Previous visa",
+          "Completed visa application form at the International Department office"
+        ]
+      },
+      "Deadline": {
+        "Title": "Application deadline",
+        "Description": "The visa extension application should be submitted 30 days before the visa expiration date. In case of late submission, a violation protocol must be obtained at the police station and submitted to the BMMI International Department."
+      },
+      "WorkWarning": {
+        "Title": "Employment under a student visa is prohibited",
+        "Description": "Employment under a student visa is strictly prohibited and may result in an administrative violation and a fine."
+      },
+      "Contact": {
+        "Title": "Contact email",
+        "Description": "For all visa-related questions, please contact the BMMI International Relations Department."
+      }
     }
   },
   "Institute": {
+    "InstituteStructure": {
+      "Hero": {
+        "Eyebrow": "Institute",
+        "Title": "Structure of BIMI",
+        "Description": "View the organizational structure of Bishkek International Medical Institute."
+      },
+      "Intro": {
+        "Title": "Organizational structure of the institute",
+        "Description": "The structure of BIMI reflects the management system, main departments, and connections between administrative, educational, and organizational units of the institute."
+      },
+      "Document": {
+        "Title": "Organizational structure of BIMI",
+        "Description": "The document contains the current organizational chart of the institute."
+      },
+      "Note": {
+        "Title": "For review",
+        "Description": "The document is provided in PDF format and opens in a new tab."
+      },
+      "OpenButton": "Open document",
+      "Unavailable": "Document will be added later"
+    },
+    "TitleDocuments": {
+      "Hero": {
+        "Eyebrow": "Institute",
+        "Title": "Legal ownership documents",
+        "Description": "Key documents confirming the legal status, licenses, accreditations, and certificates of BIMI."
+      },
+      "Intro": {
+        "Title": "Institute documents",
+        "Description": "This section contains charter, registration, licensing, and accreditation documents of Bishkek International Medical Institute."
+      },
+      "OpenButton": "Open",
+      "Unavailable": "Document will be added later",
+      "Note": "If the document does not open, please check your internet connection or contact the institute administration.",
+      "Items": {
+        "Charter": {
+          "Title": "Charter",
+          "Description": "The main founding document of the institute."
+        },
+        "RegistrationCertificate": {
+          "Title": "Certificate of re-registration",
+          "Description": "Document confirming the state re-registration of the institute."
+        },
+        "EducationalLicense": {
+          "Title": "Educational activity license",
+          "Description": "License granting the right to conduct educational activities."
+        },
+        "ClinicLicense": {
+          "Title": "BIMI Clinic license",
+          "Description": "License of the clinic of Bishkek International Medical Institute."
+        },
+        "NationalAccreditation2022": {
+          "Title": "National institutional accreditation, 2022",
+          "Description": "Certificate of national institutional accreditation."
+        },
+        "InternationalAccreditation2023Program": {
+          "Title": "International program accreditation, 2023",
+          "Description": "Certificate of international program accreditation."
+        },
+        "InternationalAccreditation2023Institutional": {
+          "Title": "International institutional accreditation, 2023",
+          "Description": "Certificate of international institutional accreditation."
+        },
+        "InternationalAccreditation2026RuKg": {
+          "Title": "Accreditation 2026 — Russian and Kyrgyz languages",
+          "Description": "Accreditation certificates for 2026 in Russian and Kyrgyz languages."
+        },
+        "InternationalAccreditation2026EnInstitutional": {
+          "Title": "International institutional accreditation, 2026",
+          "Description": "Certificate of international institutional accreditation for 2026 in English."
+        },
+        "InternationalAccreditation2026EnProgram": {
+          "Title": "International program accreditation, 2026",
+          "Description": "Certificate of international program accreditation for 2026 in English."
+        },
+        "IsoCertificates": {
+          "Title": "ISO certificates",
+          "Description": "ISO certificates of Bishkek International Medical Institute."
+        }
+      }
+    },
+    "NewNormativeDocuments": {
+      "Hero": {
+        "Eyebrow": "Institute",
+        "Title": "Legal and regulatory documents",
+        "Description": "Main legal and regulatory documents governing the activities of the institute."
+      },
+      "Intro": {
+        "Title": "Regulatory framework",
+        "Description": "This section contains laws, government decrees, orders, and internal regulations related to BIMI’s educational activities."
+      },
+      "OpenButton": "Open",
+      "Unavailable": "Document will be added later",
+      "EmptySection": "Documents for this section will be added later.",
+      "Sections": {
+        "Laws": {
+          "Title": "Laws of the Kyrgyz Republic",
+          "Description": "Legislative acts of the Kyrgyz Republic in the field of education.",
+          "Items": {
+            "EducationLaw": {
+              "Title": "Law of the Kyrgyz Republic “On Education”",
+              "Description": "Law of the Kyrgyz Republic “On Education”."
+            }
+          }
+        },
+        "GovernmentDecrees": {
+          "Title": "Decrees of the Government of the Kyrgyz Republic",
+          "Description": "Decrees of the Cabinet of Ministers and the Government of the Kyrgyz Republic regulating the educational process.",
+          "Items": {
+            "AcademicCreditsRegulation": {
+              "Title": "Regulation on the organization of the educational process using academic credits",
+              "Description": "Regulation on the organization of the educational process in higher professional education institutions using academic credits."
+            },
+            "TransferDismissalRestorationRegulation": {
+              "Title": "Regulation on transfer, dismissal, reinstatement, and academic leave",
+              "Description": "Document regulating the procedure for transfer, dismissal, reinstatement, and granting academic leave to students of higher professional education institutions of the Kyrgyz Republic."
+            },
+            "CurrentControlIntermediateAssessmentRegulation": {
+              "Title": "Regulation on current control and intermediate assessment",
+              "Description": "Document regulating the procedure for current control and intermediate assessment of students of higher professional education institutions of the Kyrgyz Republic."
+            }
+          }
+        },
+        "MoESOrders": {
+          "Title": "Orders of the Ministry of Education and Science of the Kyrgyz Republic",
+          "Description": "Orders of the Ministry of Education and Science of the Kyrgyz Republic.",
+          "Items": {
+            "GosVpoMedicine2026": {
+              "Title": "State Educational Standard of Higher Professional Education “General Medicine”, 2026",
+              "Description": "State educational standard of higher professional education for the “General Medicine” program, 2026."
+            },
+            "GosVpoMedicine2021": {
+              "Title": "State Educational Standard of Higher Professional Education “General Medicine”, 2021",
+              "Description": "State educational standard of higher professional education for the “General Medicine” program, 2021."
+            }
+          }
+        },
+        "MoHOrders": {
+          "Title": "Orders of the Ministry of Health of the Kyrgyz Republic",
+          "Description": "Orders of the Ministry of Health of the Kyrgyz Republic.",
+          "Items": {}
+        },
+        "BimiRegulations": {
+          "Title": "Regulations and orders of BIMI",
+          "Description": "Internal regulations and orders of Bishkek International Medical Institute.",
+          "Items": {}
+        }
+      }
+    },
+    "PublicGovernanceBodies": {
+      "Hero": {
+        "Eyebrow": "Institute",
+        "Title": "Public Governance Bodies",
+        "Description": "Information about BIMI public governance bodies, including regulations, membership, plans, and reports."
+      },
+      "Intro": {
+        "Title": "Public governance system",
+        "Description": "This section presents documents of the Academic Council, Quality Council, and Educational-Methodological Council of Bishkek International Medical Institute."
+      },
+      "OpenButton": "Open",
+      "Unavailable": "Document will be added later",
+      "Note": "If the document does not open, please check your internet connection or contact the institute administration.",
+      "Sections": {
+        "AcademicCouncil": {
+          "Title": "Academic Council",
+          "Description": "Documents regulating the activities of the BIMI Academic Council.",
+          "Items": {
+            "Regulation": {
+              "Title": "Regulation on the Academic Council",
+              "Description": "Regulation defining the status, objectives, and working procedures of the Academic Council."
+            },
+            "Composition": {
+              "Title": "Composition of the Academic Council",
+              "Description": "Extract from the order on the composition of the Academic Council."
+            },
+            "Plan2023": {
+              "Title": "Academic Council work plan for the 2023–2024 academic year",
+              "Description": "Work plan of the Academic Council for the 2023–2024 academic year."
+            },
+            "Plan2024": {
+              "Title": "Academic Council work plan for the 2024–2025 academic year",
+              "Description": "Work plan of the Academic Council for the 2024–2025 academic year."
+            },
+            "Plan2025": {
+              "Title": "Academic Council work plan for the 2025–2026 academic year",
+              "Description": "Work plan of the Academic Council for the 2025–2026 academic year."
+            }
+          }
+        },
+        "QualityCouncil": {
+          "Title": "Quality Council",
+          "Description": "Documents of the Quality Council related to the assurance and development of education quality.",
+          "Items": {
+            "Regulation": {
+              "Title": "Regulation on the Quality Council",
+              "Description": "Regulation defining the objectives, functions, and working procedures of the Quality Council."
+            },
+            "Composition": {
+              "Title": "Composition of the Quality Council",
+              "Description": "Extract from the order on the composition of the Quality Council."
+            },
+            "Plan2023": {
+              "Title": "Quality Council work plan for the 2023–2024 academic year",
+              "Description": "Work plan of the Quality Council for the 2023–2024 academic year."
+            },
+            "Plan2024": {
+              "Title": "Quality Council work plan for the 2024–2025 academic year",
+              "Description": "Work plan of the Quality Council for the 2024–2025 academic year."
+            },
+            "Plan2025": {
+              "Title": "Quality Council work plan for the 2025–2026 academic year",
+              "Description": "Work plan of the Quality Council for the 2025–2026 academic year."
+            },
+            "Report2023": {
+              "Title": "Quality Council report for the 2023–2024 academic year",
+              "Description": "Report on the work of the Quality Council for the 2023–2024 academic year."
+            },
+            "Report2024": {
+              "Title": "Quality Council report for the 2024–2025 academic year",
+              "Description": "Report on the work of the Quality Council for the 2024–2025 academic year."
+            },
+            "Report2025": {
+              "Title": "Quality Council report for the 2025–2026 academic year",
+              "Description": "Report on the work of the Quality Council for the 2025–2026 academic year."
+            }
+          }
+        },
+        "EducationalMethodologicalCouncil": {
+          "Title": "Educational-Methodological Council",
+          "Description": "Documents of the Educational-Methodological Council regulating academic and methodological work at the institute.",
+          "Items": {
+            "Regulation": {
+              "Title": "Regulation on the Educational-Methodological Council",
+              "Description": "Regulation defining the activities of the Educational-Methodological Council."
+            },
+            "Composition": {
+              "Title": "Composition of the Educational-Methodological Council",
+              "Description": "Extract from the order on the composition of the Educational-Methodological Council."
+            },
+            "Order2023": {
+              "Title": "Order on Educational-Methodological Council 2023-2024",
+              "Description": ""
+            },
+            "Order2024": {
+              "Title": "Order on Educational-Methodological Council 2024-2025",
+              "Description": ""
+            },
+            "Plan2023": {
+              "Title": "Educational-Methodological Council work plan for the 2023–2024 academic year",
+              "Description": "Work plan of the Educational-Methodological Council for the 2023–2024 academic year."
+            },
+            "Plan2024": {
+              "Title": "Educational-Methodological Council work plan for the 2024–2025 academic year",
+              "Description": "Work plan of the Educational-Methodological Council for the 2024–2025 academic year."
+            },
+            "Plan2025": {
+              "Title": "Educational-Methodological Council work plan for the 2025–2026 academic year",
+              "Description": "Work plan of the Educational-Methodological Council for the 2025–2026 academic year."
+            }
+          }
+        }
+      }
+    },
+    "QualityAssurancePolicy": {
+      "Hero": {
+        "Eyebrow": "Institute",
+        "Title": "Education Quality Assurance Policy",
+        "Description": "Documents and materials related to BIMI’s development strategy, quality management system, and education quality assurance."
+      },
+      "Intro": {
+        "Title": "Education quality assurance",
+        "Description": "This section presents the development strategy, quality management system documents, plans, reports, and materials aimed at ensuring and continuously improving the quality of education."
+      },
+      "OpenButton": "Open",
+      "ScrollButton": "View section",
+      "Unavailable": "Document will be added later",
+      "Note": "If the document does not open, please check your internet connection or contact the institute administration.",
+      "TopCards": {
+        "Mission": {
+          "Title": "Mission, vision, and goals",
+          "Description": "Go to the “About BIMI” section to view the institute’s mission, vision, and goals.",
+          "Button": "Open section"
+        },
+        "StrategyPdf": {
+          "Title": "BIMI Development Strategy for 2024–2028",
+          "Description": "PDF document of BIMI’s development strategy and strategic plan."
+        },
+        "Qms": {
+          "Title": "Quality Management System",
+          "Description": "Documents on the implementation and functioning of BIMI’s quality management system."
+        }
+      },
+      "Strategy": {
+        "Title": "BIMI Development Strategy for 2024–2028",
+        "Description": "The strategy defines the key priorities, main goal, achievement indicators, and strategic development goals of the institute.",
+        "PrioritiesTitle": "BIMI strategic priorities",
+        "Priorities": [
+          "Ensuring high-quality educational activities based on the integration of teaching, research, and practical training.",
+          "Addressing current healthcare challenges through the implementation of research results by faculty and students.",
+          "Creating conditions for the spiritual, intellectual, creative, professional, and scientific self-realization of staff and students.",
+          "Meeting the needs of different countries for qualified, community-oriented specialists."
+        ],
+        "MainGoalTitle": "Main strategic goal",
+        "MainGoal": "Training a doctor who is a competitive professional, community-oriented, and committed to lifelong learning.",
+        "IndicatorsTitle": "Goal achievement indicators",
+        "Indicators": [
+          "Participation in authoritative international rankings of medical universities during 2026–2028.",
+          "Achieving academic mobility for at least 5% of students.",
+          "Implementation of the educational process based on individual educational trajectories up to 100% by 2028.",
+          "Implementation of ISO quality standards at BIMI and its clinical base.",
+          "Creation of a modern multidisciplinary clinic by 2028.",
+          "Achieving 90% student satisfaction with the quality of the educational process.",
+          "Achieving 80% employer satisfaction with graduates."
+        ],
+        "GoalLabel": "Strategic goal",
+        "Goals": [
+          {
+            "Title": "Raise the quality of educational activities to the level of the country’s leading universities and enter international rankings of medical schools.",
+            "Items": [
+              "Diversification of the educational program.",
+              "Implementation of internal and external audits.",
+              "Ensuring sustainable innovative development of the institute."
+            ]
+          },
+          {
+            "Title": "Create an effective learning quality management system in accordance with ISO standards.",
+            "Items": [
+              "Leadership and consistency in achieving goals.",
+              "Continuous improvement of the educational process.",
+              "Formation of a stable professional team."
+            ]
+          },
+          {
+            "Title": "Expand the market of medical educational services through international cooperation and external relations.",
+            "Items": [
+              "Build the BIMI brand in the international market.",
+              "Develop a strong business reputation.",
+              "Promote internationalization of the educational program."
+            ]
+          },
+          {
+            "Title": "Implement an effective partnership model with all stakeholders.",
+            "Items": [
+              "Support an accessible and safe environment.",
+              "Develop academic advising, tutoring, volunteering, and mentoring.",
+              "Create a system of interaction with graduates."
+            ]
+          },
+          {
+            "Title": "Create a modern multidisciplinary clinic with the implementation of the institute’s own scientific achievements.",
+            "Items": [
+              "Improve the clinical base.",
+              "Introduce simulation classes into the educational process.",
+              "Build an international scientific reputation."
+            ]
+          },
+          {
+            "Title": "Create modern institute infrastructure aligned with strategic development goals.",
+            "Items": [
+              "Provide access to modern educational and methodological literature.",
+              "Develop infrastructure for leisure and student life.",
+              "Prepare a personnel reserve."
+            ]
+          }
+        ]
+      },
+      "Sections": {
+        "StrategyPlansReports": {
+          "Title": "BIMI plan for the 2024-2025 academic year",
+          "Description": "Plans and reports related to the implementation of BIMI’s development strategy.",
+          "Items": {
+            "StrategyPlan2024": {
+              "Title": "BMMI Work Plan for the 2023–2024 Academic Year",
+              "Description": ""
+            },
+            "StrategyPlan2025": {
+              "Title": "BMMI Work Plan for the 2024–2025 Academic Year",
+              "Description": ""
+            },
+            "StrategyReport2024": {
+              "Title": "Report on the Implementation of the Development Strategy for the 2024–2025 Academic Year",
+              "Description": "Report on the implementation of the development strategy activities."
+            },
+            "StrategyReport2025": {
+              "Title": "Report on the Implementation of the Development Strategy for the 2025–2026 Academic Year",
+              "Description": "Report on the implementation of the development strategy activities."
+            },
+            "StrategyReport2023": {
+              "Title": "Report on the Implementation of the BMM Work Plan for the 2023–2024 Academic Year",
+              "Description": "Report on the implementation of the development strategy activities."
+            }
+          }
+        },
+        "QualityManagementSystem": {
+          "Title": "Quality Management System",
+          "Description": "Documents regulating the implementation, operation, monitoring, and evaluation of the quality management system.",
+          "Items": {
+            "ImplementationOrder": {
+              "Title": "BIMI order on implementation of the QMS and ISO standards",
+              "Description": "Order on the implementation of the quality management system and ISO standards at BIMI."
+            },
+            "AcademicCouncilProtocol": {
+              "Title": "Academic Council protocol on QMS implementation",
+              "Description": "Protocol No. 6 of the Academic Council dated 26.01.2024 on the implementation of the quality management system."
+            },
+            "QualityPolicy": {
+              "Title": "BIMI Quality Policy",
+              "Description": "Document defining the institute’s quality policy."
+            },
+            "QualityManual": {
+              "Title": "Quality Manual",
+              "Description": "Manual for BIMI’s quality management system."
+            },
+            "MonitoringEvaluationManual": {
+              "Title": "Monitoring and Evaluation Manual",
+              "Description": "Document on monitoring and evaluating quality system processes."
+            },
+            "ProcessModel": {
+              "Title": "QMS Process Management Model",
+              "Description": "Process model of BIMI’s quality management system."
+            },
+            "ProcessRegistry": {
+              "Title": "QMS Process Registry",
+              "Description": "Registry of quality management system processes."
+            }
+          }
+        },
+        "QualityManagementDepartment": {
+          "Title": "Quality Management Department",
+          "Description": "Documents, plans, reports, and analytical materials of the Quality Management Department.",
+          "Items": {
+            "DepartmentRegulation": {
+              "Title": "Regulation on the Quality Management Department",
+              "Description": "Regulation on the Quality Management Department."
+            },
+            "DepartmentPlan2023": {
+              "Title": "QMD plan for the 2023–2024 academic year",
+              "Description": "Work plan of the Quality Management Department."
+            },
+            "DepartmentPlan2024": {
+              "Title": "QMD plan for the 2024–2025 academic year",
+              "Description": "Work plan of the Quality Management Department."
+            },
+            "DepartmentPlan2025": {
+              "Title": "QMD plan for the 2025–2026 academic year",
+              "Description": "Work plan of the Quality Management Department."
+            },
+            "DepartmentReport2023": {
+              "Title": "QMD report for the 2023–2024 academic year",
+              "Description": "Report on the work of the Quality Management Department."
+            },
+            "DepartmentReport2024": {
+              "Title": "QMD report for the 2024–2025 academic year",
+              "Description": "Report on the work of the Quality Management Department."
+            },
+            "DepartmentReport2025": {
+              "Title": "QMD report for the 2025–2026 academic year",
+              "Description": "Report on the work of the Quality Management Department."
+            },
+            "AnalyticalReports": {
+              "Title": "Analytical notes and reports",
+              "Description": "Analytical materials of the Quality Management Department."
+            }
+          }
+        },
+        "SatisfactionReports": {
+          "Title": "Analytical reports on stakeholder satisfaction",
+          "Description": "Reports on satisfaction of students, applicants, faculty, and other stakeholders.",
+          "Items": {
+            "StudentsSatisfaction": {
+              "Title": "Student satisfaction report",
+              "Description": "Analytical report on student satisfaction."
+            },
+            "ApplicantsSatisfaction": {
+              "Title": "Applicant satisfaction report",
+              "Description": "Analytical report on applicant satisfaction."
+            },
+            "FacultySatisfaction": {
+              "Title": "Faculty satisfaction report",
+              "Description": "Analytical report on satisfaction of the teaching staff."
+            },
+            "StakeholdersSatisfaction": {
+              "Title": "Other stakeholder satisfaction report",
+              "Description": "Analytical report on satisfaction of other stakeholders."
+            }
+          }
+        }
+      }
+    },
     "Tabs": {
-      "Management": "Management",
+      "Management": "University Leadership",
       "Administration": "Administration",
-      "HeadOfDepartment": "Head Of Department"
+      "HeadOfDepartment": "Department of General Education and Medical Disciplines"
     },
     "Bread": {
       "Main": "Main",
@@ -3578,7 +5802,7 @@
         "List": {
           "Item1": {
             "Name": "Garmashev Ildar Olegovich",
-            "Text": "Co-founder, trustee manager"
+            "Text": "Co-founder, trustee (trust manager)"
           },
           "Item2": {
             "Name": "Samigullina Alfiya Eldarovna",
@@ -3587,11 +5811,15 @@
           },
           "Item3": {
             "Name": "Apezova Dilyara Urumbaevna",
-            "Text": "First vice-Rector of the Bishkek international medical Institute, docent, PhD of political sciences."
+            "Text": "First Vice-Rector of the Bishkek International Medical Institute, Candidate of Political Science, Professor."
           },
           "Item4": {
             "Name": "Dzhanuzakova Nurgul Esenovna",
-            "Text": "Vice-rector for scientific work, Doctor of medicine."
+            "Text": "Vice-Rector for Academic and Educational Affairs, Development of the State Language, Candidate of Medical Sciences."
+          },
+          "Item5": {
+            "Name": "Namazbekov Mambetakun Namazbekovich",
+            "Text": "Vice-Rector for Clinical and Research Affairs, Doctor of Medical Sciences, Academician"
           }
         }
       },
@@ -3602,39 +5830,43 @@
         "List": {
           "Item1": {
             "Name": "Isakeeva Elmira Bazarkulovna",
-            "Text": "Dean of the Faculty of General Medicine"
+            "Text": "Dean of the Faculty of General Medicine, Candidate of Technical Sciences, Associate Professor."
           },
           "Item2": {
-            "Name": "Samatova Zhypara Berdibaevna",
-            "Text": "-"
+            "Name": "Samatova Zhypara Berdibayevna",
+            "Text": "Director of the Career, Development and Innovation Center"
           },
           "Item3": {
-            "Name": "Taabaldieva Nurzat Duishenovna",
-            "Text": "Head of the educational and methodological department"
+            "Name": "Taabaldieva Nurzat Duyshenovna",
+            "Text": "Head of the Educational and Methodological Department, Candidate of Technical Sciences"
           },
           "Item4": {
             "Name": "Gulyaeva Svetlana Valentinovna",
-            "Text": "Head of Human Resource department"
+            "Text": "Head of the Human Resources Development Department"
           },
           "Item5": {
-            "Name": "Maksatbek kyzy Nurdana",
-            "Text": "Head of Administrative and Housekeeping Work"
+            "Name": "Abzalbekova Aizhan Zamirbekovna",
+            "Text": "Leading Specialist of the International Cooperation Department"
           },
           "Item6": {
-            "Name": "Zhaparova Eleonora Toktalievna",
-            "Text": "Head of the Department of Financial and Economic Activities - Chief Accountant"
+            "Name": "Zhaparova Eleonora Toktaleevna",
+            "Text": "Head of Department, Candidate of Economic Sciences"
           },
           "Item7": {
-            "Name": "Kalandarov Timur Tahirovich",
-            "Text": "Head of International Relations Department"
+            "Name": "Kalandarov Timur Takhirovich",
+            "Text": "Head of the International Cooperation Department"
           },
           "Item8": {
             "Name": "Sherimbekova Saltanat Mukanbetovna",
-            "Text": "Deputy Head of the Educational and Methodological Department"
+            "Text": "Leading Specialist of the Educational and Methodological Department"
           },
           "Item9": {
             "Name": "Sergeev Vadim Viktorovich",
-            "Text": "Head of Administrative and Housekeeping Work"
+            "Text": "Head of the Infrastructure Development Department"
+          },
+          "Item10": {
+            "Name": "Ischalova Zhanna Anatolyevna",
+            "Text": "Leading Specialist of the Science and Research Department"
           }
         }
       },
@@ -3652,6 +5884,159 @@
           "Item3": {
             "Name": "Samigullina Alfiya Eldarovna",
             "Text": "Head of the Department of Clinical Disciplines"
+          }
+        }
+      },
+      "Department": {
+        "Hero": {
+          "Title": "Department of General Education and Medical Disciplines",
+          "Description": "The department brings together teachers of general education and medical disciplines involved in academic, methodological, and organizational work of the institute."
+        },
+        "Unavailable": "Document will be added later",
+        "Navigation": {
+          "Staff": {
+            "Title": "Department Staff",
+            "Description": "List of department staff members and their positions."
+          },
+          "PlansReports": {
+            "Title": "Plans and Reports",
+            "Description": "Department work plans and reports for academic years."
+          }
+        },
+        "Staff": {
+          "Eyebrow": "Department",
+          "Title": "Department Staff",
+          "Description": "This section presents the staff of the Department of General Education and Medical Disciplines.",
+          "Items": [
+            {
+              "name": "Zakirov Umid Alimdzhanovich",
+              "role": "Senior Lecturer, Methodologist",
+              "gender": "male"
+            },
+            {
+              "name": "Abdykadyrova Asel Abdymalikovna",
+              "role": "Lecturer, Methodologist",
+              "gender": "female"
+            },
+            {
+              "name": "Yun Ekaterina Aleksandrovna",
+              "role": "Senior Lecturer",
+              "gender": "female"
+            },
+            {
+              "name": "Abdyldaev Ruslan Alybekovich",
+              "role": "Senior Lecturer",
+              "gender": "male"
+            },
+            {
+              "name": "Maksutali uulu Aibek",
+              "role": "Lecturer",
+              "gender": "male"
+            },
+            {
+              "name": "Uraimova Elnura Bakytbekovna",
+              "role": "Lecturer",
+              "gender": "female"
+            },
+            {
+              "name": "Muratbekova Begimai Muratbekovna",
+              "role": "Lecturer",
+              "gender": "female"
+            },
+            {
+              "name": "Smanalieva Aide Maratovna",
+              "role": "Lecturer",
+              "gender": "female"
+            },
+            {
+              "name": "Zhaparalieva Aruuke Zhaparalievna",
+              "role": "Lecturer",
+              "gender": "female"
+            },
+            {
+              "name": "Amira kyzy Meerim",
+              "role": "Lecturer",
+              "gender": "female"
+            },
+            {
+              "name": "Tagaeva Diana Baiyshovna",
+              "role": "Lecturer",
+              "gender": "female"
+            },
+            {
+              "name": "Samatova Zhipargul Berdibaevna",
+              "role": "Senior Lecturer",
+              "gender": "female"
+            },
+            {
+              "name": "Dautov Kurvanzhan Akramdzhanovich",
+              "role": "Lecturer",
+              "gender": "male"
+            },
+            {
+              "name": "Iyazaliev Kubat Toktosunovich",
+              "role": "Acting Professor",
+              "gender": "male"
+            },
+            {
+              "name": "Abzalbekova Aizhan",
+              "role": "Lecturer",
+              "gender": "female"
+            },
+            {
+              "name": "Boobekova Aigul Abdrakhmanovna",
+              "role": "Candidate of Medical Sciences",
+              "gender": "female"
+            },
+            {
+              "name": "Abdykadyrova Asel Abdymalikovna",
+              "role": "Lecturer in Epidemiology and Public Health",
+              "gender": "female"
+            },
+            {
+              "name": "Beishenbaeva Begimai Emilevna",
+              "role": "Lecturer in ENT Diseases",
+              "gender": "female"
+            }
+          ]
+        },
+        "PlansReports": {
+          "Eyebrow": "Department documents",
+          "Title": "Department Plans and Reports",
+          "Description": "Documents will be published as PDF files become available.",
+          "Plans": {
+            "Title": "Department Plans",
+            "Items": [
+              {
+                "title": "Department work plan for the 2023–2024 academic year",
+                "description": "PDF document will be added later."
+              },
+              {
+                "title": "Department work plan for the 2024–2025 academic year",
+                "description": "PDF document will be added later."
+              },
+              {
+                "title": "Department work plan for the 2025–2026 academic year",
+                "description": "PDF document will be added later."
+              }
+            ]
+          },
+          "Reports": {
+            "Title": "Department Reports",
+            "Items": [
+              {
+                "title": "Department report for the 2023–2024 academic year",
+                "description": "PDF document will be added later."
+              },
+              {
+                "title": "Department report for the 2024–2025 academic year",
+                "description": "PDF document will be added later."
+              },
+              {
+                "title": "Department report for the 2025–2026 academic year",
+                "description": "PDF document will be added later."
+              }
+            ]
           }
         }
       }
@@ -3674,9 +6059,12 @@
         },
         "Bot": {
           "Title": "To achieve this goal, the following tasks are defined",
-          "Item1": "Creation of a favorable educational environment for the formation of a personality with critical thinking, reflective practice, and a commitment to lifelong learning;",
-          "Item2": "Meeting the needs of the individual in the intellectual, cultural, moral, professional and research development through higher education in the chosen field;",
-          "Item3": "Meeting the needs of different states in a qualified, community-oriented specialist who is able to form a responsible attitude of people to their health.",
+          "Item1": "Training of a doctor with universal and professional competencies, enhancing their social mobility and stability in the labor market, ready for postgraduate education, followed by professional medical practice in the chosen field.",
+          "Item2": "Development of goal-orientedness, organization, diligence, responsibility, citizenship, communication skills, tolerance, empathy, and improvement of general culture in students.",
+          "Item3": "Training of a doctor, a competitive professional, community-oriented, and committed to lifelong learning.",
+          "Item4": "Creation of a favorable educational environment for the formation of a personality with critical thinking, reflective practice, and a commitment to lifelong learning;",
+          "Item5": "Meeting the needs of the individual in the intellectual, cultural, moral, professional and research development through higher education in the chosen field;",
+          "Item6": "Meeting the needs of different states in a qualified, community-oriented specialist who is able to form a responsible attitude of people to their health.",
           "Text1": "The goals of the BEP in the specialty \"Medicine\" (5-year education) BIMI are associated with the strategic goal of the development of the university and the requirements of the State Educational Standard of Higher Professional Education.",
           "Text2": "A distinctive feature of the main educational program in the specialty \"Medicine\" (5-year education) is that BIMI trains specialists - foreign citizens in order to promote the export of educational services for Pakistan, India, Bangladesh and other countries."
         }
@@ -3782,6 +6170,1329 @@
           "Text": "Nooruz (or Novruz) is celebrated on March 21, the day of the vernal equinox, and marks the beginning of the new year. Novruz was originally a pagan holiday of the Zoroastrians, who considered the day of the vernal equinox sacred. Now it is celebrated in such countries as Azerbaijan, Albania, Afghanistan, Bosnia and Herzegovina, Georgia, India, Iran, Kazakhstan, Kyrgyzstan, China (XUAR and other regions), Mongolia, Pakistan, Russian Federation (Bashkortostan, Dagestan, Tatarstan and other regions), Tajikistan, Turkmenistan, Turkey, Uzbekistan and others.The students were introduced to the traditions and customs of the people of Kyrgyzstan, treated to traditional dishes, as well as the main dish Sumolok."
         }
       }
+    },
+    "FinancialActivities": {
+      "OpenButton": "Open",
+      "UnavailableButton": "Will be added later",
+      "Hero": {
+        "Eyebrow": "Institute",
+        "Title": "Financial and Economic Activities",
+        "Description": "Documents regulating financial and economic activities and the provision of paid educational services."
+      },
+      "Section": {
+        "Title": "Documents",
+        "Description": "This section contains documents related to the financial and economic activities of the institute."
+      }
+    },
+    "RegulatoryFramework": {
+      "OpenButton": "Open",
+      "Hero": {
+        "Eyebrow": "Institute",
+        "Title": "Regulatory Framework",
+        "Description": "This section contains regulatory, organizational, and internal documents of BMMI."
+      },
+      "Section": {
+        "Title": "List of documents",
+        "Description": "Documents are provided as external links for viewing."
+      }
+    },
+    "StructuralDivisions": {
+      "DocumentsCountLabel": "docs",
+      "Hero": {
+        "Eyebrow": "Institute",
+        "Title": "Structural Divisions",
+        "Description": "This section contains documents of BMMI structural divisions: regulations, work plans, and reports."
+      },
+      "Stats": {
+        "Divisions": "structural divisions",
+        "Documents": "documents"
+      },
+      "Section": {
+        "Title": "Documents of structural divisions",
+        "Description": "Documents are provided as external links for viewing."
+      }
+    }
+  },
+  "Graduates": {
+    "BestGraduates": {
+      "BackButton": "Back to Graduates",
+      "Breadcrumbs": {
+        "Home": "Home",
+        "Graduates": "Graduates",
+        "Current": "Best Graduates"
+      },
+      "Hero": {
+        "Eyebrow": "Best Graduates",
+        "Title": "Best Graduates of BIMI",
+        "Description": "The pride of the institute and proof of the high quality of medical education.",
+        "ImageAlt": "Best graduates of BIMI"
+      },
+      "Statement": {
+        "Title": "BIMI prepares specialists who are in demand at the international level"
+      },
+      "Intro": {
+        "Paragraphs": [
+          "The best graduates of BIMI are specialists who have demonstrated high academic results, strong professional competencies, and an active life position.",
+          "Their achievements, including successfully passing international qualifying examinations such as FMGE, BMDC, and others, confirm the high level of training and competitiveness of the institute’s graduates in the international arena."
+        ],
+        "Highlight": "We are proud of our graduates!"
+      },
+      "Gallery": {
+        "Title": "Graduate Photo Gallery",
+        "Description": "Moments of study, practice, graduation events, and professional growth.",
+        "ImageAlt": "Graduates photo"
+      },
+      "Cards": {
+        "Title": "Our Graduates",
+        "Description": "Graduate photos are currently displayed. Personal information will be added later.",
+        "PlaceholderName": "Graduate",
+        "PlaceholderDescription": "Graduate information will be added soon.",
+        "ImageAlt": "Graduate photo",
+        "Badge": "Profile updating",
+        "ViewButton": "Open",
+        "Mark": "Marks obtained:"
+      }
+    },
+    "Questionnaire": {
+      "BackButton": "Back to Graduates",
+      "Breadcrumbs": {
+        "Home": "Home",
+        "Graduates": "Graduates",
+        "Current": "Questionnaire"
+      },
+      "Hero": {
+        "Eyebrow": "For Graduates",
+        "Title": "Questionnaire",
+        "Description": "Share your feedback and help BIMI improve the educational process."
+      },
+      "Intro": {
+        "Title": "Feedback from graduates and employers",
+        "Description": "The questionnaire helps the institute analyze the quality of specialist training, maintain communication with graduates, and consider employers’ feedback."
+      },
+      "Cards": {
+        "Graduates": {
+          "Title": "Online form for graduates",
+          "Description": "Dear graduate, share your opinion! Complete the online form for graduates and help us improve the educational process.",
+          "Button": "Go to graduate form"
+        },
+        "Employers": {
+          "Title": "Online form for employers",
+          "Description": "The employer feedback form helps assess the quality of graduate training and professional competencies.",
+          "Button": "Go to employer form"
+        }
+      },
+      "Note": "All responses are used to analyze the quality of the educational process and improve specialist training programs."
+    },
+    "EmploymentAnalysis": {
+      "BackButton": "Back to Graduates",
+      "Breadcrumbs": {
+        "Home": "Home",
+        "Graduates": "Graduates",
+        "Current": "Employment Analysis"
+      },
+      "Hero": {
+        "Eyebrow": "For Graduates",
+        "Title": "Graduate Employment Analysis",
+        "Description": "Report, monitoring of graduates’ professional realization, and statistics on successful national licensing examinations."
+      },
+      "SummaryStats": {
+        "Total": "graduates during 2024–2026",
+        "India": "citizens of the Republic of India",
+        "Pakistan": "citizens of the Republic of Pakistan",
+        "Bangladesh": "citizen of the Republic of Bangladesh"
+      },
+      "Report": {
+        "Title": "Graduate report",
+        "Paragraphs": [
+          "During 2024–2026, 185 students successfully completed their studies at Bishkek International Medical Institute. Of them, 182 were citizens of the Republic of India, 2 were citizens of the Republic of Pakistan, and 1 was a citizen of the Republic of Bangladesh.",
+          "For the 2024–2025 academic years, out of 156 graduates, 45 graduates who were citizens of the Republic of India successfully passed the national FMGE examination and received the relevant certificates.",
+          "Additionally, 1 graduate who was a citizen of the Republic of Bangladesh successfully passed the national BMDC examination.",
+          "In 2026, 29 graduates completed their studies in the winter graduation cohort and are currently preparing documents for registration for the national FMGE examination scheduled for June 2026."
+        ],
+        "Highlights": [
+          {
+            "Value": "156",
+            "Label": "graduates during the 2024–2025 academic years"
+          },
+          {
+            "Value": "45",
+            "Label": "graduates from India successfully passed FMGE"
+          },
+          {
+            "Value": "1",
+            "Label": "graduate from Bangladesh successfully passed BMDC"
+          },
+          {
+            "Value": "29",
+            "Label": "winter 2026 graduates are preparing for FMGE registration"
+          }
+        ]
+      },
+      "Monitoring": {
+        "Title": "Monitoring of graduates’ professional realization",
+        "Description": "BIMI graduates carry out professional activities in their countries of citizenship. According to national requirements, passing licensing examinations is a mandatory stage, after which graduates receive the right to medical practice.",
+        "Stages": [
+          "Completion of studies",
+          "Passing the national licensing examination",
+          "Completion of internship or practical training",
+          "Subsequent employment in the specialty"
+        ],
+        "Final": "The institute supports graduates at all stages of their professional development."
+      },
+      "Statistics": {
+        "Title": "Statistics",
+        "Description": "Statistics on BIMI graduates who passed national examinations, including FMGE in India and BMDC in the Republic of Bangladesh, for the period from 2024 to 2026.",
+        "Table": {
+          "Headers": {
+            "Year": "Graduation year",
+            "Total": "Number of graduates",
+            "Passed": "Passed national examination",
+            "Percent": "%"
+          },
+          "Rows": [
+            {
+              "Year": "2024 — winter graduation",
+              "Total": "53",
+              "Passed": "11",
+              "Percent": "19"
+            },
+            {
+              "Year": "2024 — summer graduation",
+              "Total": "40",
+              "Passed": "19",
+              "Percent": "48"
+            },
+            {
+              "Year": "2025 — winter graduation",
+              "Total": "7",
+              "Passed": "-",
+              "Percent": "-"
+            },
+            {
+              "Year": "2025 — summer graduation",
+              "Total": "56",
+              "Passed": "16",
+              "Percent": "29"
+            },
+            {
+              "Year": "2026 — winter graduation",
+              "Total": "29",
+              "Passed": "registration in June 2026",
+              "Percent": "-"
+            }
+          ]
+        }
+      },
+      "BottomCards": [
+        {
+          "Title": "International pathway",
+          "Description": "Graduates continue their professional realization in their countries of citizenship."
+        },
+        {
+          "Title": "Licensing examinations",
+          "Description": "FMGE, BMDC, and other national examinations are mandatory stages for admission to medical practice."
+        },
+        {
+          "Title": "Graduate support",
+          "Description": "BIMI supports graduates during registration, document preparation, and professional development."
+        }
+      ]
+    },
+    "Hero": {
+      "Eyebrow": "For Graduates",
+      "Title": "BIMI Graduates",
+      "Description": "Connection with graduates, their professional path, and employment.",
+      "Button": "View graduates",
+      "SecondaryButton": "Take the survey",
+      "ImageAlt": "BIMI graduates"
+    },
+    "Statement": {
+      "Title": "BIMI trains specialists who are in demand internationally"
+    },
+    "Intro": {
+      "Eyebrow": "Professional path",
+      "Title": "Graduate relations and education quality development",
+      "Paragraphs": [
+        "This section brings together BIMI graduates and supports ongoing interaction with the institute, reflecting their professional development and achievements.",
+        "Here you can find the best graduates, feedback forms, and employment analysis results aimed at improving the educational process and the quality of specialist training."
+      ]
+    },
+    "Stats": {
+      "GraduatesTotal": "graduates during 2024–2026",
+      "India": "citizens of the Republic of India",
+      "FmgePassed": "graduates successfully passed FMGE",
+      "Bangladesh": "graduate successfully passed BMDC"
+    },
+    "Cards": {
+      "BestGraduates": {
+        "Title": "Best Graduates",
+        "Description": "Meet our best graduates, their achievements, and success at the international level.",
+        "Button": "View best graduates"
+      },
+      "Questionnaire": {
+        "Title": "Questionnaire",
+        "Description": "Dear graduate, share your opinion and help us improve the educational process.",
+        "Button": "Go to questionnaire"
+      },
+      "EmploymentAnalysis": {
+        "Title": "Graduate Employment Analysis",
+        "Description": "View reports, analytical data, and monitoring results of graduates’ professional realization.",
+        "Button": "View analysis and statistics"
+      }
+    },
+    "Gallery": {
+      "Title": "We are proud of our graduates",
+      "Description": "The best BIMI graduates are specialists who have demonstrated strong academic results, professional competencies, and an active life position.",
+      "ImageAlt": "Photos of BIMI graduates"
+    },
+    "BottomCta": {
+      "Title": "Our graduates",
+      "Description": "Their achievements, including successful completion of international qualification exams such as FMGE, BMDC, and others, confirm the high level of training at the institute.",
+      "Button": "Open section"
+    }
+  },
+  "Clinic": {
+    "About": {
+      "Hero": {
+        "Eyebrow": "BIMI Clinic",
+        "Title": "BIMI Clinic — Educational and Production Complex",
+        "Description": "The dedicated educational and clinical base of Bishkek International Medical Institute, combining medical care for the population with practical student training.",
+        "LicensesButton": "Licences",
+        "IsoButton": "Quality Certificates"
+      },
+      "InfoCard": {
+        "Title": "Key information",
+        "Address": "Address: 126 Shabdan Baatyr Street, Bishkek.",
+        "Structure": "Structure: multi-profile outpatient department and a 26-bed inpatient unit, including 15 inpatient beds, 5 ICU beds, and 6 day-care beds.",
+        "License": "Licence: No. NGMU 4402 of 08.12.2023, valid indefinitely.",
+        "Certification": "Quality certification: ISO 9001:2015 and ISO 7101:2023, issued in 2025."
+      },
+      "MedicalCare": {
+        "Title": "Areas of medical care",
+        "Items": [
+          "Therapy / Internal Medicine",
+          "Paediatrics",
+          "Surgery",
+          "Urology",
+          "Ophthalmology",
+          "Otorhinolaryngology",
+          "Gynaecology",
+          "Ultrasound diagnostics",
+          "Anaesthesiology and intensive care"
+        ]
+      },
+      "Education": {
+        "Title": "Educational and research activities",
+        "Items": [
+          "All types of clinical clerkships: educational, production, and pre-graduate practice.",
+          "Bedside practical training in clinical disciplines.",
+          "Internal academic mobility of students.",
+          "Complex surgical procedures performed with the participation of the institute’s teaching staff."
+        ]
+      },
+      "BottomCards": {
+        "Licenses": {
+          "Title": "Clinic licences",
+          "Description": "Open the documents confirming the clinic’s right to conduct medical activities.",
+          "Button": "Open licences"
+        },
+        "Iso": {
+          "Title": "Quality system",
+          "Description": "Open the certificates confirming compliance with international standards.",
+          "Button": "Open certificates"
+        }
+      }
+    },
+    "Documents": {
+      "licenses": {
+        "BackButton": "Back to clinic",
+        "Breadcrumbs": {
+          "Home": "Home",
+          "Clinic": "BIMI Clinic",
+          "Current": "Licences"
+        },
+        "Hero": {
+          "Eyebrow": "BIMI Clinic",
+          "Title": "Licences",
+          "Description": "Documents confirming the right of BIMI Clinic to conduct medical activities."
+        },
+        "Card": {
+          "Title": "Clinic licences",
+          "Description": "Open the PDF document with BIMI Clinic licences.",
+          "Button": "Open"
+        }
+      },
+      "iso": {
+        "BackButton": "Back to clinic",
+        "Breadcrumbs": {
+          "Home": "Home",
+          "Clinic": "BIMI Clinic",
+          "Current": "Quality Certificates"
+        },
+        "Hero": {
+          "Eyebrow": "BIMI Clinic",
+          "Title": "Quality Certificates",
+          "Description": "ISO 9001:2015 and ISO 7101:2023 certificates confirming compliance with international standards of healthcare quality and patient safety."
+        },
+        "Card": {
+          "Title": "Clinic ISO certificates",
+          "Description": "Open the PDF document with BIMI Clinic quality certificates.",
+          "Button": "Open"
+        }
+      }
+    }
+  },
+  "Education": {
+    "AcademicMobility": {
+      "BackButton": "Back to Education",
+      "Breadcrumbs": {
+        "Home": "Home",
+        "Education": "Education",
+        "Current": "Academic Mobility"
+      },
+      "Hero": {
+        "Eyebrow": "Education",
+        "Title": "Academic Mobility",
+        "Description": "Academic mobility of BIMI students and teachers is an important area of educational process development."
+      },
+      "Intro": {
+        "Title": "BIMI Academic Mobility",
+        "Description": "Academic mobility is implemented in accordance with the institute’s strategic goals, internal regulatory documents, and cooperation agreements with medical organizations, universities, and foreign partners."
+      },
+      "Blocks": {
+        "Clinical": {
+          "Title": "Rotational / Clinical Mobility",
+          "Description": "Students complete clinical practice in healthcare organizations of Bishkek under the supervision of teachers and practicing doctors."
+        },
+        "Internal": {
+          "Title": "Internal Mobility",
+          "Description": "Students train at the institute’s own clinical bases: the Institute of Motherhood and BIMI Clinic."
+        },
+        "ShortTerm": {
+          "Title": "Short-term Academic Mobility",
+          "Description": "Students and teachers participate in olympiads, seminars, trainings, and clinical practices, improving professional training and experience exchange."
+        },
+        "Teachers": {
+          "Title": "Academic Mobility of Teachers",
+          "Description": "BIMI teachers conducted classes at the Kyrgyz Medical and Dental Institute, contributing to experience exchange and improvement of teaching quality."
+        }
+      },
+      "Documents": {
+        "Title": "Academic Mobility Documents",
+        "Description": "Academic mobility is implemented based on the strategy, regulations, and cooperation agreements.",
+        "Button": "Open",
+        "Items": {
+          "StrategicPlan": {
+            "Title": "Strategic Plan",
+            "Description": "BIMI development strategy and strategic plan."
+          },
+          "AcademicMobilityRegulation": {
+            "Title": "Academic Mobility Regulation",
+            "Description": "Regulation on academic mobility of BIMI students."
+          },
+          "CooperationAgreement": {
+            "Title": "Cooperation Agreement",
+            "Description": "Cooperation agreements with local healthcare organizations and universities."
+          },
+          "AstrakhanAgreement": {
+            "Title": "Agreement with Astrakhan Medical University",
+            "Description": "Cooperation agreement with Astrakhan State Medical University of the Ministry of Health of the Russian Federation."
+          },
+          "PracticeRegulation": {
+            "Title": "Regulation on Industrial Practice",
+            "Description": "Regulation on educational and industrial practice."
+          }
+        }
+      }
+    },
+    "EducationProgram": {
+      "BackButton": "Back to Education",
+      "Breadcrumbs": {
+        "Home": "Home",
+        "Education": "Education",
+        "Current": "Implemented Educational Program"
+      },
+      "Hero": {
+        "Eyebrow": "Education",
+        "Title": "Implemented Educational Program",
+        "Description": "Educational program in specialty 560001 “General Medicine”."
+      },
+      "Intro": {
+        "Title": "BIMI Educational Program",
+        "Description": "The institute implements an educational program in specialty 560001 “General Medicine”, aimed at training highly qualified specialists in the field of medicine."
+      },
+      "Facts": {
+        "Specialty": {
+          "Title": "Specialty",
+          "Description": "560001 “General Medicine”."
+        },
+        "Qualification": {
+          "Title": "Qualification",
+          "Description": "Doctor / Medical Doctor."
+        },
+        "Duration": {
+          "Title": "Duration of study",
+          "Description": "5 years."
+        },
+        "Admission": {
+          "Title": "Admission requirements",
+          "Description": "Applicants with 12-year basic secondary education are eligible for admission."
+        }
+      },
+      "Document": {
+        "Title": "Main Educational Program of Higher Professional Education",
+        "Description": "The document contains the main educational program of higher professional education in General Medicine.",
+        "Button": "Open"
+      },
+      "Plans": {
+        "Title": "Curricula",
+        "Description": "This section contains working curricula and semester curricula of the educational program.",
+        "WorkingPlansTitle": "Working curricula",
+        "SemesterPlansTitle": "Semester curricula"
+      }
+    },
+    "ExpectedResults": {
+      "BackButton": "Back to Education",
+      "Breadcrumbs": {
+        "Home": "Home",
+        "Education": "Education",
+        "Current": "Expected Learning Outcomes"
+      },
+      "Hero": {
+        "Eyebrow": "Education",
+        "Title": "Expected Learning Outcomes",
+        "Description": "Goals, learning outcomes, and graduate competencies of the educational program."
+      },
+      "Intro": {
+        "Title": "Learning outcomes",
+        "Description": "This section presents the expected results of mastering the educational program and the competencies required for future professional activity."
+      },
+      "Results": [
+        {
+          "Title": "Professional competencies",
+          "Description": "Formation of knowledge and skills required for medical practice."
+        },
+        {
+          "Title": "Practical training",
+          "Description": "Application of theoretical knowledge in clinical and practical settings."
+        },
+        {
+          "Title": "Readiness for development",
+          "Description": "Ability for further professional growth and lifelong learning."
+        }
+      ],
+      "Document": {
+        "Title": "BIMI Goals and Learning Outcomes",
+        "Description": "The document contains the goals and learning outcomes of the educational program.",
+        "Button": "Open"
+      }
+    },
+    "EducationNormativeDocuments": {
+      "BackButton": "Back to Education",
+      "Breadcrumbs": {
+        "Home": "Home",
+        "Education": "Education",
+        "Current": "Normative Documents"
+      },
+      "Hero": {
+        "Eyebrow": "Education",
+        "Title": "Normative Documents",
+        "Description": "Documents and external regulatory acts governing the educational program, learning process, and assessment system."
+      },
+      "Intro": {
+        "Title": "Regulatory Framework of the Educational Process",
+        "Description": "This section contains laws, state standards, and regulations on the organization of the learning process, knowledge assessment, and final state certification."
+      },
+      "OpenButton": "Open",
+      "Groups": {
+        "LawsAndStrategies": {
+          "Title": "Laws and Strategic Documents",
+          "Description": "External regulatory acts of the Kyrgyz Republic.",
+          "Items": {
+            "EducationLaw": {
+              "Title": "Law of the Kyrgyz Republic \"On Education\"",
+              "Description": "Law of the Kyrgyz Republic dated August 11, 2023 No. 179."
+            },
+            "HealthLaw": {
+              "Title": "Law of the Kyrgyz Republic \"On Public Health\"",
+              "Description": "Law of the Kyrgyz Republic dated January 12, 2024 No. 10."
+            },
+            "NationalStrategy": {
+              "Title": "National Development Strategy of the Kyrgyz Republic for 2018–2040",
+              "Description": "Strategy approved by Presidential Decree of the Kyrgyz Republic dated October 31, 2018 No. 221."
+            },
+            "HealthcareReformProgram": {
+              "Title": "National Healthcare Reform Program of the Kyrgyz Republic",
+              "Description": "Program \"Healthy Nation — Prosperous Country\" for 2019–2030."
+            }
+          }
+        },
+        "StateStandards": {
+          "Title": "State Educational Standards",
+          "Description": "Documents defining requirements for the educational program.",
+          "Items": {
+            "GosMedicine2021External": {
+              "Title": "State Educational Standard in \"General Medicine\" (2021)",
+              "Description": "External regulatory act on the portal of the Ministry of Justice of the Kyrgyz Republic."
+            },
+            "GosMedicine2021Order": {
+              "Title": "State Standard of Higher Professional Education 560001 \"General Medicine\"",
+              "Description": "Order of the Ministry of Education and Science of the Kyrgyz Republic No. 1357/1 dated 30.07.2021."
+            },
+            "GosMedicine2026": {
+              "Title": "State Standard of Higher Professional Education \"General Medicine\" 560001, 2026",
+              "Description": "State educational standard of higher professional education in \"General Medicine\"."
+            }
+          }
+        },
+        "EducationalProcess": {
+          "Title": "Organization of the Educational Process",
+          "Description": "Regulations governing the learning process, credit technology, transfer, dismissal, and reinstatement of students.",
+          "Items": {
+            "HigherEducationRegulations": {
+              "Title": "Regulatory Legal Acts Governing Higher Education Institutions",
+              "Description": "Resolution approving regulatory legal acts governing higher professional education institutions."
+            },
+            "EducationalProcessOrganization": {
+              "Title": "Regulation on the Organization of the Educational Process",
+              "Description": "Document on the organization of the educational process in higher education institutions."
+            },
+            "CreditTechnology": {
+              "Title": "Regulation on the Organization of the Educational Process Based on Credit Technology",
+              "Description": "Document on organizing the educational process using credit-based learning technology."
+            },
+            "TransferDismissalRestoration": {
+              "Title": "Regulation on Transfer, Dismissal, Reinstatement, and Academic Leave",
+              "Description": "Document regulating student transfer, dismissal, reinstatement, and academic leave."
+            }
+          }
+        },
+        "Assessment": {
+          "Title": "Assessment and Certification",
+          "Description": "Regulations governing the point-rating system, current control, interim, and final certification.",
+          "Items": {
+            "Brs2025": {
+              "Title": "Regulation on Point-Rating System 2025",
+              "Description": "Regulation on the point-rating system for knowledge assessment."
+            },
+            "Brs2023Detailed": {
+              "Title": "Point-Rating System Regulation 2023",
+              "Description": "Document for students enrolled before the 2025–2026 academic year."
+            },
+            "Brs2025Detailed": {
+              "Title": "Point-Rating System Regulation 2025",
+              "Description": "Document for students enrolled in 2025–2026 and later."
+            },
+            "CurrentControl": {
+              "Title": "Regulation on Current Control and Interim Certification",
+              "Description": "Document on conducting current control and interim certification."
+            },
+            "FinalAttestation": {
+              "Title": "Regulation on Final State Certification",
+              "Description": "Regulation on final state attestation."
+            }
+          }
+        }
+      }
+    },
+    "TrainingAndAssessmentProcedures": {
+      "BackButton": "Back to Education",
+      "Breadcrumbs": {
+        "Home": "Home",
+        "Education": "Education",
+        "Current": "Training and Assessment Procedures"
+      },
+      "Hero": {
+        "Eyebrow": "Education",
+        "Title": "Training and Assessment Procedures",
+        "Description": "Point-rating assessment system and student guidance documents."
+      },
+      "Intro": {
+        "Title": "Point-Rating System",
+        "Description": "Track your progress. Plan your success. The point-rating system is a transparent assessment system that allows students to monitor their achievements at each stage of learning and understand how the final grade is formed."
+      },
+      "Points": [
+        {
+          "Title": "Transparency",
+          "Description": "Students can see which components form the final grade."
+        },
+        {
+          "Title": "Progress tracking",
+          "Description": "The system helps track academic achievements throughout the semester."
+        },
+        {
+          "Title": "Success planning",
+          "Description": "Understanding assessment criteria helps students plan their workload in advance."
+        }
+      ],
+      "Documents": {
+        "Title": "Point-Rating System Documents",
+        "Description": "Open regulations and student guides on the point-rating assessment system.",
+        "Button": "Open",
+        "Items": {
+          "Brs2025": {
+            "Title": "Regulation on the Point-Rating System, 2025",
+            "Description": "For students admitted in the 2025–2026 academic year and subsequent years."
+          },
+          "Brs2023": {
+            "Title": "Regulation on the Point-Rating System, 2023",
+            "Description": "For students admitted before the 2025–2026 academic year."
+          },
+          "Memo2025": {
+            "Title": "Point-Rating System Guide for students admitted in 2025–2026",
+            "Description": "Student guide on the point-rating assessment system for students admitted from the 2025–2026 academic year."
+          },
+          "Memo2023": {
+            "Title": "Point-Rating System Guide for students admitted before 2025–2026",
+            "Description": "Student guide on the point-rating assessment system for students admitted before the 2025–2026 academic year."
+          }
+        }
+      }
+    },
+    "Hero": {
+      "Eyebrow": "Education",
+      "Title": "Education",
+      "Description": "Information about the educational program, learning outcomes, regulatory documents, assessment procedures, practice, and academic mobility."
+    },
+    "Intro": {
+      "Title": "Education section",
+      "Description": "Choose the section you need to view the educational program, documents, and academic development opportunities for students."
+    },
+    "Cards": {
+      "EducationalProgram": {
+        "Title": "Implemented Educational Program",
+        "Description": "Educational program in specialty 560001 “General Medicine” for training a Doctor / Medical Doctor.",
+        "Button": "Open section"
+      },
+      "LearningOutcomes": {
+        "Title": "Expected Learning Outcomes",
+        "Description": "Graduate competencies, goals, and learning outcomes of the educational program.",
+        "Button": "Open section"
+      },
+      "NormativeDocuments": {
+        "Title": "Regulatory Documents",
+        "Description": "Legal and regulatory framework governing the educational process.",
+        "Button": "Open documents"
+      },
+      "AssessmentProcedures": {
+        "Title": "Learning and Assessment Procedures",
+        "Description": "Point-rating system and documents regulating assessment of learning outcomes.",
+        "Button": "Open section"
+      },
+      "Practice": {
+        "Title": "Practice",
+        "Description": "Go to the Practice page in the Students section.",
+        "Button": "Go to practice"
+      },
+      "AcademicMobility": {
+        "Title": "Academic Mobility",
+        "Description": "Clinical, internal, and short-term academic mobility of students and teachers.",
+        "Button": "Open section"
+      }
+    }
+  },
+  "International": {
+    "Main": {
+      "Hero": {
+        "Eyebrow": "International Cooperation",
+        "Title": "BMMI International Cooperation",
+        "Description": "BMMI actively develops international partnerships with leading foreign universities, clinics, research centers, and medical organizations worldwide."
+      },
+      "MoreButton": "Learn more",
+      "Cards": {
+        "PartnerUniversities": {
+          "Title": "Partner Universities",
+          "Description": "Memorandums and cooperation agreements with foreign educational and medical institutions."
+        },
+        "MedicalClinicalCooperation": {
+          "Title": "Medical and Clinical Cooperation",
+          "Description": "Partnership with foreign clinics, consultations, patient referral, and joint medical projects."
+        },
+        "InternationalExams": {
+          "Title": "Preparation for International Exams",
+          "Description": "Training programs for graduates preparing for FMGE/NEXT international licensing examinations."
+        },
+        "AcademicMobility": {
+          "Title": "Academic Mobility",
+          "Description": "Student and faculty mobility, clinical practice, short-term programs, and online formats of international collaboration."
+        }
+      },
+      "Cta": {
+        "Title": "BMMI continues to expand the geography of international cooperation",
+        "Description": "The institute strengthens partnerships with educational and medical institutions in Europe, Asia, and other countries around the world.",
+        "Button": "View partners"
+      }
+    },
+    "PartnerUniversities": {
+      "BackButton": "Back to section",
+      "Hero": {
+        "Eyebrow": "International Cooperation",
+        "Title": "Partner Universities",
+        "Description": "International partnership is aimed at improving the quality of medical education, developing research activities, expanding academic mobility, and introducing modern educational technologies."
+      },
+      "Partners": [
+        {
+          "Title": "Kyonggi University",
+          "Country": "Republic of Korea",
+          "Date": "Memorandum signed on December 19, 2023",
+          "Description": "The cooperation is aimed at developing international partnership in medical education, science, and healthcare, strengthening academic relations, and improving the quality of medical training.",
+          "Items": [
+            "Training, specialization, and professional development of healthcare specialists",
+            "Academic exchange of students, faculty members, scientists, and researchers",
+            "Organization of guest lectures, master classes, and educational programs",
+            "Conducting joint scientific research in medicine, pharmacy, and public health",
+            "Exchange of scientific information, educational and methodological materials, and publications",
+            "Organization of international conferences, symposiums, forums, and seminars",
+            "Implementation of short-term educational programs and internships"
+          ],
+          "Result": "Cooperation with Kyonggi University expands opportunities for the professional and scientific growth of BMMI students and faculty members."
+        },
+        {
+          "Title": "Nakhchivan State University",
+          "Country": "Azerbaijan",
+          "Date": "Memorandum signed in 2024",
+          "Description": "The partnership is aimed at strengthening international academic and scientific relations, developing joint educational activities, and expanding opportunities for professional interaction.",
+          "Items": [
+            "Conducting joint scientific research",
+            "Development of academic mobility, student exchange, and double-degree programs",
+            "Exchange of academic, research, and technical materials",
+            "Cooperation in scientific publications, educational, and cultural initiatives",
+            "Organization of international conferences, seminars, forums, and congresses",
+            "Development of interuniversity cooperation in science, education, and innovation"
+          ],
+          "Result": "The partnership contributes to BMMI’s integration into the international educational space and the development of academic mobility."
+        },
+        {
+          "Title": "Astrakhan State Medical University",
+          "Country": "Russian Federation",
+          "Date": "Agreement concluded for 5 years",
+          "Description": "The agreement is aimed at developing long-term partnership in medical education, science, and professional training.",
+          "Items": [
+            "Academic mobility of faculty members, researchers, and students",
+            "Preparation of joint scientific publications and research works",
+            "Participation in international conferences, scientific forums, projects, and exhibitions",
+            "Development of joint educational programs and continuing professional education modules",
+            "Exchange of scientific experience, educational technologies, and practical medical approaches"
+          ],
+          "EventsTitle": "Implemented activities",
+          "Events": [
+            "On June 26, 2025, Professor S.P. Sinkhichin delivered a lecture for BMMI staff, faculty members, and students.",
+            "On June 28, 2025, Professor S.P. Sinkhichin participated in the 15th Anniversary Forum “Ene jana Bala”."
+          ],
+          "Result": "The cooperation strengthens scientific and educational ties between BMMI and Astrakhan State Medical University."
+        }
+      ],
+      "BottomText": "BMMI continues to expand the geography of its international cooperation by strengthening partnership relations with educational and medical institutions in Europe, Asia, and other countries around the world.",
+      "MedicalClinicalCooperation": {
+        "BackButton": "Back to section",
+        "Hero": {
+          "Eyebrow": "International Cooperation",
+          "Title": "Medical and Clinical Cooperation",
+          "Description": "BMMI develops cooperation with foreign clinics to exchange experience, implement joint projects, and expand opportunities for medical care."
+        },
+        "Partner": {
+          "Label": "Partner",
+          "Title": "Hisar Intercontinental Hospital",
+          "Date": "Memorandum signed on January 28, 2026"
+        },
+        "Medical": {
+          "Title": "Medical Cooperation",
+          "Items": [
+            "Organization of outpatient consultations and visiting appointments of medical specialists in the Kyrgyz Republic",
+            "Referral of patients to Hisar Intercontinental Hospital for diagnostics and treatment",
+            "Development and implementation of joint medical and clinical projects",
+            "Exchange of medical knowledge, clinical experience, and international practices",
+            "Organization of seminars, conferences, trainings, and master classes",
+            "Cooperation in diagnostics, treatment planning, and obtaining second medical opinions",
+            "Coordination and support of international patients"
+          ]
+        },
+        "Academic": {
+          "Title": "Academic Cooperation",
+          "Items": [
+            "Implementation of academic and professional exchange programs",
+            "Organization of advanced training courses for medical specialists",
+            "Conducting joint scientific research and educational initiatives",
+            "Development of international scientific and educational partnership in medicine"
+          ]
+        }
+      },
+      "InternationalExams": {
+        "BackButton": "Back to section",
+        "Hero": {
+          "Eyebrow": "International Cooperation",
+          "Title": "Preparation for International Exams",
+          "Description": "BMMI, together with international partners, implements training programs for graduates preparing for licensing examinations for medical specialists."
+        },
+        "Partner": {
+          "Label": "Partner",
+          "Title": "DBMCI — Dr. Bhatia Medical Coaching Institute",
+          "Date": "Memorandum signed on September 19, 2022",
+          "Description": "The program is aimed at preparing graduates for FMGE/NEXT international licensing examinations, which grant the right to medical practice in India."
+        },
+        "Training": {
+          "Title": "Training formats",
+          "Items": [
+            "Distance learning programs",
+            "Online learning and specialized digital platforms",
+            "Face-to-face classes and consultations",
+            "Preparation for international medical licensing examinations",
+            "Academic and methodological support for students"
+          ],
+          "Result": "Cooperation with DBMCI increases the competitiveness of BMMI graduates in the international medical education market and expands opportunities for professional development abroad."
+        }
+      }
+    },
+    "AcademicMobility": {
+      "OpenButton": "Open",
+      "BackButton": "Back to section",
+      "Hero": {
+        "Eyebrow": "International Cooperation",
+        "Title": "Academic Mobility",
+        "Description": "Academic mobility is one of BMMI’s priority development areas and is aimed at integrating the institute into the international educational space."
+      },
+      "Stats": [
+        {
+          "Value": "4",
+          "Label": "outgoing international faculty internships in 2024–2026"
+        },
+        {
+          "Value": "5",
+          "Label": "Visiting Professors guest lectures"
+        },
+        {
+          "Value": "22",
+          "Label": "students participated in mobility programs"
+        }
+      ],
+      "Faculty": {
+        "Title": "Faculty Academic Mobility",
+        "Description": "BMMI provides outgoing academic mobility opportunities for its faculty members.",
+        "ParticipationTitle": "Faculty members participate in:",
+        "ParticipationItems": [
+          "International scientific and practical conferences",
+          "International congresses, forums, and symposiums",
+          "International internships",
+          "Educational and professional events at the international level"
+        ],
+        "FundingTitle": "Participation is funded by:",
+        "FundingItems": [
+          "BMMI’s own funds",
+          "Funds of the host party and event organizers"
+        ]
+      },
+      "KMSI": {
+        "Title": "Kyrgyz Medical and Dental Institute",
+        "Location": "Kara-Balta, Kyrgyz Republic",
+        "Description": "A Memorandum of Understanding between BMMI and the Kyrgyz Medical and Dental Institute was signed on October 6, 2025. Cooperation is carried out in medical education, research activities, specialization, and professional development of medical personnel.",
+        "Items": [
+          "Exchange of experience among scientists, faculty members, and medical specialists, including lectures and master classes",
+          "Conducting joint scientific research and implementing innovative technologies in healthcare",
+          "Development of student academic mobility through short-term educational cycles and courses",
+          "Organization of joint scientific and practical conferences, symposiums, and seminars",
+          "Exchange of educational, methodological, scientific, and research materials"
+        ],
+        "Result": "The cooperation strengthens interuniversity interaction, supports the development of medical education and science, and expands opportunities for the professional growth of BMMI students and faculty."
+      },
+      "Students": {
+        "Eyebrow": "Students",
+        "Title": "Student Academic Mobility",
+        "Description": "Student academic mobility at BMMI is regulated by the Regulation on Academic Mobility of BMMI Students and is implemented in various educational formats.",
+        "Cards": {
+          "Clinical": {
+            "Title": "Rotational / Clinical Mobility",
+            "Description": "BMMI students undergo clinical practice in 11 partner medical organizations in Bishkek.",
+            "Items": [
+              "Chui-Bishkek Tuberculosis Control Center",
+              "Republican Center for Psychiatry and Narcology",
+              "State and private partner medical organizations of BMMI"
+            ]
+          },
+          "Internal": {
+            "Title": "Internal Academic Mobility",
+            "Description": "Internal mobility is implemented through practical training at BMMI’s own clinical departments.",
+            "Items": [
+              "BMMI Clinic",
+              "Institute of Maternity Medical Center"
+            ]
+          },
+          "ShortTerm": {
+            "Title": "Short-Term Academic Mobility",
+            "Description": "BMMI students participate in international and republican olympiads, scientific and practical conferences, seminars, trainings, educational and research projects."
+          },
+          "Online": {
+            "Title": "Online and Blended Mobility",
+            "Description": "BMMI develops digital formats of international educational interaction, including webinars, online lectures, virtual conferences, and events with foreign experts."
+          }
+        }
+      },
+      "Document": {
+        "Title": "Regulation on Academic Mobility",
+        "Description": "The document regulates academic mobility of BMMI students.",
+        "CardTitle": "Regulation on Academic Mobility of BMMI Students",
+        "CardDescription": "The document is available for viewing in PDF format.",
+        "Href": "/pdf/international/academic-mobility/положение_об_академ_мобильности_1.pdf"
+      }
+    }
+  },
+  "StudentLife": {
+    "Main": {
+      "Hero": {
+        "Eyebrow": "Student Life",
+        "Title": "BMMI is not only about studying, but also about an active student environment",
+        "Description": "Student life at BMMI brings together study, practice, research, sports, cultural activities, and student self-governance.",
+        "Button": "View sections"
+      },
+      "SectionsTitle": "Sections",
+      "SectionsHeading": "Choose an area of student life",
+      "MoreButton": "Learn more",
+      "Sections": {
+        "Study": {
+          "Title": "Study",
+          "Description": "A modern educational process, experienced faculty, and support at every stage of learning."
+        },
+        "Practices": {
+          "Title": "Internships",
+          "Description": "Practical training for students at clinical and professional practice bases."
+        },
+        "Research": {
+          "Title": "Student Research Work",
+          "Description": "Student participation in conferences, projects, and research initiatives."
+        },
+        "Sport": {
+          "Title": "Sports",
+          "Description": "Sports events, team spirit, and the development of a healthy lifestyle."
+        },
+        "CulturalEvents": {
+          "Title": "Cultural Activities",
+          "Description": "Celebrations, creative meetings, and events that bring students together."
+        },
+        "StudentSenate": {
+          "Title": "Student Senate",
+          "Description": "Student self-governance, initiatives, and active participation in institute life."
+        }
+      },
+      "Stats": [
+        {
+          "Value": "180+",
+          "Label": "graduates"
+        },
+        {
+          "Value": "50+",
+          "Label": "events annually"
+        },
+        {
+          "Value": "30+",
+          "Label": "practice bases"
+        },
+        {
+          "Value": "100+",
+          "Label": "student achievements"
+        },
+        {
+          "Value": "1000+",
+          "Label": "library collection"
+        }
+      ],
+      "Cta": {
+        "Title": "Student life at BMMI is an opportunity for everyone to unlock their potential!",
+        "Button": "Learn more",
+        "Href": "/student-life/study"
+      }
+    },
+    "Study": {
+      "MoreButton": "Learn more",
+      "Hero": {
+        "Eyebrow": "Student Life",
+        "Title": "Study",
+        "Description": "A modern educational process, experienced faculty, and continuous support at every stage help our students achieve high results."
+      },
+      "Cards": {
+        "AcademicProcess": {
+          "Title": "Academic Process",
+          "Description": "High-quality education and an individual approach to each student.",
+          "Href": "/students/academic-process"
+        },
+        "Schedule": {
+          "Title": "Schedule",
+          "Description": "Up-to-date class, exam, and consultation schedules.",
+          "Href": "/students/academic-process#class-schedule"
+        },
+        "AcademicSupport": {
+          "Title": "Academic Support",
+          "Description": "Support from tutors, mentors, and academic advisors.",
+          "Href": "/contacts"
+        }
+      },
+      "Gallery": {
+        "Eyebrow": "Photo Gallery",
+        "Title": "Study at BMMI",
+        "VideoButton": "Watch video",
+        "VideoHref": "#",
+        "ShowMoreButton": "Show more",
+        "ShowLessButton": "Show less",
+        "PhotosShown": "Showing",
+        "PhotosOf": "of",
+        "Filters": {
+          "All": "All",
+          "Classes": "Classes",
+          "Laboratories": "Laboratories",
+          "Library": "Library",
+          "Events": "Events"
+        }
+      },
+      "Stats": [
+        {
+          "Value": "180+",
+          "Label": "graduates"
+        },
+        {
+          "Value": "50+",
+          "Label": "events annually"
+        },
+        {
+          "Value": "30+",
+          "Label": "practice bases"
+        },
+        {
+          "Value": "100+",
+          "Label": "student achievements"
+        },
+        {
+          "Value": "1000+",
+          "Label": "library collection"
+        }
+      ],
+      "Cta": {
+        "Title": "Student life at BMMI is an opportunity for everyone to unlock their potential!",
+        "Button": "Learn more",
+        "Href": "/student-life",
+        "Items": [
+          "Participation in academic, research, sports, and cultural activities",
+          "Student support at every stage of learning"
+        ]
+      }
+    },
+    "Practices": {
+      "Hero": {
+        "Eyebrow": "Student Life",
+        "Title": "Internships",
+        "Description": "Practical training helps students apply their knowledge in a real professional environment and prepare confidently for their future medical career.",
+        "CardText": "Practice is an important part of becoming a future medical professional."
+      },
+      "Videos": {
+        "Eyebrow": "Video",
+        "Title": "Student Practice",
+        "Description": "Short videos from practical training sessions and student activities.",
+        "ItemLabel": "Video"
+      },
+      "Gallery": {
+        "Eyebrow": "Photo Gallery",
+        "Title": "Practice Photos",
+        "Description": "Photos of students during practical training."
+      },
+      "Cta": {
+        "Title": "Practice helps students move from theory toward their future profession.",
+        "Button": "Back to student life",
+        "Href": "/student-life"
+      }
+    },
+    "StudentSenate": {
+      "Hero": {
+        "Eyebrow": "Student Life",
+        "Title": "Student Senate",
+        "Description": "The Student Senate brings active students together, supports initiatives, and contributes to the development of student life at the institute."
+      },
+      "Leaders": {
+        "Eyebrow": "Senate Leadership",
+        "Title": "President and Vice President",
+        "Items": {
+          "President": {
+            "Role": "Senate President",
+            "Title": "President of the Student Senate",
+            "Description": "Represents student interests and coordinates student initiatives."
+          },
+          "VicePresident": {
+            "Role": "Senate Vice President",
+            "Title": "Vice President of the Student Senate",
+            "Description": "Supports the work of the senate and helps organize student activities."
+          }
+        }
+      },
+      "Gallery": {
+        "Eyebrow": "Photo Gallery",
+        "Title": "Student Senate Members",
+        "Description": "Students who take part in institute life and help develop the student community."
+      },
+      "Cta": {
+        "Title": "The Student Senate is a space for initiative, leadership, and participation in BMMI life.",
+        "Button": "Back to student life",
+        "Href": "/student-life",
+        "Items": [
+          "Support for student initiatives",
+          "Participation in organizing events and institute life"
+        ]
+      }
+    },
+    "Sport": {
+      "BackButton": "Back to student life",
+      "Hero": {
+        "Eyebrow": "Student Life",
+        "Title": "Sports",
+        "Description": "BMMI students participate in sports events, develop team spirit, support a healthy lifestyle, and represent the institute at interuniversity tournaments."
+      },
+      "Stats": [
+        {
+          "Value": "16.11.2025",
+          "Label": "tournament date"
+        },
+        {
+          "Value": "Bilimkana Stadium",
+          "Label": "venue"
+        },
+        {
+          "Value": "11",
+          "Label": "BMMI team members"
+        }
+      ],
+      "Tournament": {
+        "Title": "International Football Tournament",
+        "Description": "On November 16, 2025, the Embassy of Pakistan organized an international football tournament among students of higher educational institutions in Bishkek. The competition took place at Bilimkana Stadium. BMMI was represented by a team of students from the 3rd, 5th, 6th, and 9th semesters."
+      },
+      "Team": {
+        "Title": "BMMI Football Team",
+        "Players": [
+          "Gothi Shubham",
+          "Naqvi Zia Mehdi",
+          "Patidar Deep",
+          "Sheraz Muhammad",
+          "Hassan Sajid",
+          "Chauhan Nikhil",
+          "Khokar Mohammad Kaif",
+          "Jha Ujjwal Kumar",
+          "Mohammed Kunju Kochu Kunju Ameer",
+          "Sarker Anik",
+          "Shah Syed Zulqarnain"
+        ]
+      },
+      "Result": {
+        "Title": "Participation and Awarding",
+        "Items": [
+          "Students demonstrated a high level of sports training",
+          "The team showed unity, determination to win, and active participation",
+          "Members of the football team were awarded"
+        ]
+      },
+      "Gallery": {
+        "Eyebrow": "Photo Gallery",
+        "Title": "Football Tournament"
+      }
+    },
+    "EducationalGuidance": {
+      "BackButton": "Back to student life",
+      "Hero": {
+        "Eyebrow": "Student Life",
+        "Title": "Educational Guidance",
+        "Description": "This section contains plans, reports, and orders related to educational guidance and curator activities at BMMI."
+      },
+      "Stats": {
+        "Sections": "sections",
+        "Documents": "documents",
+        "AcademicYear": "academic year"
+      },
+      "Section": {
+        "Title": "Plans, reports, and orders",
+        "Description": "Documents are provided as external links for viewing."
+      },
+      "Groups": {
+        "PlansReports": {
+          "Title": "Plans and Reports",
+          "Description": "Curators’ work plan and curator reports for the academic year."
+        },
+        "Orders": {
+          "Title": "Orders",
+          "Description": "Orders on the appointment of academic group curators."
+        }
+      }
+    }
+  },
+  "ScientificActivities": {
+    "Clubs": {
+      "Hero": {
+        "Eyebrow": "Scientific Activities",
+        "Title": "Clubs",
+        "Description": "As part of extracurricular activities, BMMI runs a Chess Club aimed at developing students’ intellectual abilities, logical and strategic thinking."
+      },
+      "Goal": {
+        "Title": "Club goal",
+        "Description": "To create conditions for students’ intellectual development through learning chess, building a lasting interest in the game, developing logical thinking, and preparing for tournaments and competitions."
+      },
+      "Tasks": {
+        "Title": "Club objectives",
+        "Items": [
+          "Develop logical, critical, and strategic thinking",
+          "Build concentration, situational analysis, and decision-making skills",
+          "Teach the basics of chess, tactics, and strategy",
+          "Develop the ability to plan several moves ahead",
+          "Foster discipline, patience, and responsibility",
+          "Promote fair play and respect for opponents"
+        ]
+      },
+      "Directions": {
+        "Title": "Main areas of work",
+        "Items": [
+          "Studying the rules and basics of chess",
+          "Learning chess pieces, moves, openings, middlegame, and endgame",
+          "Analyzing chess games, combinations, and common mistakes",
+          "Conducting training games and practical sessions",
+          "Organizing internal tournaments and friendly competitions",
+          "Preparing students for participation in chess tournaments",
+          "Developing competitive skills and confidence",
+          "Participating in intellectual contests and chess events"
+        ]
+      },
+      "Events": {
+        "NewsButton": "Open news",
+        "Internal": {
+          "Title": "Chess Tournament at BMMI",
+          "Description": "From April 8 to 9, 2026, BMMI hosted a chess tournament that brought together students passionate about the intellectual game."
+        },
+        "Pakistan": {
+          "Title": "International Chess Tournament at the Embassy of Pakistan",
+          "Description": "On April 10, 2026, BMMI students participated in an international chess tournament organized at the Embassy of Pakistan."
+        }
+      }
+    },
+    "Publications": {
+      "NumberLabel": "No.",
+      "PublicationLabel": "publications",
+      "Hero": {
+        "Eyebrow": "Scientific Activities",
+        "Title": "Publications",
+        "Description": "List of scientific publications by BMMI staff for the 2023–2026 academic years."
+      },
+      "Stats": {
+        "Total": "publications in total",
+        "Rinc": "RSCI database"
+      },
+      "Groups": {
+        "Year2023": {
+          "Title": "Printed publications for the 2023–2024 academic year",
+          "Description": "Scientific publications by BMMI staff for the 2023–2024 academic year."
+        },
+        "Year2024": {
+          "Title": "Printed publications for the 2024–2025 academic year",
+          "Description": "Scientific publications by BMMI staff for the 2024–2025 academic year."
+        },
+        "Year2025": {
+          "Title": "Printed publications for the 2025–2026 academic year",
+          "Description": "Scientific publications by BMMI staff for the 2025–2026 academic year."
+        },
+        "Submitted": {
+          "Title": "Articles submitted for publication",
+          "Description": "Scientific articles submitted for peer review."
+        }
+      }
     }
   },
   "Scientific": {
@@ -3797,14 +7508,22 @@
     "SubTitle": "Institute location:",
     "Address": "Shabdan Baatyra 128, Bishkek, Kyrgyzstan",
     "MainMapURL": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d786.8781508343724!2d74.63966360206808!3d42.874687990738906!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x389eb7a7fce4c685%3A0x31149def953060d4!2zNCDQv9GA0L7RgdC_LiDQp9GD0LksINCR0LjRiNC60LXQug!5e0!3m2!1sen!2skg!4v1660304344761!5m2!1sen!2skg",
-    "PartnersTitle": "Our Partners",
-    "Partner1Map": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3890.9560212933714!2d77.4888455!3d12.9731605!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3dd1e2444a8d%3A0x5ad24f397b5c4ae6!2sMuddinapalya%20Circle!5e0!3m2!1sen!2sin!4v1716837422455!5m2!1sen!2sin",
-    "Partner2Map": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3806.160087134661!2d78.5521421!3d17.3211763!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb99472941876d%3A0xd214cf8fbd55ff11!2sVanasthalipuram!5e0!3m2!1sen!2sin!4v1716837479010!5m2!1sen!2sin",
+    "PartnersTitle": "Official India officess",
+    "Partner1Office": "North India Office",
+    "Partner1Map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d877.2040434398492!2d77.05530977574384!3d28.424803174008705!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d18800747186d%3A0xa288413852cadef6!2sGround%20Floor%2C%20B-16%2C%20B%20Block%2C%20Pocket%20C%2C%20Mayfield%20Garden%2C%20Sector%2050%2C%20Gurugram%2C%20Haryana%20122018%2C%20India!5e0!3m2!1sen!2skg!4v1773471619272!5m2!1sen!2skg",
+    "Partner2Office": "South India Office",
+    "Partner2Map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15547.78540377739!2d80.34917684116282!3d13.039086913971015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52664310beaaab%3A0xaba84ce28f78d0b8!2s58%2C%20Veerabadran%20St%2C%20Tirumurthy%20Nagar%2C%20Nungambakkam%2C%20Chennai%2C%20Tamil%20Nadu%20600034%2C%20India!5e0!3m2!1sen!2skg!4v1773390260289!5m2!1sen!2skg",
     "Modal": {
       "Title1": "LucidPath Overseas Educational consultancy",
       "Title2": "Dr. Polla Vishnu Vardhan Rao",
       "Text1": "I’m Dr. Polla Vishnu Vardhan Rao, a medical professional from Telangana, India. I earned my MBBS degree from Kyrgyzstan, where I developed a strong clinical foundation and a deep sense of purpose in healthcare. Currently, I’m practicing in India, continuing to enhance my medical skills and serve patients with commitment and care.",
       "Text2": "Outside of my medical career, I’m an avid reader with a passion for acquiring knowledge across diverse subjects. I have a strong interest in innovation and entrepreneurship, and I actively explore business opportunities in various fields. My long-term vision is to build a state-of-the-art, multi-specialty hospital that delivers accessible, high-quality healthcare while also expanding outreach to underserved communities. I’m driven by a desire to make a meaningful impact—both as a doctor and a changemaker."
+    },
+    "Form": {
+      "Title": "Your message",
+      "Name": "Name",
+      "Email": "E-mail",
+      "Topic": "Topic"
     }
   },
   "HRC": {

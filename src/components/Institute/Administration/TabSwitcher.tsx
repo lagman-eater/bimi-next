@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { Building2, GraduationCap, Users } from "lucide-react";
 
 interface TabSwitcherProps {
   lang: string;
@@ -12,25 +13,41 @@ interface TabSwitcherProps {
   };
 }
 
+const tabs = [
+  {
+    key: "management",
+    href: "management",
+    icon: GraduationCap,
+    labelKey: "Management",
+  },
+  {
+    key: "staff",
+    href: "staff",
+    icon: Users,
+    labelKey: "Administration",
+  },
+  {
+    key: "teachers",
+    href: "teachers",
+    icon: Building2,
+    labelKey: "HeadOfDepartment",
+  },
+] as const;
+
 export default function TabSwitcher({ lang, labels }: TabSwitcherProps) {
   const pathname = usePathname();
 
   const activeTab = pathname?.includes("/management")
     ? "management"
-    : pathname?.includes("/head-of-department")
-    ? "head-of-department"
+    : pathname?.includes("/teachers")
+    ? "teachers"
     : "staff";
-
-  const tabClass = (tab: string) =>
-    tab === activeTab
-      ? "text-bimi-blue border-b-2 border-bimi-blue font-bold pb-2 text-sm sm:text-base md:text-lg font-pt-sans"
-      : "text-gray-700 hover:text-bimi-blue pb-2 text-sm sm:text-base md:text-lg font-pt-sans";
 
   const getActiveLabel = () => {
     switch (activeTab) {
       case "management":
         return labels.Management;
-      case "head-of-department":
+      case "teachers":
         return labels.HeadOfDepartment;
       case "staff":
       default:
@@ -39,29 +56,34 @@ export default function TabSwitcher({ lang, labels }: TabSwitcherProps) {
   };
 
   return (
-    <div className="mb-6">
-      <h1 className="text-[35px] font-[PT_Serif] text-bimi-dark-blue font-bold mb-4">
-        {getActiveLabel()}
-      </h1>
-      <nav className="flex gap-8 border-b border-gray-300">
-        <Link
-          href={`/${lang}/institute/administration/management`}
-          className={tabClass("management")}
-        >
-          {labels.Management}
-        </Link>
-        <Link
-          href={`/${lang}/institute/administration/staff`}
-          className={tabClass("staff")}
-        >
-          {labels.Administration}
-        </Link>
-        <Link
-          href={`/${lang}/institute/administration/head-of-department`}
-          className={tabClass("head-of-department")}
-        >
-          {labels.HeadOfDepartment}
-        </Link>
+    <div className="mb-10">
+      <div className="mb-6 rounded-[2rem] bg-[#304C9C] p-6 text-white shadow-md shadow-[#304C9C]/20 md:p-8">
+
+        <h1 className="text-3xl font-extrabold tracking-tight md:text-5xl">
+          {getActiveLabel()}
+        </h1>
+      </div>
+
+      <nav className="flex flex-col gap-3 rounded-[2rem] border border-border bg-background p-2 shadow-sm md:flex-row">
+        {tabs.map((tab) => {
+          const Icon = tab.icon;
+          const isActive = tab.key === activeTab;
+
+          return (
+            <Link
+              key={tab.key}
+              href={`/${lang}/institute/administration/${tab.href}`}
+              className={
+                isActive
+                  ? "flex flex-1 items-center justify-center gap-2 rounded-2xl bg-[#304C9C] px-4 py-3 text-sm font-bold text-white shadow-md shadow-[#304C9C]/20 transition-all duration-200"
+                  : "flex flex-1 items-center justify-center gap-2 rounded-2xl px-4 py-3 text-sm font-bold text-muted-foreground transition-all duration-200 hover:bg-primary/5 hover:text-primary"
+              }
+            >
+              <Icon className="h-4 w-4 shrink-0" />
+              <span>{labels[tab.labelKey]}</span>
+            </Link>
+          );
+        })}
       </nav>
     </div>
   );
