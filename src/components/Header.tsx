@@ -5,7 +5,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter, usePathname } from "next/navigation";
 import { Menu, X, ChevronDown, Globe, ArrowUpRight } from "lucide-react";
-import logo from "../../public/images/logo.png";
 import { cn } from "@/lib/utils";
 
 type HeaderNavSubItem = {
@@ -28,6 +27,14 @@ export default function Header({ messages }: { messages: any }) {
   const [currentLang, setCurrentLang] = useState("en");
   const [scrolled, setScrolled] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
+
+  const logos: Record<string, string> = {
+    en: "/logoNewPng.png",
+    ru: "/logoNewPng.png",
+    kg: "/logoNewPng.png",
+  };
+
+  const currentLogo = logos[currentLang] || logos.en;
 
   useEffect(() => {
     const lang = pathname?.split("/")[1] || "en";
@@ -83,7 +90,16 @@ export default function Header({ messages }: { messages: any }) {
   const topNavItems: HeaderNavItem[] = [
     {
       title: dict.HeaderList.Top.Applicant.Title,
+      // href: `/${currentLang}/abiturients`,
       items: [
+        {
+          label: dict.HeaderList.Top.Applicant.Overview,
+          href: `/${currentLang}/abiturients`,
+        },
+        {
+          label: dict.HeaderList.Top.Applicant.Programs,
+          href: `/${currentLang}/abiturients/programs`,
+        },
         {
           label: dict.HeaderList.Top.Applicant.Item1,
           href: `/${currentLang}/abiturients/rules-for-docs`,
@@ -99,10 +115,6 @@ export default function Header({ messages }: { messages: any }) {
         {
           label: dict.HeaderList.Top.Applicant.Item4,
           href: `/${currentLang}/abiturients/visa`,
-        },
-        {
-          label: dict.HeaderList.Top.Applicant.Item5,
-          href: `/${currentLang}/abiturients/dormitory`,
         },
         {
           label: dict.HeaderList.Top.Applicant.Item6,
@@ -239,7 +251,7 @@ export default function Header({ messages }: { messages: any }) {
         {
           label: dict.HeaderList.Bottom.Institute.Item10,
           href: `/${currentLang}/institute/structural-divisions`,
-        }
+        },
       ],
     },
     {
@@ -350,7 +362,7 @@ export default function Header({ messages }: { messages: any }) {
         {
           label: dict.HeaderList.Bottom.StudentLife.Item7,
           href: `/${currentLang}/student-life/educational-guidance`,
-        }
+        },
       ],
     },
     {
@@ -556,7 +568,7 @@ export default function Header({ messages }: { messages: any }) {
               className="flex items-center gap-3 group transition-transform hover:scale-105"
             >
               <Image
-                src={logo}
+                src={currentLogo}
                 alt="Medical Institute Logo"
                 width={64}
                 height={64}

@@ -44,7 +44,8 @@ export default function BIMISection({
 }) {
   const [activeItem, setActiveItem] = useState<number | null>(null);
 
-  const dict = messages.Institute.BIMI;
+  const dict = messages.Institute.BIU;
+  
 
   const mainVideoSrc =
     lang === "ru"

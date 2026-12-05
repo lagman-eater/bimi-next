@@ -7,5 +7,5 @@ export default async function DocumentsForApplyingPage({
   params: { lang: "en" | "ru" | "kg" };
 }) {
   const messages = await getDictionary(lang);
-  return <DocumentsForApplying messages={messages} />;
+  return <DocumentsForApplying messages={messages} lang={lang} />;
 }

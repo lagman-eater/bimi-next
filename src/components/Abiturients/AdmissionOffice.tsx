@@ -1,5 +1,10 @@
 import Link from "next/link";
-import { ArrowRight, FileText, ClipboardCheck } from "lucide-react";
+import {
+  ArrowRight,
+  FileText,
+  ClipboardCheck,
+  MessageCircle,
+} from "lucide-react";
 
 type Lang = "en" | "ru" | "kg";
 
@@ -10,8 +15,10 @@ type AdmissionOfficeProps = {
 
 export default function AdmissionOffice({
   messages,
+  lang,
 }: AdmissionOfficeProps) {
   const dict = messages.Abiturients.AdmissionOffice;
+  const newDict = messages.Abiturients.Rebuild.Office;
 
   return (
     <div className="bg-gradient-to-b from-primary/5 via-background to-background">

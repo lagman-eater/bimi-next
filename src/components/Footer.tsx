@@ -51,7 +51,7 @@ export default function Footer({ messages }: { messages: any }) {
         headerList?.Top?.Applicant?.Title ||
         headerList?.ListTitle3 ||
         "Applicants",
-      href: `/${currentLang}/abiturients/rules-for-docs`,
+      href: `/${currentLang}/abiturients`,
     },
     {
       label: messages.Header.HomePageMain?.Enrollment?.Title1 || "Enrollment",
@@ -147,7 +147,7 @@ export default function Footer({ messages }: { messages: any }) {
                   </span>
                 </a>
 
-                <a
+                {/* <a
                   href="tel:+996559905080"
                   className="group flex items-start gap-4 rounded-2xl p-3 transition-colors duration-200 hover:bg-white/10"
                 >
@@ -158,7 +158,7 @@ export default function Footer({ messages }: { messages: any }) {
                   <span className="pt-2 text-sm font-medium text-white/85 group-hover:text-white sm:text-base">
                     {dict.Item3.Number2}: {dict.Item3.NumberText}
                   </span>
-                </a>
+                </a> */}
 
                 <div className="flex items-start gap-4 rounded-2xl p-3">
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/15 text-white">

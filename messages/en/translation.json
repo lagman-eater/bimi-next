@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "BIMI Medical Institute",
-    "description": "Bishkek International Medical Institute offers world-class medical education and training programs in Bishkek, Kyrgyzstan.",
-    "keywords": "medical institute, BIMI, medical education, healthcare training, Bishkek, Kyrgyzstan"
+    "title": "BIU University",
+    "description": "Bishkek International University offers world-class medical education and training programs in Bishkek, Kyrgyzstan.",
+    "keywords": "University, BIU, medical education, healthcare training, Bishkek, Kyrgyzstan"
   },
   "meta-home": {
-    "title": "Home - BIMI Medical Institute | Excellence in Medical Education",
-    "description": "Discover BIMI Medical Institute: Leading medical education in Bishkek. Explore programs for students, applicants, and research opportunities.",
-    "keywords": "medical institute Bishkek, BIMI home, medical education programs, student life, applicant guide"
+    "title": "Home - BIU University | Excellence in Medical Education",
+    "description": "Discover BIU University: Leading medical education in Bishkek. Explore programs for students, applicants, and research opportunities.",
+    "keywords": "University Bishkek, BIU home, medical education programs, student life, applicant guide"
   },
   "Header": {
     "HeaderTitle1": "BISHKEK INTERNATIONAL",
-    "HeaderTitle2": "MEDICAL INSTITUTE",
+    "HeaderTitle2": "University",
     "HeaderList": {
       "ListTitle1": "Institute",
       "List1": {
         "Item1": "Normative documents",
         "Item2": "Administration",
         "Item3": "Campus",
-        "Item4": "BIMI",
+        "Item4": "BIU",
         "Item5": "News"
       },
       "ListTitle2": "Students",
@@ -51,7 +51,7 @@
     "Register": "Register",
     "Language": "Language",
     "HeaderTitle1": "BISHKEK INTERNATIONAL",
-    "HeaderTitle2": "MEDICAL INSTITUTE",
+    "HeaderTitle2": "University",
     "HeaderList": {
       "Top": {
         "Applicant": {
@@ -61,7 +61,9 @@
           "Item3": "Tuition fees",
           "Item4": "Visa",
           "Item5": "Dormitory",
-          "Item6": "Admissions office"
+          "Item6": "Admissions office",
+          "Overview": "Applicant overview",
+          "Programs": "Educational programs"
         },
         "Student": {
           "Title": "For Students",
@@ -83,7 +85,7 @@
           "Item3": "Graduate employment analysis"
         },
         "Clinic": {
-          "Title": "BIMI Clinic",
+          "Title": "BIU Clinic",
           "Item1": "About the clinic",
           "Item2": "Licenses",
           "Item3": "ISO"
@@ -92,8 +94,8 @@
       },
       "Bottom": {
         "Institute": {
-          "Title": "Institute",
-          "Item1": "About BIMI",
+          "Title": "University",
+          "Item1": "About BIU",
           "Item2": "Structure",
           "Item3": "Administration",
           "Item4": "Founding documents",
@@ -150,18 +152,18 @@
   "HomePageMain": {
     "Upper": {
       "List": {
-        "Item1": "BIMI",
+        "Item1": "BIU",
         "Item2": "ABITURIENTS",
         "Item3": "KSV",
         "Item4": "AIS eBilim"
       }
     },
     "Middle": {
-      "Title": "About BIMI",
-      "Text1": "The Bishkek International Medical Institute (BIMI) was founded in 2019.",
-      "Text2": "BIMI offers the opportunity to study in one of the modern educational medical centers in Kyrgyzstan and Central Asia. The students encouraged to build their knowledge based on the high qualified teaching staff and excellent teaching base on the practical skills within BIMI medical clinics.",
-      "Text3": "BIMI offers education, based on the authors technologies teaching by highly qualified academic staff teachers; a lot of attention is paid to developing practical skills for future doctors; up to day well equipped modern computer simulation center; and other modern educational technologies.",
-      "Text4": "For further developing students’ practical skills BIMI offers computer simulation and co-curation of patients together with clinic doctor with the help of modern clinic equipment. Our BIMI teachers have necessary and useful practical and technical skills for on line teaching."
+      "Title": "About BIU",
+      "Text1": "The Bishkek International University (BIU) was founded in 2019.",
+      "Text2": "BIU offers the opportunity to study in one of the modern educational medical centers in Kyrgyzstan and Central Asia. The students encouraged to build their knowledge based on the high qualified teaching staff and excellent teaching base on the practical skills within BIU medical clinics.",
+      "Text3": "BIU offers education, based on the authors technologies teaching by highly qualified academic staff teachers; a lot of attention is paid to developing practical skills for future doctors; up to day well equipped modern computer simulation center; and other modern educational technologies.",
+      "Text4": "For further developing students’ practical skills BIU offers computer simulation and co-curation of patients together with clinic doctor with the help of modern clinic equipment. Our BIU teachers have necessary and useful practical and technical skills for on line teaching."
     },
     "Info": {
       "Title1": "Faculty “General Medicine” – for our students – 5 years.",
@@ -174,18 +176,18 @@
     },
     "Section": {
       "Title": "A comprehensive Campus infrastructure includes",
-      "Text": "The Bishkek Medical Institute has a modern infrastructure for the implementation of any research projects. We will be glad to see and are waiting for students from India, Pakistan, Bangladesh and other countries. Each student will be provided to the library with ebooks and hard cover books both in English and Russian, computers, Internet. Highly qualified teacher staff of our BIMI provides quality education and practical training for future doctors.",
+      "Text": "The Bishkek University has a modern infrastructure for the implementation of any research projects. We will be glad to see and are waiting for students from India, Pakistan, Bangladesh and other countries. Each student will be provided to the library with ebooks and hard cover books both in English and Russian, computers, Internet. Highly qualified teacher staff of our BIU provides quality education and practical training for future doctors.",
       "Block1": {
-        "Title": "BIMI",
-        "Text": "The Bishkek International Medical Institute"
+        "Title": "BIU",
+        "Text": "The Bishkek International University"
       },
       "Block2": {
         "Title": "LIBRARY",
-        "Text": "The BIMI’s library provides necessary special textbooks, electronic library, computer classes, which are equipped with all necessary teaching materials. Each student has full access to all necessary print and on line materials and resources."
+        "Text": "The BIU’s library provides necessary special textbooks, electronic library, computer classes, which are equipped with all necessary teaching materials. Each student has full access to all necessary print and on line materials and resources."
       },
       "Block3": {
         "Title": "HOSTEL",
-        "Text": "In the BIMI there are 2 hostels with 750 beds for students. These hostels includes comfortable living rooms, reading rooms, a large dining hall, kitchens , laundry, bathrooms and showers, restroom, and beautiful landscape area."
+        "Text": "In the BIU there are 2 hostels with 750 beds for students. These hostels includes comfortable living rooms, reading rooms, a large dining hall, kitchens , laundry, bathrooms and showers, restroom, and beautiful landscape area."
       },
       "Block4": {
         "Title": "CLINIC",
@@ -195,8 +197,8 @@
     "News": {
       "Title": "Latest News",
       "News1": {
-        "Title": "BIMI",
-        "MainTitle": "Opening of the BIMI Library",
+        "Title": "BIU",
+        "MainTitle": "Opening of the BIU Library",
         "Text": "Now students can freely access the library"
       }
     },
@@ -212,7 +214,7 @@
       },
       "Event3": {
         "Title": "Holiday",
-        "Text": "BIMI students were introduced to the folk festival Nooruz"
+        "Text": "BIU students were introduced to the folk festival Nooruz"
       },
       "Event4": {
         "Title": "Lecture",
@@ -221,7 +223,7 @@
     },
     "Enrollment": {
       "Title1": "Admission",
-      "Title2": "to BIMI",
+      "Title2": "to BIU",
       "More": "More about enrollment"
     }
   },
@@ -229,13 +231,13 @@
     "Item1": {
       "Title1": "BISHKEK",
       "Title2": "INTERNATIONAL",
-      "Title3": "MEDICAL INSTITUTE",
+      "Title3": "University",
       "Text1": "Work hours",
       "Text2": "Monday - Saturday"
     },
     "Item2": {
       "Text1": "Home",
-      "Text2": "BIMI",
+      "Text2": "BIU",
       "Text3": "Students",
       "Text4": "Abiturients",
       "Text5": "Admission"
@@ -244,7 +246,7 @@
       "Title": "Contacts",
       "Number": "+996 997 887 887",
       "Number2": "+996 559 905 080",
-      "NumberText": "First Vice-Rector of BIMI",
+      "NumberText": "First Vice-Rector of BIU",
       "Adress1": "128, Shabdan Batyra Bishkek,",
       "Adress2": "720022 Kyrgyz Republic"
     },
@@ -285,7 +287,7 @@
           "The schedule is updated regularly — we recommend checking for updates"
         ],
         "Button": "Open portal",
-        "Href": "https://ebilim.bimi.edu.kg/"
+        "Href": "https://ebilim.BIU.edu.kg/"
       },
       "ExamSchedule": {
         "Title": "Exam Schedule",
@@ -562,7 +564,7 @@
       },
       "Main": {
         "Title": "Electronic Educational Resources",
-        "Description": "Electronic educational resources of BIMI are available on the Aiebilim educational portal, providing a complete collection of study materials for your academic success."
+        "Description": "Electronic educational resources of BIU are available on the Aiebilim educational portal, providing a complete collection of study materials for your academic success."
       },
       "Benefits": {
         "Title": "Benefits",
@@ -575,18 +577,18 @@
       "Actions": {
         "PortalButton": "Go to Aiebilim Portal",
         "GuideButton": "User Guide",
-        "PortalHref": "https://ebilim.bimi.edu.kg/Library/List",
+        "PortalHref": "https://ebilim.BIU.edu.kg/Library/List",
         "GuideHref": "#"
       },
       "OpenResourceButton": "Open database",
       "Research4Life": {
         "Eyebrow": "International electronic resources",
         "Title": "International electronic resources",
-        "Description": "BIMI is a member of an international initiative supported by the World Health Organization, providing access to scientific publications through five thematic programs.",
+        "Description": "BIU is a member of an international initiative supported by the World Health Organization, providing access to scientific publications through five thematic programs.",
         "MainPortalButton": "Go to portal",
         "Intro": {
           "Title": "Research4Life — WHO-supported program",
-          "Description": "An international initiative supported by the World Health Organization, giving BIMI students and faculty access to more than 129,000 scientific books and journals for classes, essays, and research activities.",
+          "Description": "An international initiative supported by the World Health Organization, giving BIU students and faculty access to more than 129,000 scientific books and journals for classes, essays, and research activities.",
           "StatLabel": "scientific publications"
         },
         "Resources": {
@@ -646,7 +648,7 @@
       },
       "AccessNote": {
         "Title": "How to get access",
-        "Description": "Research4Life resources and additional databases are available through BIMI’s institutional account. To obtain login credentials, please contact the institute library or your research supervisor."
+        "Description": "Research4Life resources and additional databases are available through BIU’s institutional account. To obtain login credentials, please contact the institute library or your research supervisor."
       }
     },
     "Practice": {
@@ -659,7 +661,7 @@
         },
         "Intro": {
           "Title": "Practice Program Documents",
-          "Description": "This section contains practice programs for BIMI students. Select the required program and open the PDF document."
+          "Description": "This section contains practice programs for BIU students. Select the required program and open the PDF document."
         },
         "DownloadButton": "Open",
         "Note": "If the document does not open, please check your internet connection or contact the institute administration.",
@@ -691,7 +693,7 @@
         "Hero": {
           "Eyebrow": "Practice",
           "Title": "Agreements with Clinics",
-          "Description": "View agreements between BIMI and clinical practice bases."
+          "Description": "View agreements between BIU and clinical practice bases."
         },
         "Intro": {
           "Title": "Clinical Base Documents",
@@ -708,9 +710,9 @@
             "Title": "Family Medicine Center No. 6",
             "Description": "Agreement with Family Medicine Center No. 6."
           },
-          "BimiClinic": {
-            "Title": "BIMI Clinic",
-            "Description": "Agreement between BIMI and BIMI Clinic."
+          "BIUClinic": {
+            "Title": "BIU Clinic",
+            "Description": "Agreement between BIU and BIU Clinic."
           },
           "ForensicCenter": {
             "Title": "Republican Center for Forensic Medical Expertise",
@@ -769,7 +771,7 @@
       },
       "PracticeBasesPreview": {
         "Title": "Practice Bases",
-        "Description": "Educational and clinical practice is conducted at BIMI simulation labs and at clinical bases of partner medical institutions."
+        "Description": "Educational and clinical practice is conducted at BIU simulation labs and at clinical bases of partner medical institutions."
       },
       "Actions": {
         "Eyebrow": "Practice sections",
@@ -788,7 +790,7 @@
         },
         "Agreements": {
           "Title": "Agreement",
-          "Description": "Section with agreements between BIMI and clinical practice bases.",
+          "Description": "Section with agreements between BIU and clinical practice bases.",
           "Button": "Download Agreement"
         },
         "Regulation": {
@@ -809,7 +811,7 @@
       "Hero": {
         "Eyebrow": "For Students",
         "Title": "Financial Information",
-        "Description": "Payment terms, payment schedule, and important financial information for BIMI students."
+        "Description": "Payment terms, payment schedule, and important financial information for BIU students."
       },
       "Intro": {
         "Title": "Payment Terms",
@@ -818,19 +820,19 @@
       "Sections": {
         "Advance": {
           "Title": "Advance payment before the start of the academic year",
-          "Description": "BIMI students, including newly admitted ones, are required to pay an advance of at least 50% of the annual payment before the start of the academic year."
+          "Description": "BIU students, including newly admitted ones, are required to pay an advance of at least 50% of the annual payment before the start of the academic year."
         },
         "Contract": {
           "Title": "Annual payment by contract",
           "Description": "Payment is made twice a year in advance, in equal installments. The student may also choose to pay for the entire academic year upfront."
         },
         "Admission": {
-          "Title": "Admission to BIMI or transfer",
+          "Title": "Admission to BIU or transfer",
           "Description": "The order of admission or transfer to the next course is issued only after the advance payment is made. Without the advance payment, the decision is invalid."
         },
         "Refunds": {
           "Title": "Refunds",
-          "Description": "If the contract is terminated due to reasons not caused by BIMI, the paid amount is non-refundable."
+          "Description": "If the contract is terminated due to reasons not caused by BIU, the paid amount is non-refundable."
         }
       },
       "PaymentSchedule": {
@@ -858,7 +860,7 @@
       },
       "Final": {
         "Title": "Timely payment guarantees your education",
-        "Description": "Timely payment is the guarantee of your education and access to all the opportunities at BIMI."
+        "Description": "Timely payment is the guarantee of your education and access to all the opportunities at BIU."
       }
     },
     "MedicalExamination": {
@@ -969,7 +971,7 @@
     },
     "Curriculum": {
       "Title": "5-year curriculum",
-      "Text": "Bishkek International Medical Institute offers a 5-year program. The curriculum The curriculum is designed to provide students with an appropriate foundation for to complete the General Medicine degree program at BMMI.",
+      "Text": "Bishkek International University offers a 5-year program. The curriculum The curriculum is designed to provide students with an appropriate foundation for to complete the General Medicine degree program at BMMI.",
       "Years": {
         "first": "First Year",
         "second": "Second Year",
@@ -1443,7 +1445,7 @@
               "details": [
                 {
                   "title": "Description of the discipline",
-                  "description": "The academic discipline 'English' is part of the main professional educational program in accordance with the State Higher Educational Institution of the Kyrgyz Republic in the specialty of Medical care. Teaching a foreign language is aimed at the comprehensive development of communicative, informational, socio-cultural, professional and general cultural competencies of students and is an integral part of the professional training of a medical specialist. The training of students is carried out on the basis of the continuity of knowledge, skills and practical skills in a foreign language acquired in general educational institutions. The content and subject matter of the material studied in a foreign language in medical school are closely related to the medical and biological sciences, such as anatomy, biology, physiology and other disciplines that are included in the training program for medical specialists. Teaching foreign languages at a medical institute contributes to the formation of a foreign language communicative competence of a future medical specialist, which allows using a foreign language as a means of professional and interpersonal communication. As a result of mastering the discipline, the student must be able to communicate (orally and in writing) in English on professional and everyday topics; translate (with a dictionary) English texts of a professional orientation; independently improve oral and written speech, replenish vocabulary. Special importance is attached to the study of professional vocabulary and terminology."
+                  "description": "The academic discipline 'English' is part of the main professional educational program in accordance with the State Higher Educational Institution of the Kyrgyz Republic in the specialty of Medical care. Teaching a foreign language is aimed at the comprehensive development of communicative, informational, socio-cultural, professional and general cultural competencies of students and is an integral part of the professional training of a medical specialist. The training of students is carried out on the basis of the continuity of knowledge, skills and practical skills in a foreign language acquired in general educational institutions. The content and subject matter of the material studied in a foreign language in medical school are closely related to the medical and biological sciences, such as anatomy, biology, physiology and other disciplines that are included in the training program for medical specialists. Teaching foreign languages at a University contributes to the formation of a foreign language communicative competence of a future medical specialist, which allows using a foreign language as a means of professional and interpersonal communication. As a result of mastering the discipline, the student must be able to communicate (orally and in writing) in English on professional and everyday topics; translate (with a dictionary) English texts of a professional orientation; independently improve oral and written speech, replenish vocabulary. Special importance is attached to the study of professional vocabulary and terminology."
                 },
                 {
                   "title": "Volume of discipline in ECTS credits",
@@ -5086,7 +5088,7 @@
         "TextThanks": "THANKS!"
       },
       "Title": "Questionnaire",
-      "TitleBlack": "Bishkek International Medical Institute",
+      "TitleBlack": "Bishkek International University",
       "TitleBlack2": "Dear student!",
       "Text1": "Your rating is very important to us!",
       "Text2": "We will be grateful if you objectively answer all the questions of our questionnaire!",
@@ -5125,7 +5127,7 @@
       "Main": "Main"
     },
     "Rules": {
-      "Title": "BIMI admission rules",
+      "Title": "BIU admission rules",
       "List1": [
         "Citizens of all foreign countries, without exception, have the right to receive an education at BMMI.",
         "Citizens of foreign countries, in the presence of (Certificate of 12 years of secondary education) have the right to study the specialty programs, and wishing to enter submit a set of documents directly to the Admissions Committee to participate in entrance examinations.",
@@ -5151,8 +5153,8 @@
     },
     "Docs": {
       "Upper": {
-        "Title": "Applying for admission to BIMI",
-        "Text": "When applying for admission to BIMI, a foreign citizen submits the following documents:",
+        "Title": "Applying for admission to BIU",
+        "Text": "When applying for admission to BIU, a foreign citizen submits the following documents:",
         "List": {
           "Item1": "Original and copy of the passport, its certified translation into Russian;",
           "Item2": "A copy of the certificate of 12 years of secondary general education;",
@@ -5160,7 +5162,7 @@
         }
       },
       "Middle": {
-        "Title": "When applying for admission to BIMI, a foreign citizen submits the following documents legalized in accordance with the legislation of the Kyrgyz Republic:",
+        "Title": "When applying for admission to BIU, a foreign citizen submits the following documents legalized in accordance with the legislation of the Kyrgyz Republic:",
         "List": [
           "An application addressed to the rector (to be completed on the spot);",
           "Original and copy of the passport, its certified translation into Russian;",
@@ -5173,7 +5175,7 @@
         "TextBlack": "All translations into Russian must be made in the name and surname indicated on the entry visa."
       },
       "Bottom": {
-        "Title": "Official representative of BIMI",
+        "Title": "Official representative of BIU",
         "Contact": "Contact:",
         "Tel": "Tel:",
         "Mail": "Email:",
@@ -5287,21 +5289,95 @@
         "Title": "Contact email",
         "Description": "For all visa-related questions, please contact the BMMI International Relations Department."
       }
+    },
+    "Rebuild": {
+      "Hero": {
+        "Eyebrow": "Bishkek International University",
+        "Title": "BIU — a university of opportunities",
+        "Description": "Choose your field, explore new opportunities, and build your future with BIU. Start your journey towards knowledge, professional growth, and international experience.",
+        "ProgramsButton": "Explore programs",
+        "RulesButton": "Admission rules",
+        "Tagline": "International education. Two languages of instruction. Three languages of communication. Unlimited opportunities."
+      },
+      "Audience": {
+        "Eyebrow": "Applying to BIU",
+        "Title": "Where should you begin?",
+        "Description": "Choose the relevant admissions path. Admission procedures and document requirements depend on the applicant category.",
+        "Local": {
+          "Title": "Applicants from Kyrgyzstan",
+          "Description": "Please contact the Admissions Office for the admission requirements and documents applicable to citizens of the Kyrgyz Republic.",
+          "Button": "Contact admissions"
+        },
+        "Foreign": {
+          "Title": "International applicants",
+          "Description": "Read the admission rules currently published on the site for international applicants, along with document and visa information.",
+          "Button": "View admission rules"
+        }
+      },
+      "Programs": {
+        "Eyebrow": "Education at BIU",
+        "Title": "Educational programs",
+        "Description": "BIU is developing programs in medicine, management, tourism, and information technology. The details and current status of specific programs should be confirmed with Admissions.",
+        "Details": "Learn more",
+        "Consult": "Ask admissions",
+        "ComingSoon": "Details to be confirmed",
+        "Footer": "An interdisciplinary approach: medicine • management • tourism • digital technologies",
+        "Medicine": {
+          "Title": "General Medicine",
+          "Description": "Medical knowledge, clinical training, and practical skills."
+        },
+        "Management": {
+          "Title": "Management",
+          "Description": "Managing organizations, projects, and resources."
+        },
+        "Tourism": {
+          "Title": "Tourism",
+          "Description": "Tourism and wellness services."
+        },
+        "IT": {
+          "Title": "Information Systems and Technologies",
+          "Description": "Digital technologies and data analytics. Program details are pending confirmation."
+        }
+      },
+      "Quick": {
+        "Title": "Useful admissions information",
+        "Description": "Find the admission rules, documents, and visa guidance in separate sections.",
+        "Rules": "Admission rules",
+        "Documents": "Required documents",
+        "Visa": "Visa",
+        "Admission": "Admissions office"
+      },
+      "Contact": {
+        "Title": "Your journey to university starts here",
+        "Description": "Have questions about programs, documents, or admission procedures? Get in touch with the Admissions Office.",
+        "Button": "Admissions office"
+      },
+      "Tuition": {
+        "Title": "Tuition fees",
+        "Description": "Please contact the university Admissions Office to confirm current tuition fees for your program of interest.",
+        "Button": "Contact admissions"
+      },
+      "Office": {
+        "ContactTitle": "Contact the Admissions Office",
+        "ContactText": "For questions about admission and educational programs, please use the university contact page.",
+        "ContactButton": "University contacts",
+        "ArchiveTitle": "Admissions Office reports"
+      }
     }
   },
   "Institute": {
     "InstituteStructure": {
       "Hero": {
         "Eyebrow": "Institute",
-        "Title": "Structure of BIMI",
-        "Description": "View the organizational structure of Bishkek International Medical Institute."
+        "Title": "Structure of BIU",
+        "Description": "View the organizational structure of Bishkek International University."
       },
       "Intro": {
         "Title": "Organizational structure of the institute",
-        "Description": "The structure of BIMI reflects the management system, main departments, and connections between administrative, educational, and organizational units of the institute."
+        "Description": "The structure of BIU reflects the management system, main departments, and connections between administrative, educational, and organizational units of the institute."
       },
       "Document": {
-        "Title": "Organizational structure of BIMI",
+        "Title": "Organizational structure of BIU",
         "Description": "The document contains the current organizational chart of the institute."
       },
       "Note": {
@@ -5315,11 +5391,11 @@
       "Hero": {
         "Eyebrow": "Institute",
         "Title": "Legal ownership documents",
-        "Description": "Key documents confirming the legal status, licenses, accreditations, and certificates of BIMI."
+        "Description": "Key documents confirming the legal status, licenses, accreditations, and certificates of BIU."
       },
       "Intro": {
         "Title": "Institute documents",
-        "Description": "This section contains charter, registration, licensing, and accreditation documents of Bishkek International Medical Institute."
+        "Description": "This section contains charter, registration, licensing, and accreditation documents of Bishkek International University."
       },
       "OpenButton": "Open",
       "Unavailable": "Document will be added later",
@@ -5338,8 +5414,8 @@
           "Description": "License granting the right to conduct educational activities."
         },
         "ClinicLicense": {
-          "Title": "BIMI Clinic license",
-          "Description": "License of the clinic of Bishkek International Medical Institute."
+          "Title": "BIU Clinic license",
+          "Description": "License of the clinic of Bishkek International University."
         },
         "NationalAccreditation2022": {
           "Title": "National institutional accreditation, 2022",
@@ -5367,7 +5443,7 @@
         },
         "IsoCertificates": {
           "Title": "ISO certificates",
-          "Description": "ISO certificates of Bishkek International Medical Institute."
+          "Description": "ISO certificates of Bishkek International University."
         }
       }
     },
@@ -5379,7 +5455,7 @@
       },
       "Intro": {
         "Title": "Regulatory framework",
-        "Description": "This section contains laws, government decrees, orders, and internal regulations related to BIMI’s educational activities."
+        "Description": "This section contains laws, government decrees, orders, and internal regulations related to BIU’s educational activities."
       },
       "OpenButton": "Open",
       "Unavailable": "Document will be added later",
@@ -5432,9 +5508,9 @@
           "Description": "Orders of the Ministry of Health of the Kyrgyz Republic.",
           "Items": {}
         },
-        "BimiRegulations": {
-          "Title": "Regulations and orders of BIMI",
-          "Description": "Internal regulations and orders of Bishkek International Medical Institute.",
+        "BIURegulations": {
+          "Title": "Regulations and orders of BIU",
+          "Description": "Internal regulations and orders of Bishkek International University.",
           "Items": {}
         }
       }
@@ -5443,11 +5519,11 @@
       "Hero": {
         "Eyebrow": "Institute",
         "Title": "Public Governance Bodies",
-        "Description": "Information about BIMI public governance bodies, including regulations, membership, plans, and reports."
+        "Description": "Information about BIU public governance bodies, including regulations, membership, plans, and reports."
       },
       "Intro": {
         "Title": "Public governance system",
-        "Description": "This section presents documents of the Academic Council, Quality Council, and Educational-Methodological Council of Bishkek International Medical Institute."
+        "Description": "This section presents documents of the Academic Council, Quality Council, and Educational-Methodological Council of Bishkek International University."
       },
       "OpenButton": "Open",
       "Unavailable": "Document will be added later",
@@ -5455,7 +5531,7 @@
       "Sections": {
         "AcademicCouncil": {
           "Title": "Academic Council",
-          "Description": "Documents regulating the activities of the BIMI Academic Council.",
+          "Description": "Documents regulating the activities of the BIU Academic Council.",
           "Items": {
             "Regulation": {
               "Title": "Regulation on the Academic Council",
@@ -5557,7 +5633,7 @@
       "Hero": {
         "Eyebrow": "Institute",
         "Title": "Education Quality Assurance Policy",
-        "Description": "Documents and materials related to BIMI’s development strategy, quality management system, and education quality assurance."
+        "Description": "Documents and materials related to BIU’s development strategy, quality management system, and education quality assurance."
       },
       "Intro": {
         "Title": "Education quality assurance",
@@ -5570,22 +5646,22 @@
       "TopCards": {
         "Mission": {
           "Title": "Mission, vision, and goals",
-          "Description": "Go to the “About BIMI” section to view the institute’s mission, vision, and goals.",
+          "Description": "Go to the “About BIU” section to view the institute’s mission, vision, and goals.",
           "Button": "Open section"
         },
         "StrategyPdf": {
-          "Title": "BIMI Development Strategy for 2024–2028",
-          "Description": "PDF document of BIMI’s development strategy and strategic plan."
+          "Title": "BIU Development Strategy for 2024–2028",
+          "Description": "PDF document of BIU’s development strategy and strategic plan."
         },
         "Qms": {
           "Title": "Quality Management System",
-          "Description": "Documents on the implementation and functioning of BIMI’s quality management system."
+          "Description": "Documents on the implementation and functioning of BIU’s quality management system."
         }
       },
       "Strategy": {
-        "Title": "BIMI Development Strategy for 2024–2028",
+        "Title": "BIU Development Strategy for 2024–2028",
         "Description": "The strategy defines the key priorities, main goal, achievement indicators, and strategic development goals of the institute.",
-        "PrioritiesTitle": "BIMI strategic priorities",
+        "PrioritiesTitle": "BIU strategic priorities",
         "Priorities": [
           "Ensuring high-quality educational activities based on the integration of teaching, research, and practical training.",
           "Addressing current healthcare challenges through the implementation of research results by faculty and students.",
@@ -5599,7 +5675,7 @@
           "Participation in authoritative international rankings of medical universities during 2026–2028.",
           "Achieving academic mobility for at least 5% of students.",
           "Implementation of the educational process based on individual educational trajectories up to 100% by 2028.",
-          "Implementation of ISO quality standards at BIMI and its clinical base.",
+          "Implementation of ISO quality standards at BIU and its clinical base.",
           "Creation of a modern multidisciplinary clinic by 2028.",
           "Achieving 90% student satisfaction with the quality of the educational process.",
           "Achieving 80% employer satisfaction with graduates."
@@ -5625,7 +5701,7 @@
           {
             "Title": "Expand the market of medical educational services through international cooperation and external relations.",
             "Items": [
-              "Build the BIMI brand in the international market.",
+              "Build the BIU brand in the international market.",
               "Develop a strong business reputation.",
               "Promote internationalization of the educational program."
             ]
@@ -5658,8 +5734,8 @@
       },
       "Sections": {
         "StrategyPlansReports": {
-          "Title": "BIMI plan for the 2024-2025 academic year",
-          "Description": "Plans and reports related to the implementation of BIMI’s development strategy.",
+          "Title": "BIU plan for the 2024-2025 academic year",
+          "Description": "Plans and reports related to the implementation of BIU’s development strategy.",
           "Items": {
             "StrategyPlan2024": {
               "Title": "BMMI Work Plan for the 2023–2024 Academic Year",
@@ -5688,20 +5764,20 @@
           "Description": "Documents regulating the implementation, operation, monitoring, and evaluation of the quality management system.",
           "Items": {
             "ImplementationOrder": {
-              "Title": "BIMI order on implementation of the QMS and ISO standards",
-              "Description": "Order on the implementation of the quality management system and ISO standards at BIMI."
+              "Title": "BIU order on implementation of the QMS and ISO standards",
+              "Description": "Order on the implementation of the quality management system and ISO standards at BIU."
             },
             "AcademicCouncilProtocol": {
               "Title": "Academic Council protocol on QMS implementation",
               "Description": "Protocol No. 6 of the Academic Council dated 26.01.2024 on the implementation of the quality management system."
             },
             "QualityPolicy": {
-              "Title": "BIMI Quality Policy",
+              "Title": "BIU Quality Policy",
               "Description": "Document defining the institute’s quality policy."
             },
             "QualityManual": {
               "Title": "Quality Manual",
-              "Description": "Manual for BIMI’s quality management system."
+              "Description": "Manual for BIU’s quality management system."
             },
             "MonitoringEvaluationManual": {
               "Title": "Monitoring and Evaluation Manual",
@@ -5709,7 +5785,7 @@
             },
             "ProcessModel": {
               "Title": "QMS Process Management Model",
-              "Description": "Process model of BIMI’s quality management system."
+              "Description": "Process model of BIU’s quality management system."
             },
             "ProcessRegistry": {
               "Title": "QMS Process Registry",
@@ -5789,7 +5865,7 @@
       "Title1": "Normative documents",
       "Title2": "Administration",
       "Title3": "Campus",
-      "Title4": "BIMI",
+      "Title4": "BIU",
       "Title5": "News"
     },
     "Docs": {
@@ -5806,12 +5882,12 @@
           },
           "Item2": {
             "Name": "Samigullina Alfiya Eldarovna",
-            "Text": "Rector of the Bishkek international medical institute, Doctor of medicine, Professor.",
+            "Text": "Rector of the Bishkek international University, Doctor of medicine, Professor.",
             "Text2": " Professor, PhD of political sciences."
           },
           "Item3": {
             "Name": "Apezova Dilyara Urumbaevna",
-            "Text": "First Vice-Rector of the Bishkek International Medical Institute, Candidate of Political Science, Professor."
+            "Text": "First Vice-Rector of the Bishkek International University, Candidate of Political Science, Professor."
           },
           "Item4": {
             "Name": "Dzhanuzakova Nurgul Esenovna",
@@ -6041,19 +6117,19 @@
         }
       }
     },
-    "BIMI": {
+    "BIU": {
       "Main": {
         "Title": "Institute",
-        "Text1": "The Bishkek International Medical Institute (BIMI) was founded in 2019. BIMI offers the opportunity to study in one of the modern educational medical centers in Kyrgyzstan and Central Asia.",
-        "Text2": "The students encouraged to build their knowledge based on the high qualified teaching staff and excellent teaching base on the practical skills within BIMI medical clinics.",
-        "Text3": "BIMI offers education, based on the authors technologies teaching by highly qualified academic staff teachers; a lot of attention is paid to developing practical skills for future doctors; up to day well equipped modern computer simulation center; and other modern educational technologies."
+        "Text1": "The Bishkek International University (BIU) was founded in 2019. BIU offers the opportunity to study in one of the modern educational medical centers in Kyrgyzstan and Central Asia.",
+        "Text2": "The students encouraged to build their knowledge based on the high qualified teaching staff and excellent teaching base on the practical skills within BIU medical clinics.",
+        "Text3": "BIU offers education, based on the authors technologies teaching by highly qualified academic staff teachers; a lot of attention is paid to developing practical skills for future doctors; up to day well equipped modern computer simulation center; and other modern educational technologies."
       },
       "Section": {
         "Top": {
           "Title": "Institute vision",
-          "Text": "As a result of the implementation of the BEP HPE, the Bishkek International Medical Institute is seen as a university that has won international recognition with exceptional business reputation, providing a high level of training for leaders in the field of medicine and medical research, distinguished by high professionalism competitiveness at the international level, adhering to the principles of altruism and orientation to the needs of communities.",
+          "Text": "As a result of the implementation of the BEP HPE, the Bishkek International University is seen as a university that has won international recognition with exceptional business reputation, providing a high level of training for leaders in the field of medicine and medical research, distinguished by high professionalism competitiveness at the international level, adhering to the principles of altruism and orientation to the needs of communities.",
           "LeftBlue": "The mission",
-          "Left": " of the Bishkek International Medical Institute is to train doctors who are adapted to the challenges of a changing world, who form responsible people's attitudes towards their health.",
+          "Left": " of the Bishkek International University is to train doctors who are adapted to the challenges of a changing world, who form responsible people's attitudes towards their health.",
           "RightBlue": "The aim",
           "Right": " of the BEP in General Medicine (5 years of education) is to prepare a doctor who is a competitive professional, community oriented and committed to lifelong learning."
         },
@@ -6065,13 +6141,13 @@
           "Item4": "Creation of a favorable educational environment for the formation of a personality with critical thinking, reflective practice, and a commitment to lifelong learning;",
           "Item5": "Meeting the needs of the individual in the intellectual, cultural, moral, professional and research development through higher education in the chosen field;",
           "Item6": "Meeting the needs of different states in a qualified, community-oriented specialist who is able to form a responsible attitude of people to their health.",
-          "Text1": "The goals of the BEP in the specialty \"Medicine\" (5-year education) BIMI are associated with the strategic goal of the development of the university and the requirements of the State Educational Standard of Higher Professional Education.",
-          "Text2": "A distinctive feature of the main educational program in the specialty \"Medicine\" (5-year education) is that BIMI trains specialists - foreign citizens in order to promote the export of educational services for Pakistan, India, Bangladesh and other countries."
+          "Text1": "The goals of the BEP in the specialty \"Medicine\" (5-year education) BIU are associated with the strategic goal of the development of the university and the requirements of the State Educational Standard of Higher Professional Education.",
+          "Text2": "A distinctive feature of the main educational program in the specialty \"Medicine\" (5-year education) is that BIU trains specialists - foreign citizens in order to promote the export of educational services for Pakistan, India, Bangladesh and other countries."
         }
       },
       "Bot": {
         "Title": "Learning Outcomes BEP HPE",
-        "Text": "According to the mission of the BIMI and the goals of the BEP HPE, the expected learning outcomes (LE) are grouped into six areas:",
+        "Text": "According to the mission of the BIU and the goals of the BEP HPE, the expected learning outcomes (LE) are grouped into six areas:",
         "List": {
           "Item1": "Knowledge in the field of medicine",
           "Item2": "Critical thinking and scientific research",
@@ -6151,7 +6227,7 @@
         "More": "More",
         "Item1": {
           "Title": "Nooruz holiday",
-          "Text": "BIMI students greeted the spring holiday of Nooruz"
+          "Text": "BIU students greeted the spring holiday of Nooruz"
         },
         "Item2": {
           "Title": "Spring session",
@@ -6165,7 +6241,7 @@
       "ListNews": {
         "Back": "Back",
         "Item1": {
-          "TitleBread": "BIMI students",
+          "TitleBread": "BIU students",
           "Title": "BMMI students welcomed Noruz Spring Festival",
           "Text": "Nooruz (or Novruz) is celebrated on March 21, the day of the vernal equinox, and marks the beginning of the new year. Novruz was originally a pagan holiday of the Zoroastrians, who considered the day of the vernal equinox sacred. Now it is celebrated in such countries as Azerbaijan, Albania, Afghanistan, Bosnia and Herzegovina, Georgia, India, Iran, Kazakhstan, Kyrgyzstan, China (XUAR and other regions), Mongolia, Pakistan, Russian Federation (Bashkortostan, Dagestan, Tatarstan and other regions), Tajikistan, Turkmenistan, Turkey, Uzbekistan and others.The students were introduced to the traditions and customs of the people of Kyrgyzstan, treated to traditional dishes, as well as the main dish Sumolok."
         }
@@ -6223,16 +6299,16 @@
       },
       "Hero": {
         "Eyebrow": "Best Graduates",
-        "Title": "Best Graduates of BIMI",
+        "Title": "Best Graduates of BIU",
         "Description": "The pride of the institute and proof of the high quality of medical education.",
-        "ImageAlt": "Best graduates of BIMI"
+        "ImageAlt": "Best graduates of BIU"
       },
       "Statement": {
-        "Title": "BIMI prepares specialists who are in demand at the international level"
+        "Title": "BIU prepares specialists who are in demand at the international level"
       },
       "Intro": {
         "Paragraphs": [
-          "The best graduates of BIMI are specialists who have demonstrated high academic results, strong professional competencies, and an active life position.",
+          "The best graduates of BIU are specialists who have demonstrated high academic results, strong professional competencies, and an active life position.",
           "Their achievements, including successfully passing international qualifying examinations such as FMGE, BMDC, and others, confirm the high level of training and competitiveness of the institute’s graduates in the international arena."
         ],
         "Highlight": "We are proud of our graduates!"
@@ -6263,7 +6339,7 @@
       "Hero": {
         "Eyebrow": "For Graduates",
         "Title": "Questionnaire",
-        "Description": "Share your feedback and help BIMI improve the educational process."
+        "Description": "Share your feedback and help BIU improve the educational process."
       },
       "Intro": {
         "Title": "Feedback from graduates and employers",
@@ -6304,7 +6380,7 @@
       "Report": {
         "Title": "Graduate report",
         "Paragraphs": [
-          "During 2024–2026, 185 students successfully completed their studies at Bishkek International Medical Institute. Of them, 182 were citizens of the Republic of India, 2 were citizens of the Republic of Pakistan, and 1 was a citizen of the Republic of Bangladesh.",
+          "During 2024–2026, 185 students successfully completed their studies at Bishkek International University. Of them, 182 were citizens of the Republic of India, 2 were citizens of the Republic of Pakistan, and 1 was a citizen of the Republic of Bangladesh.",
           "For the 2024–2025 academic years, out of 156 graduates, 45 graduates who were citizens of the Republic of India successfully passed the national FMGE examination and received the relevant certificates.",
           "Additionally, 1 graduate who was a citizen of the Republic of Bangladesh successfully passed the national BMDC examination.",
           "In 2026, 29 graduates completed their studies in the winter graduation cohort and are currently preparing documents for registration for the national FMGE examination scheduled for June 2026."
@@ -6330,7 +6406,7 @@
       },
       "Monitoring": {
         "Title": "Monitoring of graduates’ professional realization",
-        "Description": "BIMI graduates carry out professional activities in their countries of citizenship. According to national requirements, passing licensing examinations is a mandatory stage, after which graduates receive the right to medical practice.",
+        "Description": "BIU graduates carry out professional activities in their countries of citizenship. According to national requirements, passing licensing examinations is a mandatory stage, after which graduates receive the right to medical practice.",
         "Stages": [
           "Completion of studies",
           "Passing the national licensing examination",
@@ -6341,7 +6417,7 @@
       },
       "Statistics": {
         "Title": "Statistics",
-        "Description": "Statistics on BIMI graduates who passed national examinations, including FMGE in India and BMDC in the Republic of Bangladesh, for the period from 2024 to 2026.",
+        "Description": "Statistics on BIU graduates who passed national examinations, including FMGE in India and BMDC in the Republic of Bangladesh, for the period from 2024 to 2026.",
         "Table": {
           "Headers": {
             "Year": "Graduation year",
@@ -6394,26 +6470,26 @@
         },
         {
           "Title": "Graduate support",
-          "Description": "BIMI supports graduates during registration, document preparation, and professional development."
+          "Description": "BIU supports graduates during registration, document preparation, and professional development."
         }
       ]
     },
     "Hero": {
       "Eyebrow": "For Graduates",
-      "Title": "BIMI Graduates",
+      "Title": "BIU Graduates",
       "Description": "Connection with graduates, their professional path, and employment.",
       "Button": "View graduates",
       "SecondaryButton": "Take the survey",
-      "ImageAlt": "BIMI graduates"
+      "ImageAlt": "BIU graduates"
     },
     "Statement": {
-      "Title": "BIMI trains specialists who are in demand internationally"
+      "Title": "BIU trains specialists who are in demand internationally"
     },
     "Intro": {
       "Eyebrow": "Professional path",
       "Title": "Graduate relations and education quality development",
       "Paragraphs": [
-        "This section brings together BIMI graduates and supports ongoing interaction with the institute, reflecting their professional development and achievements.",
+        "This section brings together BIU graduates and supports ongoing interaction with the institute, reflecting their professional development and achievements.",
         "Here you can find the best graduates, feedback forms, and employment analysis results aimed at improving the educational process and the quality of specialist training."
       ]
     },
@@ -6442,8 +6518,8 @@
     },
     "Gallery": {
       "Title": "We are proud of our graduates",
-      "Description": "The best BIMI graduates are specialists who have demonstrated strong academic results, professional competencies, and an active life position.",
-      "ImageAlt": "Photos of BIMI graduates"
+      "Description": "The best BIU graduates are specialists who have demonstrated strong academic results, professional competencies, and an active life position.",
+      "ImageAlt": "Photos of BIU graduates"
     },
     "BottomCta": {
       "Title": "Our graduates",
@@ -6454,9 +6530,9 @@
   "Clinic": {
     "About": {
       "Hero": {
-        "Eyebrow": "BIMI Clinic",
-        "Title": "BIMI Clinic — Educational and Production Complex",
-        "Description": "The dedicated educational and clinical base of Bishkek International Medical Institute, combining medical care for the population with practical student training.",
+        "Eyebrow": "BIU Clinic",
+        "Title": "BIU Clinic — Educational and Production Complex",
+        "Description": "The dedicated educational and clinical base of Bishkek International University, combining medical care for the population with practical student training.",
         "LicensesButton": "Licences",
         "IsoButton": "Quality Certificates"
       },
@@ -6508,17 +6584,17 @@
         "BackButton": "Back to clinic",
         "Breadcrumbs": {
           "Home": "Home",
-          "Clinic": "BIMI Clinic",
+          "Clinic": "BIU Clinic",
           "Current": "Licences"
         },
         "Hero": {
-          "Eyebrow": "BIMI Clinic",
+          "Eyebrow": "BIU Clinic",
           "Title": "Licences",
-          "Description": "Documents confirming the right of BIMI Clinic to conduct medical activities."
+          "Description": "Documents confirming the right of BIU Clinic to conduct medical activities."
         },
         "Card": {
           "Title": "Clinic licences",
-          "Description": "Open the PDF document with BIMI Clinic licences.",
+          "Description": "Open the PDF document with BIU Clinic licences.",
           "Button": "Open"
         }
       },
@@ -6526,17 +6602,17 @@
         "BackButton": "Back to clinic",
         "Breadcrumbs": {
           "Home": "Home",
-          "Clinic": "BIMI Clinic",
+          "Clinic": "BIU Clinic",
           "Current": "Quality Certificates"
         },
         "Hero": {
-          "Eyebrow": "BIMI Clinic",
+          "Eyebrow": "BIU Clinic",
           "Title": "Quality Certificates",
           "Description": "ISO 9001:2015 and ISO 7101:2023 certificates confirming compliance with international standards of healthcare quality and patient safety."
         },
         "Card": {
           "Title": "Clinic ISO certificates",
-          "Description": "Open the PDF document with BIMI Clinic quality certificates.",
+          "Description": "Open the PDF document with BIU Clinic quality certificates.",
           "Button": "Open"
         }
       }
@@ -6553,10 +6629,10 @@
       "Hero": {
         "Eyebrow": "Education",
         "Title": "Academic Mobility",
-        "Description": "Academic mobility of BIMI students and teachers is an important area of educational process development."
+        "Description": "Academic mobility of BIU students and teachers is an important area of educational process development."
       },
       "Intro": {
-        "Title": "BIMI Academic Mobility",
+        "Title": "BIU Academic Mobility",
         "Description": "Academic mobility is implemented in accordance with the institute’s strategic goals, internal regulatory documents, and cooperation agreements with medical organizations, universities, and foreign partners."
       },
       "Blocks": {
@@ -6566,7 +6642,7 @@
         },
         "Internal": {
           "Title": "Internal Mobility",
-          "Description": "Students train at the institute’s own clinical bases: the Institute of Motherhood and BIMI Clinic."
+          "Description": "Students train at the institute’s own clinical bases: the Institute of Motherhood and BIU Clinic."
         },
         "ShortTerm": {
           "Title": "Short-term Academic Mobility",
@@ -6574,7 +6650,7 @@
         },
         "Teachers": {
           "Title": "Academic Mobility of Teachers",
-          "Description": "BIMI teachers conducted classes at the Kyrgyz Medical and Dental Institute, contributing to experience exchange and improvement of teaching quality."
+          "Description": "BIU teachers conducted classes at the Kyrgyz Medical and Dental Institute, contributing to experience exchange and improvement of teaching quality."
         }
       },
       "Documents": {
@@ -6584,11 +6660,11 @@
         "Items": {
           "StrategicPlan": {
             "Title": "Strategic Plan",
-            "Description": "BIMI development strategy and strategic plan."
+            "Description": "BIU development strategy and strategic plan."
           },
           "AcademicMobilityRegulation": {
             "Title": "Academic Mobility Regulation",
-            "Description": "Regulation on academic mobility of BIMI students."
+            "Description": "Regulation on academic mobility of BIU students."
           },
           "CooperationAgreement": {
             "Title": "Cooperation Agreement",
@@ -6618,7 +6694,7 @@
         "Description": "Educational program in specialty 560001 “General Medicine”."
       },
       "Intro": {
-        "Title": "BIMI Educational Program",
+        "Title": "BIU Educational Program",
         "Description": "The institute implements an educational program in specialty 560001 “General Medicine”, aimed at training highly qualified specialists in the field of medicine."
       },
       "Facts": {
@@ -6682,7 +6758,7 @@
         }
       ],
       "Document": {
-        "Title": "BIMI Goals and Learning Outcomes",
+        "Title": "BIU Goals and Learning Outcomes",
         "Description": "The document contains the goals and learning outcomes of the educational program.",
         "Button": "Open"
       }
@@ -7533,11 +7609,44 @@
       "Text2": "'Harm reduction' (Eng. harm reduction) is an approach aimed at preserving the health of each member of human society, focused not on banning harmful health behaviors, but on reducing harmful consequences and changing behavior towards safer practices. The term 'harm reduction' emerged about 25 years ago to describe strategies and programs aimed at reducing the 'negative medical, social, and economic consequences of substance use for drug users, their families, and society as a whole'. According to public health experts, the priority of the harm reduction strategy is 'preventing HIV and other infections transmitted through injectable drug use, as well as overdoses, involvement in criminal activities, the breakdown of family and social ties, and other medical and social consequences. Based on this, harm reduction implies a set of medical and preventive measures that 'aim to prevent the transmission of HIV and other infections through the sharing of non-sterile injection equipment and drug solutions.' There are different definitions of 'harm reduction' that encompass different aspects of theory and practice, accepted by various experts and activists. However, the basic principles of this strategy are not in doubt among harm reduction supporters. WHO research has shown that human health depends on the healthcare system only by 8-10%. The determining factors are entirely different. Specifically, 20% of our health and physical condition is determined by the environment, another 20% by genetic factors, and 50-52% by lifestyle. The numbers speak for themselves. It might seem simple: change your lifestyle, eat properly, quit harmful habits, move more, and enjoy good health! However, in practice, it's not so simple. The problem is that behind harmful habits, which a person cannot abandon, lies dependence. And it doesn't necessarily have to be drug dependence, like nicotine addiction. It could be, for instance, a psychological dependence on fatty food. Or a habit of consuming large amounts of sugar daily because we believe it boosts our mood. Often, we are unable to overcome this dependence. And often – we simply don't want to, downplaying the significance of the problem or not even realizing why we need this.' – Alfiya Samigullina"
     },
     "Presentations": {
-      "Title": "HRC Presentations",
-      "Text": "Under development"
+      "Hero": {
+        "Eyebrow": "HRC",
+        "Title": "Results of the Study on the Analysis of Regulation of Tobacco and Nicotine-Containing Products in the Kyrgyz Republic",
+        "Description": "The study was conducted by the Center for Public Health Risk Analysis and Management and Prevention of Noncommunicable Diseases of the National Institute of Public Health of the Ministry of Health of the Kyrgyz Republic, July 2026."
+      },
+      "Stats": [
+        {
+          "Value": "2026",
+          "Label": "year of the study"
+        },
+        {
+          "Value": "KR",
+          "Label": "regulation in the Kyrgyz Republic"
+        },
+        {
+          "Value": "NIPH MH KR",
+          "Label": "research organization"
+        }
+      ],
+      "Analysis": {
+        "Title": "Brief description of the study",
+        "Paragraphs": [
+          "The Medical and Social Monitoring Sector of the Center for Public Health Risk Analysis and Management of the National Institute of Public Health of the Ministry of Health of the Kyrgyz Republic conducted an analysis of the regulation of tobacco and nicotine-containing products in the Kyrgyz Republic.",
+          "The analysis covers heated tobacco products, nicotine-containing products, and smokeless tobacco products. According to the study, there is a significant amount of scientific data indicating that the products under review are less harmful compared to cigarettes.",
+          "Based on this, it is assumed that the products under review may reduce smoking rates and have a positive impact on public health in the Kyrgyz Republic by reducing the number of diseases associated with cigarette smoking and lowering the burden of smoking on the healthcare system and the country’s economy as a whole.",
+          "The analysis of international experience shows the feasibility of considering such products as scientifically substantiated products capable of replacing traditional cigarettes."
+        ]
+      },
+      "Document": {
+        "SectionTitle": "Study materials",
+        "SectionDescription": "The full document is available for viewing in PDF format.",
+        "Title": "Analysis of Regulation of Tobacco and Nicotine-Containing Products in the Kyrgyz Republic",
+        "Description": "Study by the Center for Public Health Risk Analysis and Management and Prevention of Noncommunicable Diseases of the National Institute of Public Health of the Ministry of Health of the Kyrgyz Republic.",
+        "Button": "Open"
+      }
     },
     "Tabs": {
-      "Main": "Main Page",
+      "Main": "Main page",
       "Presentations": "Presentations"
     }
   }

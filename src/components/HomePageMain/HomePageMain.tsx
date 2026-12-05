@@ -169,18 +169,18 @@ export default function HomePageMain({
           <SwiperSlide>
             <Image
               src={`/images/1Slide${slideSuffix}.png`}
-              alt="BIMI slide"
+              alt="BIU slide"
               width={1200}
               height={500}
               className="h-full w-full object-cover transition-opacity duration-200"
               priority
             />
-          </SwiperSlide>
+          </SwiperSlide>     
 
           <SwiperSlide>
             <Image
               src={`/images/3Slide${slideSuffix}.png`}
-              alt="BIMI admission slide"
+              alt="BIU admission slide"
               width={1200}
               height={500}
               className="h-full w-full object-cover transition-opacity duration-200"

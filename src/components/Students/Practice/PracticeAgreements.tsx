@@ -27,7 +27,7 @@ const agreementFiles = [
     icon: Building2,
   },
   {
-    key: "BimiClinic",
+    key: "BIUClinic",
     href: "/pdf/Договор БММИ и Клиники.pdf",
     icon: Hospital,
   },
@@ -89,6 +89,18 @@ export default function PracticeAgreements({
 }: PracticeAgreementsProps) {
   const dict = messages.Students.Practice.PracticeAgreements;
 
+  const missingKeys = agreementFiles
+    .map((agreement) => agreement.key)
+    .filter((key) => !dict.Items?.[key]);
+
+  if (missingKeys.length > 0) {
+    throw new Error(
+      `[PracticeAgreements] Missing translations for ${lang}: ${missingKeys.join(
+        ", "
+      )}`
+    );
+  }
+
   return (
     <div className="bg-gradient-to-b from-primary/5 via-background to-background">
       <section className="relative overflow-hidden px-4 py-16 md:py-24">
@@ -145,6 +157,12 @@ export default function PracticeAgreements({
               {agreementFiles.map((agreement) => {
                 const Icon = agreement.icon;
                 const item = dict.Items[agreement.key];
+
+                if (!item) {
+                  throw new Error(
+                    `[PracticeAgreements] Missing translation: ${lang} → Students.Practice.PracticeAgreements.Items.${agreement.key}`
+                  );
+                }
 
                 return (
                   <Link

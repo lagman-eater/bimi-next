@@ -9,7 +9,5 @@ export default async function HRCPresentationsPage({ params }: Props) {
   const { lang } = params;
   const messages = await getDictionary(lang);
 
-  const content = messages.HRC.Presentations;
-
-  return <HRCPresentations title={content.Title} text={content.Text} />;
+  return <HRCPresentations messages={messages} lang={lang} />;
 }

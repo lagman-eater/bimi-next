@@ -1,5 +1,5 @@
 import { ReactNode } from "react";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "../globals.css";
 
@@ -8,8 +8,8 @@ const inter = Inter({ subsets: ["latin", "cyrillic"] });
 export const metadata: Metadata = {
   metadataBase: new URL("https://bimi.edu.kg"),
   title: {
-    default: "BIMI Medical Institute",
-    template: "%s | BIMI Medical Institute",
+    default: "BIU Medical University",
+    template: "%s | BIU Medical University",
   },
   description:
     "Bishkek International Medical Institute offers world-class medical education and training programs.",
@@ -23,13 +23,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "BIMI Medical Institute",
+    siteName: "BIU Medical University",
     images: [
       {
         url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "BIMI Medical Institute",
+        alt: "BIU Medical University",
       },
     ],
   },
@@ -42,6 +42,9 @@ export const metadata: Metadata = {
     follow: true,
   },
   manifest: "/manifest.json",
+};
+
+export const viewport: Viewport = {
   themeColor: "#023072",
 };
 
