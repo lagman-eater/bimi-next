@@ -206,6 +206,7 @@ export default function QualityAssurancePolicy({
   lang,
 }: QualityAssurancePolicyProps) {
   const dict = messages.Institute.QualityAssurancePolicy;
+  const aboutGoals = messages.Institute.BIU.About.Goals;
 
   return (
     <div className="bg-gradient-to-b from-primary/5 via-background to-background">
@@ -291,100 +292,31 @@ export default function QualityAssurancePolicy({
             /> */}
           </div>
 
-          <div className="mx-auto mb-8 max-w-6xl rounded-[2rem] border border-border bg-background p-6 shadow-sm md:p-8">
+          {/* Current BIU goals, shared with the About page */}
+          <section className="mx-auto mb-8 max-w-6xl rounded-[2rem] border border-border bg-background p-6 shadow-sm md:p-8">
             <SectionHeader
               icon={<LineChart className="h-7 w-7" />}
-              title={dict.Strategy.Title}
-              description={dict.Strategy.Description}
+              title={aboutGoals.Title}
+              description={dict.CurrentGoals.Description}
             />
 
-            <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
-              <div className="rounded-2xl bg-primary/5 p-5">
-                <h3 className="mb-4 text-lg font-bold text-foreground">
-                  {dict.Strategy.PrioritiesTitle}
-                </h3>
+            <div className="grid gap-4 md:grid-cols-2">
+              {aboutGoals.Items.map((goal: string, index: number) => (
+                <article
+                  key={index}
+                  className="rounded-2xl border border-border bg-primary/5 p-5 md:p-6"
+                >
+                  <p className="mb-3 text-sm font-bold uppercase tracking-wide text-primary">
+                    {aboutGoals.ItemLabel} {index + 1}
+                  </p>
 
-                <ul className="space-y-3">
-                  {dict.Strategy.Priorities.map(
-                    (item: string, index: number) => (
-                      <li
-                        key={index}
-                        className="flex gap-3 text-sm leading-7 text-muted-foreground"
-                      >
-                        <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-primary" />
-                        <span>{item}</span>
-                      </li>
-                    )
-                  )}
-                </ul>
-              </div>
-
-              <div className="rounded-2xl bg-muted/40 p-5">
-                <h3 className="mb-3 text-lg font-bold text-foreground">
-                  {dict.Strategy.MainGoalTitle}
-                </h3>
-
-                <p className="mb-5 text-sm leading-7 text-muted-foreground">
-                  {dict.Strategy.MainGoal}
-                </p>
-
-                <h4 className="mb-3 text-base font-bold text-foreground">
-                  {dict.Strategy.IndicatorsTitle}
-                </h4>
-
-                <ul className="space-y-3">
-                  {dict.Strategy.Indicators.map(
-                    (item: string, index: number) => (
-                      <li
-                        key={index}
-                        className="flex gap-3 text-sm leading-7 text-muted-foreground"
-                      >
-                        <BadgeCheck className="mt-1 h-5 w-5 shrink-0 text-primary" />
-                        <span>{item}</span>
-                      </li>
-                    )
-                  )}
-                </ul>
-              </div>
+                  <p className="text-base leading-8 text-foreground">
+                    {goal.replace(/^\d+\.\s*/, "")}
+                  </p>
+                </article>
+              ))}
             </div>
-
-            <div className="mt-6 grid gap-4 md:grid-cols-2">
-              {dict.Strategy.Goals.map(
-                (
-                  goal: {
-                    Title: string;
-                    Items: string[];
-                  },
-                  index: number
-                ) => (
-                  <div
-                    key={index}
-                    className="rounded-2xl border border-border bg-background p-5"
-                  >
-                    <p className="mb-3 text-sm font-bold uppercase tracking-wide text-primary">
-                      {dict.Strategy.GoalLabel} {index + 1}
-                    </p>
-
-                    <h3 className="mb-4 text-lg font-bold leading-7 text-foreground">
-                      {goal.Title}
-                    </h3>
-
-                    <ul className="space-y-2">
-                      {goal.Items.map((item, itemIndex) => (
-                        <li
-                          key={itemIndex}
-                          className="flex gap-3 text-sm leading-6 text-muted-foreground"
-                        >
-                          <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )
-              )}
-            </div>
-          </div>
+          </section>
 
           <div className="mx-auto max-w-6xl space-y-8">
             {documentSections.map((section) => {

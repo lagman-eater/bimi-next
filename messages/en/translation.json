@@ -5516,9 +5516,9 @@
     },
     "NewNormativeDocuments": {
       "Hero": {
-        "Eyebrow": "Institute",
+        "Eyebrow": "University",
         "Title": "Legal and regulatory documents",
-        "Description": "Main legal and regulatory documents governing the activities of the institute."
+        "Description": "Legal and regulatory documents governing the activities of Bishkek International University."
       },
       "Intro": {
         "Title": "Regulatory framework",
@@ -5577,24 +5577,24 @@
         },
         "BIURegulations": {
           "Title": "Regulations and orders of BIU",
-          "Description": "Internal regulations and orders of Bishkek International University.",
+          "Description": "Internal BIU regulations and orders. Previously approved documents may retain the institution’s former name.",
           "Items": {}
         }
       }
     },
     "PublicGovernanceBodies": {
       "Hero": {
-        "Eyebrow": "Institute",
+        "Eyebrow": "University",
         "Title": "Public Governance Bodies",
         "Description": "Information about BIU public governance bodies, including regulations, membership, plans, and reports."
       },
       "Intro": {
         "Title": "Public governance system",
-        "Description": "This section presents documents of the Academic Council, Quality Council, and Educational-Methodological Council of Bishkek International University."
+        "Description": "Documents of the Academic Council, Quality Council, and Educational and Methodological Council of Bishkek International University."
       },
       "OpenButton": "Open",
       "Unavailable": "Document will be added later",
-      "Note": "If the document does not open, please check your internet connection or contact the institute administration.",
+      "Note": "If a document does not open, check your internet connection or contact the University administration.",
       "Sections": {
         "AcademicCouncil": {
           "Title": "Academic Council",
@@ -5662,7 +5662,7 @@
         },
         "EducationalMethodologicalCouncil": {
           "Title": "Educational-Methodological Council",
-          "Description": "Documents of the Educational-Methodological Council regulating academic and methodological work at the institute.",
+          "Description": "Documents of the Educational and Methodological Council governing the University’s academic and methodological activities.",
           "Items": {
             "Regulation": {
               "Title": "Regulation on the Educational-Methodological Council",
@@ -5698,7 +5698,7 @@
     },
     "QualityAssurancePolicy": {
       "Hero": {
-        "Eyebrow": "Institute",
+        "Eyebrow": "University",
         "Title": "Education Quality Assurance Policy",
         "Description": "Documents and materials related to BIU’s development strategy, quality management system, and education quality assurance."
       },
@@ -5709,100 +5709,26 @@
       "OpenButton": "Open",
       "ScrollButton": "View section",
       "Unavailable": "Document will be added later",
-      "Note": "If the document does not open, please check your internet connection or contact the institute administration.",
+      "Note": "If a document does not open, check your internet connection or contact the University administration.",
       "TopCards": {
         "Mission": {
           "Title": "Mission, vision, and goals",
-          "Description": "Go to the “About BIU” section to view the institute’s mission, vision, and goals.",
+          "Description": "Explore BIU’s current vision, mission, and six strategic goals.",
           "Button": "Open section"
         },
         "StrategyPdf": {
-          "Title": "BIU Development Strategy for 2024–2028",
-          "Description": "PDF document of BIU’s development strategy and strategic plan."
+          "Title": "Previously published BMMI Development Strategy (2024–2028)",
+          "Description": "Historical PDF bearing the institution’s former name. BIU’s current strategic goals are presented below."
         },
         "Qms": {
           "Title": "Quality Management System",
           "Description": "Documents on the implementation and functioning of BIU’s quality management system."
         }
       },
-      "Strategy": {
-        "Title": "BIU Development Strategy for 2024–2028",
-        "Description": "The strategy defines the key priorities, main goal, achievement indicators, and strategic development goals of the institute.",
-        "PrioritiesTitle": "BIU strategic priorities",
-        "Priorities": [
-          "Ensuring high-quality educational activities based on the integration of teaching, research, and practical training.",
-          "Addressing current healthcare challenges through the implementation of research results by faculty and students.",
-          "Creating conditions for the spiritual, intellectual, creative, professional, and scientific self-realization of staff and students.",
-          "Meeting the needs of different countries for qualified, community-oriented specialists."
-        ],
-        "MainGoalTitle": "Main strategic goal",
-        "MainGoal": "Training a doctor who is a competitive professional, community-oriented, and committed to lifelong learning.",
-        "IndicatorsTitle": "Goal achievement indicators",
-        "Indicators": [
-          "Participation in authoritative international rankings of medical universities during 2026–2028.",
-          "Achieving academic mobility for at least 5% of students.",
-          "Implementation of the educational process based on individual educational trajectories up to 100% by 2028.",
-          "Implementation of ISO quality standards at BIU and its clinical base.",
-          "Creation of a modern multidisciplinary clinic by 2028.",
-          "Achieving 90% student satisfaction with the quality of the educational process.",
-          "Achieving 80% employer satisfaction with graduates."
-        ],
-        "GoalLabel": "Strategic goal",
-        "Goals": [
-          {
-            "Title": "Raise the quality of educational activities to the level of the country’s leading universities and enter international rankings of medical schools.",
-            "Items": [
-              "Diversification of the educational program.",
-              "Implementation of internal and external audits.",
-              "Ensuring sustainable innovative development of the institute."
-            ]
-          },
-          {
-            "Title": "Create an effective learning quality management system in accordance with ISO standards.",
-            "Items": [
-              "Leadership and consistency in achieving goals.",
-              "Continuous improvement of the educational process.",
-              "Formation of a stable professional team."
-            ]
-          },
-          {
-            "Title": "Expand the market of medical educational services through international cooperation and external relations.",
-            "Items": [
-              "Build the BIU brand in the international market.",
-              "Develop a strong business reputation.",
-              "Promote internationalization of the educational program."
-            ]
-          },
-          {
-            "Title": "Implement an effective partnership model with all stakeholders.",
-            "Items": [
-              "Support an accessible and safe environment.",
-              "Develop academic advising, tutoring, volunteering, and mentoring.",
-              "Create a system of interaction with graduates."
-            ]
-          },
-          {
-            "Title": "Create a modern multidisciplinary clinic with the implementation of the institute’s own scientific achievements.",
-            "Items": [
-              "Improve the clinical base.",
-              "Introduce simulation classes into the educational process.",
-              "Build an international scientific reputation."
-            ]
-          },
-          {
-            "Title": "Create modern institute infrastructure aligned with strategic development goals.",
-            "Items": [
-              "Provide access to modern educational and methodological literature.",
-              "Develop infrastructure for leisure and student life.",
-              "Prepare a personnel reserve."
-            ]
-          }
-        ]
-      },
       "Sections": {
         "StrategyPlansReports": {
-          "Title": "BIU plan for the 2024-2025 academic year",
-          "Description": "Plans and reports related to the implementation of BIU’s development strategy.",
+          "Title": "Strategic Plans and Implementation Reports",
+          "Description": "Previously published plans and reports. Documents may retain the institution’s name as used when they were issued.",
           "Items": {
             "StrategyPlan2024": {
               "Title": "BMMI Work Plan for the 2023–2024 Academic Year",
@@ -5828,11 +5754,11 @@
         },
         "QualityManagementSystem": {
           "Title": "Quality Management System",
-          "Description": "Documents regulating the implementation, operation, monitoring, and evaluation of the quality management system.",
+          "Description": "Quality management system documents, including materials adopted under the former name BMMI.",
           "Items": {
             "ImplementationOrder": {
-              "Title": "BIU order on implementation of the QMS and ISO standards",
-              "Description": "Order on the implementation of the quality management system and ISO standards at BIU."
+              "Title": "BMMI Order on QMS and ISO Standards Implementation",
+              "Description": "Previously issued order on the implementation of a quality management system and ISO standards at BMMI."
             },
             "AcademicCouncilProtocol": {
               "Title": "Academic Council protocol on QMS implementation",
@@ -5840,7 +5766,7 @@
             },
             "QualityPolicy": {
               "Title": "BIU Quality Policy",
-              "Description": "Document defining the institute’s quality policy."
+              "Description": "Previously published quality policy document."
             },
             "QualityManual": {
               "Title": "Quality Manual",
@@ -5851,8 +5777,8 @@
               "Description": "Document on monitoring and evaluating quality system processes."
             },
             "ProcessModel": {
-              "Title": "QMS Process Management Model",
-              "Description": "Process model of BIU’s quality management system."
+              "Title": "BMMI QMS Process Model",
+              "Description": "Previously published process model for the BMMI quality management system."
             },
             "ProcessRegistry": {
               "Title": "QMS Process Registry",
@@ -5920,6 +5846,9 @@
             }
           }
         }
+      },
+      "CurrentGoals": {
+        "Description": "Six current BIU strategic goals shared with the About the University page. Metrics from the earlier medical-focused strategy are not displayed here."
       }
     },
     "Tabs": {
@@ -6378,13 +6307,13 @@
       "OpenButton": "Open",
       "UnavailableButton": "Will be added later",
       "Hero": {
-        "Eyebrow": "Institute",
+        "Eyebrow": "University",
         "Title": "Financial and Economic Activities",
         "Description": "Documents regulating financial and economic activities and the provision of paid educational services."
       },
       "Section": {
         "Title": "Documents",
-        "Description": "This section contains documents related to the financial and economic activities of the institute."
+        "Description": "Documents related to the financial and economic activities of the University."
       }
     },
     "RegulatoryFramework": {
@@ -6402,9 +6331,9 @@
     "StructuralDivisions": {
       "DocumentsCountLabel": "docs",
       "Hero": {
-        "Eyebrow": "Institute",
+        "Eyebrow": "University",
         "Title": "Structural Divisions",
-        "Description": "This section contains documents of BMMI structural divisions: regulations, work plans, and reports."
+        "Description": "Documents of BIU structural divisions, including regulations, work plans, and reports."
       },
       "Stats": {
         "Divisions": "structural divisions",
