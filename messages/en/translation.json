@@ -5208,9 +5208,68 @@
     "AdmissionOffice": {
       "OpenButton": "Open",
       "Hero": {
-        "Eyebrow": "Applicants",
-        "Title": "Admission Office",
-        "Description": "Reports on the activities of the BMMI Admission Office."
+        "Eyebrow": "Prospective students",
+        "Title": "BIU Admissions Office",
+        "Tagline": "Your journey to university starts here",
+        "Description": "Explore study programs, admission procedures, and required documents. This page brings together essential information for prospective students of Bishkek International University.",
+        "ContactButton": "Admissions contacts",
+        "ProgramsButton": "Explore programs"
+      },
+      "Guides": {
+        "Eyebrow": "Start here",
+        "Title": "Your path to admission",
+        "Description": "Find the section you need. Requirements may differ for applicants from Kyrgyzstan and abroad. Confirm current procedures with the Admissions Office.",
+        "Programs": "Study programs",
+        "Rules": "Admission rules",
+        "Documents": "Required documents",
+        "Visa": "Visa information"
+      },
+      "Contact": {
+        "Eyebrow": "Get in touch",
+        "Title": "BIU — we're here to help",
+        "Description": "The Admissions Office can answer questions about applying and choosing a program. Verified contact information will be published once confirmed by the University.",
+        "Phone": "Admissions phone number",
+        "Email": "Email address",
+        "Hours": "Office hours",
+        "Address": "Address",
+        "Awaiting": "To be confirmed",
+        "Notice": "Phone numbers, office hours, and the address must be verified by the responsible University staff before publication."
+      },
+      "Staff": {
+        "Eyebrow": "Admissions representatives",
+        "Title": "Who can help you",
+        "Description": "This section will provide contact details for Admissions Office representatives.",
+        "Awaiting": "Staff names, roles, and work contact details will be added once confirmed."
+      },
+      "FAQ": {
+        "Title": "Frequently asked questions",
+        "Description": "Quick links to information already available on the website. Confirm current admission requirements with the Admissions Office.",
+        "Items": [
+          {
+            "Question": "What can I study at BIU?",
+            "Answer": "Visit the study program catalog for an overview of available fields.",
+            "Link": "Explore programs"
+          },
+          {
+            "Question": "Where are the admission rules?",
+            "Answer": "Admission rules are available in a dedicated section. The detailed information currently focuses primarily on international applicants.",
+            "Link": "View admission rules"
+          },
+          {
+            "Question": "Which documents are required?",
+            "Answer": "See the documents page. Requirements may differ depending on the applicant category.",
+            "Link": "View required documents"
+          },
+          {
+            "Question": "Where can I find student visa information?",
+            "Answer": "Information for international students is available on the visa page.",
+            "Link": "View visa information"
+          }
+        ]
+      },
+      "Reports": {
+        "Title": "Admissions Office reports",
+        "Description": "Archive of previously published annual reports."
       },
       "Documents": [
         {
@@ -5224,7 +5283,7 @@
           "Href": "https://drive.google.com/file/d/1V2CefETpxhTYV2Evin0sh_WyT2SOwRwa/view?usp=sharing"
         },
         {
-          "Title": "Admission Office Report 2025-2026 y",
+          "Title": "Admission Office Report 2025–2026",
           "Description": "Report on the work of the Admission Office for the 2025–2026 academic year.",
           "Href": "https://drive.google.com/file/d/1c1QEofb4DpPUy-QlLjRLi8k8_FrWm4N_/view?usp=sharing"
         }
@@ -5368,82 +5427,90 @@
   "Institute": {
     "InstituteStructure": {
       "Hero": {
-        "Eyebrow": "Institute",
-        "Title": "Structure of BIU",
-        "Description": "View the organizational structure of Bishkek International University."
+        "Eyebrow": "University",
+        "Title": "Organizational Structure of BIU",
+        "Description": "Explore the organizational structure of Bishkek International University."
       },
       "Intro": {
-        "Title": "Organizational structure of the institute",
-        "Description": "The structure of BIU reflects the management system, main departments, and connections between administrative, educational, and organizational units of the institute."
+        "Title": "University Governance Structure",
+        "Description": "BIU's organizational structure illustrates its governance system, main departments, and the connections between administrative, educational, and organizational units."
       },
       "Document": {
-        "Title": "Organizational structure of BIU",
-        "Description": "The document contains the current organizational chart of the institute."
+        "Title": "Previously Published Organizational Chart",
+        "Description": "The previously published document is available for reference. Its filename uses the former institution name, BMMI. An updated version will be published when provided."
       },
       "Note": {
-        "Title": "For review",
+        "Title": "For Reference",
         "Description": "The document is provided in PDF format and opens in a new tab."
       },
-      "OpenButton": "Open document",
-      "Unavailable": "Document will be added later"
+      "OpenButton": "Open Document",
+      "Unavailable": "Document will be uploaded later"
     },
     "TitleDocuments": {
       "Hero": {
-        "Eyebrow": "Institute",
-        "Title": "Legal ownership documents",
-        "Description": "Key documents confirming the legal status, licenses, accreditations, and certificates of BIU."
+        "Eyebrow": "University",
+        "Title": "Legal and Registration Documents",
+        "Description": "Documents related to the legal status, educational licenses, accreditations, and certifications of Bishkek International University."
       },
       "Intro": {
-        "Title": "Institute documents",
-        "Description": "This section contains charter, registration, licensing, and accreditation documents of Bishkek International University."
+        "Title": "University Documents",
+        "Description": "This section contains registration, licensing, and accreditation documents. Updated charter and re-registration documents, along with additional program licenses, will be published when available."
       },
       "OpenButton": "Open",
-      "Unavailable": "Document will be added later",
-      "Note": "If the document does not open, please check your internet connection or contact the institute administration.",
+      "Unavailable": "Document will be uploaded later",
+      "Note": "Documents are published as they become available. Previously published licenses and certificates remain accessible.",
       "Items": {
         "Charter": {
-          "Title": "Charter",
-          "Description": "The main founding document of the institute."
+          "Title": "BIU Charter",
+          "Description": "Updated charter of Bishkek International University. The PDF will be uploaded later."
         },
         "RegistrationCertificate": {
-          "Title": "Certificate of re-registration",
-          "Description": "Document confirming the state re-registration of the institute."
+          "Title": "BIU Certificate of Re-registration",
+          "Description": "Updated certificate of state re-registration of the University. The PDF will be uploaded later."
         },
         "EducationalLicense": {
-          "Title": "Educational activity license",
-          "Description": "License granting the right to conduct educational activities."
+          "Title": "Educational Activity License",
+          "Description": "Previously published license authorizing educational activities."
+        },
+        "ManagementLicense": {
+          "Title": "Management Program License",
+          "Description": "Licensing document for the 580200 Management program. A copy will be uploaded later."
+        },
+        "TourismLicense": {
+          "Title": "Tourism Program License",
+          "Description": "Licensing document for the Tourism program. A copy will be uploaded later."
         },
         "ClinicLicense": {
-          "Title": "BIU Clinic license",
-          "Description": "License of the clinic of Bishkek International University."
+          "Title": "BMMI Clinic License",
+          "Description": "License of the Bishkek International Medical Institute clinic. The clinic retains its existing name."
         },
         "NationalAccreditation2022": {
-          "Title": "National institutional accreditation, 2022",
+          "Title": "National Institutional Accreditation, 2022",
           "Description": "Certificate of national institutional accreditation."
         },
         "InternationalAccreditation2023Program": {
-          "Title": "International program accreditation, 2023",
+          "Title": "International Program Accreditation, 2023",
           "Description": "Certificate of international program accreditation."
         },
         "InternationalAccreditation2023Institutional": {
-          "Title": "International institutional accreditation, 2023",
+          "Title": "International Institutional Accreditation, 2023",
           "Description": "Certificate of international institutional accreditation."
         },
         "InternationalAccreditation2026RuKg": {
-          "Title": "Accreditation 2026 — Russian and Kyrgyz languages",
-          "Description": "Accreditation certificates for 2026 in Russian and Kyrgyz languages."
+          "Title": "Accreditation 2026 — Russian and Kyrgyz",
+          "Description": "Accreditation certificates issued in Russian and Kyrgyz."
         },
         "InternationalAccreditation2026EnInstitutional": {
-          "Title": "International institutional accreditation, 2026",
-          "Description": "Certificate of international institutional accreditation for 2026 in English."
+          "Title": "International Institutional Accreditation, 2026",
+          "Description": "Institutional accreditation certificate for 2026 in English."
         },
         "InternationalAccreditation2026EnProgram": {
-          "Title": "International program accreditation, 2026",
-          "Description": "Certificate of international program accreditation for 2026 in English."
+          "Title": "International Program Accreditation, 2026",
+          "Description": "Program accreditation certificate for 2026 in English."
         },
         "IsoCertificates": {
-          "Title": "ISO certificates",
-          "Description": "ISO certificates of Bishkek International University."
+          "Title": "ISO Certificates",
+          "Description": "Previously published ISO certification documents."
         }
       }
     },
@@ -6219,6 +6286,66 @@
             "TextBlack2": "RE16",
             "Text4": " - Identify innovative approaches that can benefit patients, populations and health care systems in different countries, focusing on the quality, safety and value of patient care, addressing health inequalities."
           }
+        }
+      },
+      "About": {
+        "Hero": {
+          "Eyebrow": "BIU",
+          "Title": "About Bishkek International University",
+          "Tagline": "International education. Two languages of instruction. Three languages of communication. Unlimited opportunities.",
+          "Description": "BIU develops education in medicine, management, tourism, and information technology.",
+          "VideoLabel": "Video about BIU"
+        },
+        "Programs": {
+          "Title": "Fields of study",
+          "Description": "Explore our academic directions and learn more about the educational programs.",
+          "Items": [
+            "Medicine",
+            "Management",
+            "Tourism",
+            "Information Systems and Technology"
+          ],
+          "Button": "Explore programs",
+          "Note": "Please confirm current enrollment availability and admission requirements with the Admissions Office."
+        },
+        "Vision": {
+          "Title": "Vision of Bishkek International University",
+          "Text": "Through the implementation of its educational programs, Bishkek International University envisions itself as a multidisciplinary higher education institution that has achieved international recognition, established an outstanding professional reputation, and ensures a high standard of education and training for leaders in medicine and medical research, management, tourism, and information technology. Its graduates are distinguished by their high level of professionalism and international competitiveness, uphold the principles of altruism, and prioritize the needs of communities in their professional activities."
+        },
+        "Mission": {
+          "Title": "Mission of Bishkek International University",
+          "Text": "To educate and train highly qualified, competitive, and socially responsible professionals capable of applying professional knowledge and scientific research findings, introducing innovations, and contributing to the socio-economic development of the Kyrgyz Republic and other countries, as well as improving people's quality of life."
+        },
+        "Goals": {
+          "Title": "Strategic Goals of Bishkek International University",
+          "ItemLabel": "Goal",
+          "Items": [
+            "1. Enhance the Quality of Education and Strengthen International Recognition — Raise the quality of education to the level of leading higher education institutions in the Kyrgyz Republic and secure a position in at least one international university ranking. Advance medical education and ensure high standards of training in newly introduced fields, including management, tourism, and information technology.",
+            "2. Develop and Improve the Education Quality Management System — Develop an education quality management system based on the principles of ISO standards. Regularly assess learning outcomes and continuously improve educational programs by incorporating feedback from students, graduates, and employers.",
+            "3. Expand International Presence and Academic Cooperation — Strengthen the University's presence in the international education market. Attract prospective students from neighboring and other foreign countries, develop partnerships with international universities, establish joint educational programs, and promote academic mobility.",
+            "4. Establish Sustainable Partnerships with Stakeholders — Build sustainable partnerships with all stakeholders. Engage faculty members, administrative staff, students, parents, graduates, employers, professional communities, and governing bodies in the University's development, the enhancement of educational programs, and the organization of practical training.",
+            "5. Establish a Modern Multidisciplinary University Hospital — Establish a modern multidisciplinary university hospital and develop it as a center for clinical training, scientific research, and the implementation of the University's own research findings and innovations in disease prevention, diagnosis, and treatment, including noncommunicable diseases.",
+            "6. Modernize University Infrastructure and Develop the Digital Environment — Modernize the University's infrastructure to meet the needs of all academic disciplines and fields of study. Develop teaching and research laboratories, practical training facilities, and a digital environment that supports education, scientific research, and university administration."
+          ]
+        },
+        "Development": {
+          "Title": "Space to grow",
+          "Description": "BIU’s strategic development areas include international cooperation, practical training, scientific research, and a modern digital learning environment.",
+          "Items": [
+            "International cooperation",
+            "Practical training and research",
+            "Digital learning environment"
+          ]
+        },
+        "Outcomes": {
+          "Title": "Learning outcomes",
+          "Description": "Updated learning outcomes for individual educational programs will be published when the relevant materials have been approved.",
+          "Button": "Explore programs"
+        },
+        "CTA": {
+          "Title": "Choose your path. Create your future.",
+          "Description": "Discover BIU’s programs and admission information.",
+          "Button": "For applicants"
         }
       }
     },

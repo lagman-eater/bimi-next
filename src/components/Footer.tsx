@@ -38,8 +38,8 @@ export default function Footer({ messages }: { messages: any }) {
       label:
         headerList?.Bottom?.Institute?.Title ||
         headerList?.ListTitle1 ||
-        "Institute",
-      href: `/${currentLang}/institute/bimi`,
+        "University",
+      href: `/${currentLang}/university/about`,
     },
     {
       label:
@@ -221,7 +221,7 @@ export default function Footer({ messages }: { messages: any }) {
         <div className="border-t border-white/15 bg-black/10">
           <div className="container mx-auto px-4 py-5">
             <div className="text-center text-xs font-medium text-white/75">
-              © Bishkek International Medical Institute. All rights reserved.
+              © Bishkek International University. All rights reserved.
             </div>
           </div>
         </div>

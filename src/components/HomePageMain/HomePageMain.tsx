@@ -100,7 +100,7 @@ export default function HomePageMain({
   const buttonItems = [
     {
       label: dict.Upper.List.Item1,
-      href: `/${lang}/institute/normative-documents`,
+      href: `/${lang}/university/normative-documents`,
     },
     {
       label: dict.Upper.List.Item2,

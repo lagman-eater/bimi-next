@@ -1,421 +1,261 @@
-"use client";
-
-import { useState } from "react";
-import Image from "next/image";
+import Link from "next/link";
 import {
   ArrowRight,
-  X,
+  BookOpen,
+  BriefcaseBusiness,
+  Globe2,
+  GraduationCap,
+  Laptop,
+  Mountain,
+  Stethoscope,
+  Target,
 } from "lucide-react";
-import styles from "./Institute.module.css";
 
-const items = [
-  {
-    icon: "/images/bimiBotIcon1.svg",
-    textKey: "Item1",
-  },
-  {
-    icon: "/images/bimiBotIcon2.svg",
-    textKey: "Item2",
-  },
-  {
-    icon: "/images/bimiBotIcon3.svg",
-    textKey: "Item3",
-  },
-  {
-    icon: "/images/bimiBotIcon4.svg",
-    textKey: "Item4",
-  },
-  {
-    icon: "/images/bimiBotIcon5.svg",
-    textKey: "Item5",
-  },
-  {
-    icon: "/images/bimiBotIcon6.svg",
-    textKey: "Item6",
-  },
-];
+type Lang = "en" | "ru" | "kg";
+
+const programIcons = [Stethoscope, BriefcaseBusiness, Mountain, Laptop];
 
 export default function BIMISection({
   messages,
   lang,
 }: {
   messages: any;
-  lang: "en" | "ru" | "kg";
+  lang: Lang;
 }) {
-  const [activeItem, setActiveItem] = useState<number | null>(null);
+  const content = messages.Institute.BIU.About;
 
-  const dict = messages.Institute.BIU;
-  
-
-  const mainVideoSrc =
+  const videoSrc =
     lang === "ru"
       ? "/videos/main/vid1RU.mp4"
       : lang === "kg"
       ? "/videos/main/vid1KG.mp4"
       : "/videos/main/vid1EN.mp4";
 
-  const closeModal = () => setActiveItem(null);
-
-  const renderItem = (item: any, index: number) => (
-    <button
-      key={item.textKey}
-      type="button"
-      className="group flex w-full items-center gap-4 rounded-[2rem] border border-white/15 bg-white/10 p-4 text-left shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-1 hover:bg-white hover:shadow-md"
-      data-aos="fade-up"
-      onClick={() => setActiveItem(index)}
-    >
-      <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-white/25 bg-white/15 transition-colors duration-200 group-hover:border-primary/20 group-hover:bg-primary/10">
-        <img src={item.icon} alt="" className="h-7 w-7" />
-      </div>
-
-      <div className="flex min-w-0 flex-1 items-center justify-between gap-4">
-        <p className="min-w-0 text-sm font-semibold leading-6 text-white transition-colors duration-200 group-hover:text-foreground md:text-base">
-          {dict.Bot.List[item.textKey]}
-        </p>
-
-        <ArrowRight className="h-5 w-5 shrink-0 text-white/70 transition-all duration-200 group-hover:translate-x-1 group-hover:text-primary" />
-      </div>
-    </button>
-  );
-
   return (
-    <>
-      <section className="relative overflow-hidden bg-gradient-to-b from-primary/5 via-background to-background">
+    <div className="bg-white">
+      {/* Hero */}
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#10254D] via-[#254C8F] to-[#426CB6] px-4 py-16 text-white sm:px-6 lg:py-24">
         <div
-          className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-15"
-          style={{ backgroundImage: "url('/images/instituteBimi.jpg')" }}
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-20 -top-36 h-96 w-96 rounded-full border-[48px] border-white/5"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0F2149] via-[#304C9C]/90 to-[#304C9C]/20" />
 
-        <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 md:py-24 lg:grid-cols-[0.95fr_1.05fr]">
-          <div data-aos="fade-down" data-aos-delay="200">
-            <p className="mb-5 inline-flex rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm font-semibold text-white/90 shadow-sm backdrop-blur">
-              BIMI
+        <div className="relative mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2">
+          <div>
+            <p className="inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold">
+              {content.Hero.Eyebrow}
             </p>
 
-            <h1 className="max-w-3xl text-4xl font-extrabold tracking-tight text-white md:text-6xl">
-              {dict.Main.Title}
+            <h1 className="mt-6 text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">
+              {content.Hero.Title}
             </h1>
 
-            <div className="mt-6 max-w-3xl space-y-5 text-base leading-8 text-white/80 md:text-lg">
-              <p>{dict.Main.Text1}</p>
-              <p>{dict.Main.Text2}</p>
-              <p>{dict.Main.Text3}</p>
-            </div>
+            <p className="mt-6 text-xl font-bold leading-relaxed text-blue-100">
+              {content.Hero.Tagline}
+            </p>
+
+            <p className="mt-5 text-base leading-8 text-white/85">
+              {content.Hero.Description}
+            </p>
+
+            <Link
+              href={`/${lang}/abiturients/programs/`}
+              className="mt-8 inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 text-sm font-bold text-[#254C8F] transition hover:bg-blue-50"
+            >
+              {content.Programs.Button}
+              <ArrowRight className="h-4 w-4" />
+            </Link>
           </div>
 
-          <div
-            className="overflow-hidden rounded-[2rem] border border-white/15 bg-white/10 p-3 shadow-2xl shadow-black/20 backdrop-blur"
-            data-aos="fade-down"
-            data-aos-delay="250"
-          >
+          <div className="overflow-hidden rounded-3xl border border-white/20 bg-white/10 p-3 shadow-2xl">
             <video
+              aria-label={content.Hero.VideoLabel}
               controls
-              preload="metadata"
               playsInline
-              className="aspect-video w-full rounded-[1.5rem] bg-black object-cover"
+              preload="metadata"
+              className="aspect-video w-full rounded-2xl bg-black object-cover"
             >
-              <source src={mainVideoSrc} type="video/mp4" />
+              <source src={videoSrc} type="video/mp4" />
             </video>
           </div>
         </div>
       </section>
 
-      <section className="bg-[#F3F6FF] py-16 font-pt-sans">
-        <div
-          className="max-w-7xl mx-auto px-4"
-          data-aos="fade-down"
-          data-aos-delay="300"
-        >
-          <div className="mb-14 text-center md:text-left">
-            <h2 className="text-[36px] font-bold text-bimi-dark-blue">
-              {dict.Section.Top.Title}
-            </h2>
-            <p className="mt-6 text-[16px] font-normal leading-[24px]">
-              {dict.Section.Top.Text}
-            </p>
-          </div>
+      {/* Educational programs */}
+      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:py-20">
+        <div className="max-w-3xl">
+          <h2 className="text-3xl font-extrabold text-[#10254D] md:text-4xl">
+            {content.Programs.Title}
+          </h2>
 
-          <div className="flex flex-col items-center gap-12 md:gap-16">
-            <div
-              className="flex flex-col items-center gap-6 max-w-md text-center"
-              data-aos="fade-down"
-              data-aos-delay="100"
-            >
-              <div className="min-w-[52px] min-h-[52px]">
-                <Image
-                  src="/images/bimiIcon1.svg"
-                  alt="Mission Icon"
-                  width={52}
-                  height={52}
+          <p className="mt-4 leading-8 text-slate-600">
+            {content.Programs.Description}
+          </p>
+        </div>
+
+        <div className="mt-8 grid gap-4 md:grid-cols-2">
+          {content.Programs.Items.map((name: string, index: number) => {
+            const Icon = programIcons[index] ?? BookOpen;
+
+            return (
+              <Link
+                key={name}
+                href={`/${lang}/abiturients/programs/`}
+                className="group flex min-h-[138px] items-start justify-between gap-4 rounded-2xl border border-[#DCE5F2] bg-[#F7FAFF] p-6 transition hover:-translate-y-1 hover:border-[#304C9C]/40 hover:bg-[#EAF2FF] hover:shadow-md"
+              >
+                <div>
+                  <Icon className="h-8 w-8 text-[#304C9C]" aria-hidden="true" />
+
+                  <h3 className="mt-5 text-xl font-bold text-[#10254D]">
+                    {name}
+                  </h3>
+                </div>
+
+                <ArrowRight
+                  className="h-5 w-5 shrink-0 text-[#304C9C] transition group-hover:translate-x-1"
+                  aria-hidden="true"
                 />
-              </div>
-              <p className="text-[16px] leading-[24px]">
-                <span className="font-bold text-[#2857FE]">
-                  {dict.Section.Top.LeftBlue}{" "}
-                </span>
-                {dict.Section.Top.Left}
-              </p>
-            </div>
-
-            <div className="w-full max-w-md mx-auto">
-              <div className={styles["gradient-line"]} />
-            </div>
-
-            <div className="w-full">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 mb-10 md:mb-12">
-                <div
-                  className="flex flex-col items-center gap-4 text-center max-w-md mx-auto"
-                  data-aos="fade-up"
-                  data-aos-delay="200"
-                >
-                  <div className="min-w-[52px] min-h-[52px]">
-                    <Image
-                      src="/images/bimiIcon2.svg"
-                      alt="Aim 1 Icon"
-                      width={52}
-                      height={52}
-                    />
-                  </div>
-                  <p className="text-[16px] leading-[24px]">
-                    <span className="font-bold text-[#000000]">
-                      {dict.Section.Top.RightBlue} №1:{" "}
-                    </span>
-                    {dict.Section.Bot.Item1}
-                  </p>
-                </div>
-
-                <div
-                  className="flex flex-col items-center gap-4 text-center max-w-md mx-auto"
-                  data-aos="fade-up"
-                  data-aos-delay="300"
-                >
-                  <div className="min-w-[52px] min-h-[52px]">
-                    <Image
-                      src="/images/bimiIcon2.svg"
-                      alt="Aim 2 Icon"
-                      width={52}
-                      height={52}
-                    />
-                  </div>
-                  <p className="text-[16px] leading-[24px]">
-                    <span className="font-bold text-[#000000]">
-                      {dict.Section.Top.RightBlue} №2:{" "}
-                    </span>
-                    {dict.Section.Bot.Item2}
-                  </p>
-                </div>
-              </div>
-
-              <div
-                className="flex justify-center"
-                data-aos="fade-up"
-                data-aos-delay="400"
-              >
-                <div className="flex flex-col items-center gap-4 text-center max-w-md">
-                  <div className="min-w-[52px] min-h-[52px]">
-                    <Image
-                      src="/images/bimiIcon2.svg"
-                      alt="Aim 3 Icon"
-                      width={52}
-                      height={52}
-                    />
-                  </div>
-                  <p className="text-[16px] leading-[24px]">
-                    <span className="font-bold text-[#000000]">
-                      {dict.Section.Top.RightBlue} №3:{" "}
-                    </span>
-                    {dict.Section.Bot.Item3}
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
+              </Link>
+            );
+          })}
         </div>
 
-        <div className="pt-16 font-pt-sans">
-          <div className="max-w-7xl mx-auto px-4">
-            <h2
-              className="text-[32px] font-bold text-bimi-dark-blue mb-12 text-center md:text-left"
-              data-aos="fade-down"
-              data-aos-delay="200"
-            >
-              {dict.Section.Bot.Title}
-            </h2>
-
-            <div className="flex flex-col gap-10 px-10">
-              <div
-                className="relative bg-white shadow-[0px_0px_15px_0px_rgba(40,87,254,0.1)] p-6 rounded-2xl md:self-end md:max-w-[70%] transition-colors duration-300 ease-in-out hover:bg-[#5177FE] group"
-                data-aos="fade-left"
-                data-aos-delay="200"
-              >
-                <div className="absolute top-2 -left-8">
-                  <Image
-                    src="/images/bimiIcon3.svg"
-                    alt="Check Icon"
-                    width={60}
-                    height={60}
-                    className="transition-colors duration-300 ease-in-out"
-                  />
-                </div>
-                <p className="text-[16px] leading-[24px] pl-8 text-black group-hover:text-white transition-colors duration-300 ease-in-out">
-                  {dict.Section.Bot.Item4}
-                </p>
-              </div>
-
-              <div
-                className="relative bg-white shadow-[0px_0px_15px_0px_rgba(40,87,254,0.1)] p-6 rounded-2xl md:max-w-[70%] transition-colors duration-300 ease-in-out hover:bg-[#5177FE] group"
-                data-aos="fade-right"
-                data-aos-delay="200"
-              >
-                <div className="absolute top-2 -left-8">
-                  <Image
-                    src="/images/bimiIcon3.svg"
-                    alt="Check Icon"
-                    width={60}
-                    height={60}
-                    className="transition-colors duration-300 ease-in-out"
-                  />
-                </div>
-                <p className="text-[16px] leading-[24px] pl-8 text-black group-hover:text-white transition-colors duration-300 ease-in-out">
-                  {dict.Section.Bot.Item5}
-                </p>
-              </div>
-
-              <div
-                className="relative bg-white shadow-[0px_0px_15px_0px_rgba(40,87,254,0.1)] p-6 rounded-2xl md:self-end md:max-w-[70%] transition-colors duration-300 ease-in-out hover:bg-[#5177FE] group"
-                data-aos="fade-left"
-                data-aos-delay="200"
-              >
-                <div className="absolute top-2 -left-8">
-                  <Image
-                    src="/images/bimiIcon3.svg"
-                    alt="Check Icon"
-                    width={60}
-                    height={60}
-                    className="transition-colors duration-300 ease-in-out"
-                  />
-                </div>
-                <p className="text-[16px] leading-[24px] pl-8 text-black group-hover:text-white transition-colors duration-300 ease-in-out">
-                  {dict.Section.Bot.Item6}
-                </p>
-              </div>
-            </div>
-
-            <div className="mt-12 space-y-6">
-              <p
-                className="text-[16px] leading-[24px]"
-                data-aos="fade-down"
-                data-aos-delay="200"
-              >
-                {dict.Section.Bot.Text1}
-              </p>
-
-              <p
-                className="text-[16px] leading-[24px]"
-                data-aos="fade-down"
-                data-aos-delay="200"
-              >
-                {dict.Section.Bot.Text2}
-              </p>
-            </div>
-          </div>
-        </div>
+        <p className="mt-5 text-sm text-slate-500">{content.Programs.Note}</p>
       </section>
 
-      <section
-        className="relative overflow-hidden bg-cover bg-center bg-no-repeat px-4 py-20 font-pt-sans"
-        style={{ backgroundImage: "url(/images/bimiBg.png)" }}
-      >
-        <div className="absolute inset-0 bg-[#0F2149]/40" />
+      {/* Vision and Mission */}
+      <section className="bg-[#F3F7FD] px-4 py-16 sm:px-6 lg:py-20">
+        <div className="mx-auto grid max-w-7xl gap-6 lg:grid-cols-2">
+          <article className="rounded-3xl border border-[#DCE5F2] bg-white p-7 shadow-sm md:p-10">
+            <Globe2 className="h-9 w-9 text-[#304C9C]" aria-hidden="true" />
 
-        <div className="relative mx-auto max-w-7xl">
-          <div className="mb-12 max-w-4xl">
-            <h2
-              className="text-3xl font-extrabold tracking-tight text-white md:text-5xl"
-              data-aos="fade-down"
-              data-aos-delay="200"
-            >
-              {dict.Bot.Title}
+            <h2 className="mt-5 text-2xl font-extrabold text-[#10254D]">
+              {content.Vision.Title}
             </h2>
 
-            <p
-              className="mt-6 max-w-4xl text-base leading-8 text-white/80 md:text-lg"
-              data-aos="fade-down"
-              data-aos-delay="300"
-            >
-              {dict.Bot.Text}
+            <p className="mt-5 whitespace-pre-line leading-8 text-slate-700">
+              {content.Vision.Text}
             </p>
-          </div>
+          </article>
 
-          <div className="grid gap-5 lg:grid-flow-col lg:grid-cols-2 lg:grid-rows-3">
-            {items.map((item, index) => renderItem(item, index))}
-          </div>
+          <article className="rounded-3xl bg-[#304C9C] p-7 text-white shadow-lg md:p-10">
+            <GraduationCap
+              className="h-9 w-9 text-blue-100"
+              aria-hidden="true"
+            />
+
+            <h2 className="mt-5 text-2xl font-extrabold">
+              {content.Mission.Title}
+            </h2>
+
+            <p className="mt-5 leading-8 text-white/90">
+              {content.Mission.Text}
+            </p>
+          </article>
+        </div>
+      </section>
+
+      {/* Strategic goals */}
+      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:py-20">
+        <div className="flex items-start gap-4">
+          <Target
+            className="mt-1 h-8 w-8 shrink-0 text-[#304C9C]"
+            aria-hidden="true"
+          />
+
+          <h2 className="text-3xl font-extrabold text-[#10254D] md:text-4xl">
+            {content.Goals.Title}
+          </h2>
         </div>
 
-        {activeItem !== null && (
-          <div
-            className="fixed inset-0 z-40 flex items-center justify-center bg-black/60 px-4 backdrop-blur-sm"
-            onClick={closeModal}
-          >
-            <div
-              className="relative z-50 max-h-[90vh] w-full max-w-4xl overflow-y-auto rounded-[2rem] bg-background p-6 shadow-2xl md:p-8"
-              onClick={(e) => e.stopPropagation()}
+        <div className="mt-9 grid gap-5 md:grid-cols-2">
+          {content.Goals.Items.map((goal: string, index: number) => (
+            <article
+              key={index}
+              className="rounded-3xl border border-[#DCE5F2] bg-white p-6 shadow-sm md:p-8"
             >
-              <button
-                type="button"
-                className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-muted text-muted-foreground transition-colors hover:bg-primary hover:text-primary-foreground"
-                onClick={closeModal}
-                aria-label="Close Modal"
-              >
-                <X className="h-5 w-5" />
-              </button>
+              <span className="inline-flex items-center gap-3 text-sm font-bold text-[#304C9C]">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#EDF3FC] text-lg">
+                  {index + 1}
+                </span>
+                {content.Goals.ItemLabel} {index + 1}
+              </span>
 
-              <div className="pr-8">
-                {(() => {
-                  const itemKey = `Item${activeItem + 1}`;
-                  const modalContent = dict.Bot.ListModal[itemKey];
-
-                  if (!modalContent) return null;
-
-                  return Object.entries(modalContent).map(([key, value]) => {
-                    if (key.startsWith("TextBlue")) {
-                      return (
-                        <p
-                          key={key}
-                          className="mb-4 text-xl font-extrabold text-primary"
-                        >
-                          {value as string}
-                        </p>
-                      );
-                    }
-
-                    if (key.startsWith("TextBlack")) {
-                      return (
-                        <p
-                          key={key}
-                          className="mb-3 text-base font-bold leading-7 text-foreground"
-                        >
-                          {value as string}
-                        </p>
-                      );
-                    }
-
-                    return (
-                      <p
-                        key={key}
-                        className="mb-3 text-base leading-8 text-muted-foreground"
-                      >
-                        {value as string}
-                      </p>
-                    );
-                  });
-                })()}
-              </div>
-            </div>
-          </div>
-        )}
+              <p className="mt-5 leading-8 text-slate-700">
+                {goal.replace(/^\d+\.\s*/, "")}
+              </p>
+            </article>
+          ))}
+        </div>
       </section>
-    </>
+
+      {/* Development */}
+      <section className="bg-[#F3F7FD] px-4 py-16 sm:px-6 lg:py-20">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="text-3xl font-extrabold text-[#10254D] md:text-4xl">
+            {content.Development.Title}
+          </h2>
+
+          <p className="mt-4 max-w-4xl leading-8 text-slate-600">
+            {content.Development.Description}
+          </p>
+
+          <div className="mt-8 grid gap-4 md:grid-cols-3">
+            {content.Development.Items.map((item: string, index: number) => (
+              <div
+                key={item}
+                className="rounded-2xl border border-[#DCE5F2] bg-white p-6 shadow-sm"
+              >
+                <div className="mb-4 text-xl font-extrabold text-[#304C9C]">
+                  {String(index + 1).padStart(2, "0")}
+                </div>
+
+                <h3 className="text-lg font-bold text-[#10254D]">{item}</h3>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Learning outcomes */}
+      <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
+        <div className="rounded-3xl border border-dashed border-[#B7C8E4] bg-[#F7FAFF] p-7 md:p-9">
+          <h2 className="text-2xl font-extrabold text-[#10254D]">
+            {content.Outcomes.Title}
+          </h2>
+
+          <p className="mt-3 max-w-4xl leading-8 text-slate-600">
+            {content.Outcomes.Description}
+          </p>
+
+          <Link
+            href={`/${lang}/abiturients/programs/`}
+            className="mt-5 inline-flex items-center gap-2 font-bold text-[#304C9C] hover:underline"
+          >
+            {content.Outcomes.Button}
+            <ArrowRight className="h-4 w-4" />
+          </Link>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="bg-[#10254D] px-4 py-16 text-white sm:px-6">
+        <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+          <div>
+            <h2 className="text-3xl font-extrabold">{content.CTA.Title}</h2>
+
+            <p className="mt-3 text-white/80">{content.CTA.Description}</p>
+          </div>
+
+          <Link
+            href={`/${lang}/abiturients/`}
+            className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-white px-6 py-3 font-bold text-[#10254D] transition hover:bg-blue-50"
+          >
+            {content.CTA.Button}
+            <ArrowRight className="h-4 w-4" />
+          </Link>
+        </div>
+      </section>
+    </div>
   );
 }

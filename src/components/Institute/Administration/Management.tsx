@@ -18,7 +18,6 @@ export default function Management({ messages, lang }: ManagementProps) {
       name: messages.Institute.Org.Man.List.Item2.Name,
       title: messages.Institute.Org.Man.List.Item2.Text,
       email: "rector@bimi.edu.kg",
-      moreLink: "/en/institute/rector_eng",
       img: "/images/institute/administration/management/rector.png",
     },
     {

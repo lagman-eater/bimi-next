@@ -1,0 +1,279 @@
+{
+  "ui": {
+    "backToPrograms": "All educational programs",
+    "backToManagement": "Management",
+    "code": "580200 · Bachelor’s degree",
+    "title": "Management",
+    "tagline": "Lead. Grow. Shape the future.",
+    "summary": "Contemporary education in management, finance, entrepreneurship, and marketing.",
+    "facts": [
+      {
+        "label": "Qualification",
+        "value": "Bachelor’s degree"
+      },
+      {
+        "label": "Duration",
+        "value": "4 years"
+      },
+      {
+        "label": "Mode of study",
+        "value": "Full-time"
+      },
+      {
+        "label": "Credits",
+        "value": "240 credits"
+      }
+    ],
+    "tabs": {
+      "overview": "General information",
+      "profiles": "Specializations",
+      "documents": "Educational documents",
+      "resources": "Resources and quality"
+    },
+    "introTitle": "General information",
+    "sectionSelect": "Explore the program",
+    "sections": {
+      "mission": "Mission",
+      "vision": "Vision",
+      "goals": "Program goals",
+      "tasks": "Program objectives",
+      "competencies": "Competencies",
+      "outcomes": "Learning outcomes"
+    },
+    "awaitingInformation": "Materials for this section will be published later.",
+    "tasksDescription": "Nine objectives support the educational program. Select an item to read its full description.",
+    "profilesTitle": "Choose a specialization that matches your professional interests",
+    "learnMore": "Learn about this specialization",
+    "documentPlaceholder": "Document will be uploaded later",
+    "resourcesPlaceholder": "Information will be added later",
+    "documentsIntro": "Educational program documents will be available once the university provides the approved files.",
+    "resourcesIntro": "Information about faculty, facilities, practical training, and learning resources will be published after confirmation.",
+    "licenseLabel": "License No. 2026-031 dated 18 November 2026",
+    "profileAbout": "About the specialization",
+    "youWillLearn": "What you will learn",
+    "youWillStudy": "What you will study",
+    "practice": "Practical training",
+    "career": "Career opportunities",
+    "careerPlace": "Where you could work",
+    "careerRole": "Examples of entry-level roles",
+    "profileDocuments": "Specialization documents",
+    "contact": "Questions about admission?",
+    "contactButton": "Admissions office",
+    "program": "Educational program",
+    "contentNote": "Program information is based on materials supplied by the university."
+  },
+  "overview": {
+    "intro": [
+      "The 580200 Management educational program at Bishkek International University prepares qualified, competitive and socially responsible management professionals capable of working effectively in various sectors of the economy.",
+      "It combines fundamental training in economics and management, practice-oriented learning, modern digital technologies, and the development of analytical, leadership and entrepreneurial competencies.",
+      "Specialization pathways allow students to shape their educational trajectory according to their professional interests and the needs of today’s labor market."
+    ],
+    "mission": "To prepare competent, competitive and socially responsible management graduates capable of applying managerial, economic, financial, analytical and communication skills in healthcare, finance, business and marketing, contributing to human capital and socio-economic development in the Kyrgyz Republic and other countries.",
+    "vision": "To develop a modern, competitive and practice-oriented program that prepares management graduates to lead organizations across different economic sectors, including healthcare, apply innovative and digital technologies, make well-founded management decisions, and support sustainable organizational development.",
+    "goals": [
+      "In education: to provide foundational socio-economic knowledge and professionally oriented higher education at bachelor’s level, enabling graduates to succeed in their chosen field, acquire general and professional competencies, remain mobile and resilient in the labor market, and make effective decisions that support organizational development.",
+      "In personal development: to cultivate purposefulness, organization, diligence, responsibility, civic awareness, tolerance, communication skills and broad cultural awareness among students.",
+      "In professional practice: to prepare competitive graduates in 580200 Management for organizational, managerial, financial, economic, analytical and entrepreneurial work across sectors, including healthcare; to enable them to plan and implement strategic and operational decisions, manage resources effectively, use digital and marketing technologies, and improve organizational sustainability and competitiveness in accordance with professional ethics and labor-market needs."
+    ],
+    "tasks": [
+      {
+        "title": "High-quality bachelor’s education",
+        "body": "Ensure high-quality preparation in 580200 Management through modern educational methods, achievement of learning outcomes, alignment with state educational standards, labor-market needs and the socio-economic priorities of the Kyrgyz Republic."
+      },
+      {
+        "title": "Fundamental theoretical training",
+        "body": "Provide fundamental theory in economics, management, finance, accounting, statistics, marketing, organization theory, organizational behavior, management information systems and economic analysis, establishing the basis for professional subjects and systematic managerial thinking."
+      },
+      {
+        "title": "Professional management competencies",
+        "body": "Develop competencies in strategic and operational management, planning and organizing business activity, business-process management, management of human, financial and material resources, decision-making, performance evaluation and organizational change."
+      },
+      {
+        "title": "Specialized competencies and practical skills",
+        "body": "Develop specialized competencies and practical skills in healthcare organization management and service quality, financial planning, budgeting and risk management, entrepreneurship, market research and marketing strategy to improve organizational efficiency, competitiveness and sustainability."
+      },
+      {
+        "title": "Analytical and digital competencies",
+        "body": "Build analytical and digital skills for gathering, processing and interpreting economic, financial and management information, using information systems, digital technologies and data-analysis methods to support management decisions."
+      },
+      {
+        "title": "Management and communication skills",
+        "body": "Develop leadership, teamwork, business and intercultural communication, negotiation, conflict resolution and effective stakeholder engagement grounded in professional ethics and social responsibility."
+      },
+      {
+        "title": "Personal and social development",
+        "body": "Foster civic awareness, purposefulness, responsibility, tolerance, initiative, independence, critical thinking, cultural awareness and readiness for professional and personal development."
+      },
+      {
+        "title": "Practice-oriented education",
+        "body": "Provide practical training through placements, real-world projects and partnerships with healthcare institutions, financial organizations, businesses and employers, allowing students to apply competencies and solve real management problems."
+      },
+      {
+        "title": "Readiness for independent professional practice",
+        "body": "Prepare graduates for independent organizational, financial, analytical and entrepreneurial work, innovative and managerial projects, further study, career adaptation and lifelong development in a changing labor market."
+      }
+    ]
+  },
+  "documents": [
+    "State Higher Education Standard for 580200 Management",
+    "Educational program 580200 Management",
+    "Academic calendar",
+    "Working curriculum",
+    "Competency matrix",
+    "Practical training programs",
+    "Final state certification program",
+    "License No. 2026-031 dated 18 November 2026"
+  ],
+  "resources": [
+    "Faculty qualifications and composition",
+    "Facilities and equipment",
+    "Practical training and employers",
+    "Current agreements",
+    "Library and digital resources",
+    "International cooperation",
+    "Licensing and accreditation"
+  ],
+  "profileDocuments": [
+    "Learning outcomes",
+    "Curriculum",
+    "Elective courses"
+  ],
+  "profiles": {
+    "healthcare": {
+      "title": "Healthcare Management",
+      "tagline": "Manage healthcare organizations, from budgeting to better patient services.",
+      "about": "How can appointment waits be reduced? How should workload be distributed across departments? How can a clinic plan its expenses? Healthcare Management prepares graduates to tackle these managerial challenges in healthcare organizations. Students learn how clinics operate and how to make decisions that consider finances, teams and patient needs.",
+      "learn": [
+        "Plan budgets and analyze the costs of a healthcare organization.",
+        "Coordinate staff and departments.",
+        "Analyze clinic performance and patient service quality.",
+        "Identify causes of queues and suggest ways to improve appointments.",
+        "Develop and present projects to improve medical services."
+      ],
+      "study": [
+        "Healthcare institutions and departmental management.",
+        "Health economics and financial planning.",
+        "Personnel and workflow management.",
+        "Medical service quality and organizational performance analysis.",
+        "Healthcare project management."
+      ],
+      "practice": "During practical training, students observe how departments of healthcare organizations work and apply management tools to practical tasks.",
+      "careers": [
+        {
+          "place": "Clinics, medical centers and diagnostic laboratories",
+          "role": "Administrator, department coordinator"
+        },
+        {
+          "place": "Health insurance organizations",
+          "role": "Client or contract support specialist"
+        },
+        {
+          "place": "Healthcare projects and programs",
+          "role": "Project assistant, junior operations specialist"
+        }
+      ]
+    },
+    "finance": {
+      "title": "Financial Management",
+      "tagline": "Analyze finances, plan budgets and assess management decision risks.",
+      "about": "How can an organization determine whether it has resources to grow? Should it invest in a new project? What if expenses rise and revenue falls? Financial Management prepares graduates to address these questions. Students work with financial statements, plan income and expenses and justify decisions in light of financial risk.",
+      "learn": [
+        "Analyze financial statements and assess an organization’s financial position.",
+        "Build budgets and explain differences between actual and planned results.",
+        "Plan income and payments.",
+        "Estimate project payback and compare investment options.",
+        "Identify financial risks and propose mitigation measures."
+      ],
+      "study": [
+        "Corporate finance and financial planning.",
+        "Accounting and financial statement analysis.",
+        "Budgeting and cash-flow management.",
+        "Investment project appraisal.",
+        "Financial risk management."
+      ],
+      "practice": "Students become familiar with financial and planning departments. A sample assignment is to compare planned and actual expenses, identify variances and propose budget adjustments.",
+      "careers": [
+        {
+          "place": "Corporate finance and planning departments",
+          "role": "Economist assistant, junior budgeting specialist"
+        },
+        {
+          "place": "Banks, insurers and other financial institutions",
+          "role": "Financial operations support specialist, credit specialist"
+        },
+        {
+          "place": "Consulting companies and project teams",
+          "role": "Financial analyst assistant, junior financial analyst"
+        }
+      ]
+    },
+    "business": {
+      "title": "Business Management",
+      "tagline": "Organize teams, improve business processes and develop projects.",
+      "about": "How should tasks be divided among a team? Where does a company waste time and resources? What should be checked before launching a new product or service? Business Management helps students solve these problems. They learn how companies work, how to plan business growth, coordinate projects and evaluate decisions.",
+      "learn": [
+        "Set goals, plan work and distribute tasks across a team.",
+        "Map business processes and identify delays and unnecessary costs.",
+        "Coordinate projects, monitor schedules and resource use.",
+        "Evaluate business ideas and prepare business plans.",
+        "Analyze departmental performance and suggest improvements."
+      ],
+      "study": [
+        "Strategic and operational management.",
+        "Business processes and organizational change.",
+        "Entrepreneurship and business planning.",
+        "Project and personnel management.",
+        "Evaluating organizational performance."
+      ],
+      "practice": "Students explore the work of companies and project teams. An example task is to analyze an order-processing workflow, identify bottlenecks and recommend improvements.",
+      "careers": [
+        {
+          "place": "Retail, manufacturing and service companies",
+          "role": "Department manager assistant, operations coordinator"
+        },
+        {
+          "place": "Small and medium businesses and startups",
+          "role": "Business development assistant, business operations coordinator"
+        },
+        {
+          "place": "Project units and consulting firms",
+          "role": "Project assistant, junior business-process specialist"
+        }
+      ]
+    },
+    "marketing": {
+      "title": "Marketing",
+      "tagline": "Study markets, understand customers and promote products and services.",
+      "about": "Who buys a product, and why do they choose it? How can a product stand out from competitors? How can campaign performance be measured? Marketing prepares students to research markets, select promotional channels and evaluate marketing decisions.",
+      "learn": [
+        "Study customer needs and identify target groups.",
+        "Analyze competitors and compare their offerings.",
+        "Explain a product’s value to a particular audience.",
+        "Plan promotions and select appropriate communication channels.",
+        "Evaluate campaign reach, response and customer acquisition costs."
+      ],
+      "study": [
+        "Market research and consumer behavior.",
+        "Product management and brand development.",
+        "Pricing and sales channels.",
+        "Marketing communication and digital promotion.",
+        "Marketing analytics and campaign evaluation."
+      ],
+      "practice": "During practical training, students explore marketing departments and agencies. One task might involve reviewing competitors, planning a promotional campaign and choosing performance indicators.",
+      "careers": [
+        {
+          "place": "Marketing departments in retail, industrial and service firms",
+          "role": "Marketing assistant, junior marketing specialist"
+        },
+        {
+          "place": "Advertising and digital agencies",
+          "role": "Client support assistant, junior digital marketing specialist"
+        },
+        {
+          "place": "Research firms and e-commerce teams",
+          "role": "Market research assistant, junior marketing analyst"
+        }
+      ]
+    }
+  }
+}

@@ -8,13 +8,13 @@ const inter = Inter({ subsets: ["latin", "cyrillic"] });
 export const metadata: Metadata = {
   metadataBase: new URL("https://bimi.edu.kg"),
   title: {
-    default: "BIU Medical University",
-    template: "%s | BIU Medical University",
+    default: "Bishkek International University",
+    template: "%s | Bishkek International University",
   },
   description:
-    "Bishkek International Medical Institute offers world-class medical education and training programs.",
+    "Bishkek International University offers programs in medicine, management, tourism and information technology.",
   keywords:
-    "medical institute, BIMI, medical education, healthcare training, Bishkek, Kyrgyzstan",
+    "Bishkek International University, BIU, medicine, management, tourism, information technology, Bishkek, Kyrgyzstan",
   icons: {
     icon: "/favicon.ico",
     shortcut: "/favicon.ico",
@@ -23,13 +23,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "BIU Medical University",
+    siteName: "Bishkek International University",
     images: [
       {
         url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "BIU Medical University",
+        alt: "Bishkek International University",
       },
     ],
   },

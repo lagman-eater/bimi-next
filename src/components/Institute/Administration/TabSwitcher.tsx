@@ -72,7 +72,7 @@ export default function TabSwitcher({ lang, labels }: TabSwitcherProps) {
           return (
             <Link
               key={tab.key}
-              href={`/${lang}/institute/administration/${tab.href}`}
+              href={`/${lang}/university/administration/${tab.href}`}
               className={
                 isActive
                   ? "flex flex-1 items-center justify-center gap-2 rounded-2xl bg-[#304C9C] px-4 py-3 text-sm font-bold text-white shadow-md shadow-[#304C9C]/20 transition-all duration-200"

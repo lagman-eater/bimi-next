@@ -84,6 +84,8 @@ export default function ProgramsCatalog({
           const href =
             key === "Medicine"
               ? `/${lang}/education/program`
+              : key === "Management"
+              ? `/${lang}/abiturients/programs/management`
               : `/${lang}/abiturients/admission-office`;
 
           return (
@@ -119,7 +121,9 @@ export default function ProgramsCatalog({
                     href={href}
                     className="inline-flex items-center gap-2 rounded-xl border border-[#304C9C]/20 px-4 py-2.5 text-sm font-semibold text-[#304C9C] transition-colors hover:bg-[#304C9C] hover:text-white"
                   >
-                    {key === "Medicine" ? data.Details : data.Consult}
+                    {key === "Medicine" || key === "Management"
+                      ? data.Details
+                      : data.Consult}
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                 )}

@@ -1,7 +1,5 @@
-// src/app/[lang]/institute/administration/layout.tsx
-
 import { ReactNode } from "react";
-import { getDictionary } from "../../dictionaries"; // adjust import
+import { getDictionary } from "../../dictionaries"; 
 import TabSwitcher from "@/components/Institute/Administration/TabSwitcher";
 
 interface Props {

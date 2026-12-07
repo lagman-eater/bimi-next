@@ -214,43 +214,43 @@ export default function Header({ messages }: { messages: any }) {
       items: [
         {
           label: dict.HeaderList.Bottom.Institute.Item1,
-          href: `/${currentLang}/institute/bimi`,
+          href: `/${currentLang}/university/about`,
         },
         {
           label: dict.HeaderList.Bottom.Institute.Item2,
-          href: `/${currentLang}/institute/structure`,
+          href: `/${currentLang}/university/structure`,
         },
         {
           label: dict.HeaderList.Bottom.Institute.Item3,
-          href: `/${currentLang}/institute/administration`,
+          href: `/${currentLang}/university/administration`,
         },
         {
           label: dict.HeaderList.Bottom.Institute.Item4,
-          href: `/${currentLang}/institute/title-documents`,
+          href: `/${currentLang}/university/title-documents`,
         },
         {
           label: dict.HeaderList.Bottom.Institute.Item5,
-          href: `/${currentLang}/institute/quality-assurance-policy`,
+          href: `/${currentLang}/university/quality-assurance-policy`,
         },
         {
           label: dict.HeaderList.Bottom.Institute.Item6,
-          href: `/${currentLang}/institute/public-governance-bodies`,
+          href: `/${currentLang}/university/public-governance-bodies`,
         },
         {
           label: dict.HeaderList.Bottom.Institute.Item7,
-          href: `/${currentLang}/institute/normative-documents`,
+          href: `/${currentLang}/university/normative-documents`,
         },
         {
           label: dict.HeaderList.Bottom.Institute.Item8,
-          href: `/${currentLang}/institute/financial-activities`,
+          href: `/${currentLang}/university/financial-activities`,
         },
         {
           label: dict.HeaderList.Bottom.Institute.Item9,
-          href: `/${currentLang}/institute/regulatory-framework`,
+          href: `/${currentLang}/university/regulatory-framework`,
         },
         {
           label: dict.HeaderList.Bottom.Institute.Item10,
-          href: `/${currentLang}/institute/structural-divisions`,
+          href: `/${currentLang}/university/structural-divisions`,
         },
       ],
     },
@@ -569,7 +569,7 @@ export default function Header({ messages }: { messages: any }) {
             >
               <Image
                 src={currentLogo}
-                alt="Medical Institute Logo"
+                alt="Medical University Logo"
                 width={64}
                 height={64}
                 className="w-12 h-12 lg:w-16 lg:h-16 object-contain"

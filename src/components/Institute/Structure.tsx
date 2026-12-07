@@ -1,4 +1,4 @@
-import { Building2, FileText, Network } from "lucide-react";
+import { Building2, Network } from "lucide-react";
 import InstituteDocumentCard from "@/components/Institute/shared/InstituteDocumentCard";
 
 type Lang = "en" | "ru" | "kg";

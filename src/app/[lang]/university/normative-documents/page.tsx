@@ -1,5 +1,3 @@
-// src/app/[lang]/institute/normative-documents/page.tsx
-
 import { getDictionary } from "../../dictionaries";
 import NormativeDocuments from "@/components/Institute/NormativeDocuments";
 

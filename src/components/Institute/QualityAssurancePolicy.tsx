@@ -248,7 +248,7 @@ export default function QualityAssurancePolicy({
 
           <div className="mx-auto mb-8 grid max-w-6xl gap-5 md:grid-cols-2 xl:grid-cols-3">
             <Link
-              href={`/${lang}/institute/bimi`}
+              href={`/${lang}/university/about`}
               className="group rounded-[2rem] border border-border bg-background p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:border-primary/30 hover:bg-primary/5 hover:shadow-md"
             >
               <div className="mb-5 flex items-start justify-between gap-4">
