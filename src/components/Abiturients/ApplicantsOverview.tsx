@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import {
   ArrowRight,
   BookOpenCheck,
@@ -42,41 +43,57 @@ export default function ApplicantsOverview({
 
   return (
     <div className="pb-20">
-      <section className="relative isolate overflow-hidden bg-gradient-to-br from-[#0F2149] via-[#1F3D7D] to-[#304C9C] px-5 py-20 text-white sm:px-8 lg:py-28">
-        <div className="pointer-events-none absolute -right-32 -top-48 h-[520px] w-[520px] rounded-full border border-white/10 bg-white/[0.035]" />
-        <div className="pointer-events-none absolute -bottom-48 right-20 h-[440px] w-[440px] rounded-full border border-white/10 bg-white/[0.025]" />
-        <div className="relative mx-auto max-w-6xl">
-          <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold tracking-wide text-white/90">
-            {data.Hero.Eyebrow}
-          </span>
-          <h1 className="mt-7 max-w-4xl text-4xl font-extrabold leading-[1.13] tracking-tight sm:text-5xl lg:text-6xl">
-            {data.Hero.Title}
-          </h1>
-          <p className="mt-6 max-w-3xl text-base leading-8 text-white/80 sm:text-lg">
-            {data.Hero.Description}
-          </p>
-          <div className="mt-9 flex flex-wrap gap-3">
-            <a
-              href="#programs"
-              className="inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3.5 text-sm font-bold text-[#0F2149] transition-colors hover:bg-white/90"
-            >
-              {data.Hero.ProgramsButton}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </a>
-            <Link
-              href={`${base}/rules-for-docs`}
-              className="inline-flex items-center gap-2 rounded-xl border border-white/35 px-6 py-3.5 text-sm font-bold text-white transition-colors hover:bg-white/10"
-            >
-              {data.Hero.RulesButton}
-            </Link>
+      <section className="bg-gradient-to-br from-[#0F2149] to-[#304C9C] px-5 py-12 text-white sm:px-8 lg:py-20">
+          <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[1fr_0.9fr]">
+            <div>
+              <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold">
+                {data.Hero.Eyebrow}
+              </span>
+  
+              <h1 className="mt-6 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+                {data.Hero.Title}
+              </h1>
+  
+              <p className="mt-5 text-lg leading-8 text-white/80">
+                {data.Hero.Description}
+              </p>
+  
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a
+                  href="#programs"
+                  className="inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 font-bold text-[#0F2149]"
+                >
+                  {data.Hero.ProgramsButton}
+                  <ArrowRight className="h-4 w-4" />
+                </a>
+  
+                <Link
+                  href={base + "/rules-for-docs/"}
+                  className="rounded-xl border border-white/40 px-6 py-3 font-bold text-white"
+                >
+                  {data.Hero.RulesButton}
+                </Link>
+              </div>
+  
+              <p className="mt-7 border-l-2 border-white/40 pl-4 leading-7 text-white/80">
+                {data.Hero.Tagline}
+              </p>
+            </div>
+  
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] border border-white/20 shadow-2xl">
+              <Image
+                src={"/images/home-page/car2.png"}
+                alt={data.Photos.Campus}
+                fill
+                priority
+                sizes="(max-width: 1024px) 100vw, 45vw"
+                className="object-cover"
+              />
+            </div>
           </div>
-          <p className="mt-9 max-w-3xl border-l-2 border-white/50 pl-4 text-sm font-medium leading-7 text-white/70 sm:text-base">
-            {data.Hero.Tagline}
-          </p>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:py-20">
+        </section>
+  
+        <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:py-20">
         <div className="mb-8 max-w-3xl">
           <p className="text-sm font-bold uppercase tracking-[0.16em] text-primary">
             {data.Audience.Eyebrow}
@@ -155,7 +172,61 @@ export default function ApplicantsOverview({
         </div>
       </section>
 
-      <section className="mx-4 rounded-[2rem] bg-[#304C9C] px-6 py-10 text-white sm:mx-6 sm:px-10 lg:mx-auto lg:max-w-7xl lg:px-14 lg:py-14">
+      <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6">
+          <h2 className="text-3xl font-extrabold text-[#0F2149] sm:text-4xl">
+            {data.Photos.Title}
+          </h2>
+  
+          <p className="mt-4 max-w-3xl leading-8 text-slate-600">
+            {data.Photos.Description}
+          </p>
+  
+          <div className="mt-8 grid gap-5 sm:grid-cols-3">
+            {[
+              {
+                src: "/pdf/student-life/Библиотека/_MG_0371.JPG",
+                label: data.Photos.Library,
+              },
+              {
+                src: "/pdf/student-life/Занятия/IMG_0688 6-272.JPG",
+                label: data.Photos.Study,
+              },
+              {
+                src: "/pdf/student-life/Праздники/WhatsApp Image 2026-05-04 at 00.22.09 (2).jpeg",
+                label: data.Photos.Life,
+              },
+            ].map(({ src, label }) => (
+              <figure
+                key={src}
+                className="overflow-hidden rounded-2xl border border-[#DFE6F2] bg-white shadow-sm"
+              >
+                <div className="relative aspect-[4/3]">
+                  <Image
+                    src={src}
+                    alt={label}
+                    fill
+                    sizes="(max-width: 640px) 100vw, 33vw"
+                    className="object-cover"
+                  />
+                </div>
+  
+                <figcaption className="p-4 font-bold text-[#0F2149]">
+                  {label}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+  
+          <Link
+            href={"/" + lang + "/student-life/"}
+            className="mt-6 inline-flex items-center gap-2 font-bold text-[#304C9C] hover:underline"
+          >
+            {data.Photos.More}
+            <ArrowRight className="h-4 w-4" />
+          </Link>
+        </section>
+  
+        <section className="mx-4 rounded-[2rem] bg-[#304C9C] px-6 py-10 text-white sm:mx-6 sm:px-10 lg:mx-auto lg:max-w-7xl lg:px-14 lg:py-14">
         <h2 className="max-w-3xl text-2xl font-extrabold tracking-tight sm:text-4xl">
           {data.Contact.Title}
         </h2>

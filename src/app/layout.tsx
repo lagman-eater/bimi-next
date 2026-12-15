@@ -26,16 +26,14 @@ export const metadata: Metadata = {
     siteName: "Bishkek International University",
     images: [
       {
-        url: "/images/og-image.jpg",
-        width: 1200,
-        height: 630,
+        url: "/images/home-page/car2.png",
         alt: "Bishkek International University",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/images/og-image.jpg"],
+    images: ["/images/home-page/car2.png"],
   },
   robots: {
     index: true,

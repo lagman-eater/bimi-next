@@ -85,7 +85,7 @@ export default function Graduates({ messages, lang }: GraduatesProps) {
               <div className="relative overflow-hidden rounded-[2rem] border border-border bg-background shadow-xl">
                 <div className="relative aspect-[4/3] w-full">
                   <Image
-                    src="/images/graduates/_MG_8102.jpg"
+                    src="/images/graduates/_MG_7953.jpg"
                     alt={dict.Hero.ImageAlt}
                     fill
                     priority
@@ -163,6 +163,80 @@ export default function Graduates({ messages, lang }: GraduatesProps) {
                 </Link>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* Graduation cohorts */}
+      <section className="px-4 pb-16">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="text-3xl font-extrabold text-foreground md:text-4xl">
+            {dict.Cohorts.Title}
+          </h2>
+
+          <p className="mt-4 text-muted-foreground">
+            {dict.Cohorts.Description}
+          </p>
+
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            {dict.EmploymentAnalysis.Statistics.Table.Rows.map(
+              (row: { Year: string; Total: string }) => (
+                <article
+                  key={row.Year}
+                  className="rounded-2xl border border-border bg-background p-5 shadow-sm"
+                >
+                  <GraduationCap className="mb-4 h-7 w-7 text-primary" />
+
+                  <h3 className="font-bold">
+                    {row.Year}
+                  </h3>
+
+                  <p className="mt-3 text-3xl font-extrabold text-primary">
+                    {row.Total}
+                  </p>
+
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    {dict.Cohorts.CountLabel}
+                  </p>
+                </article>
+              )
+            )}
+          </div>
+        </div>
+      </section>
+
+      {/* Graduation gallery */}
+      <section
+        id="graduation-gallery"
+        className="px-4 pb-20"
+      >
+        <div className="mx-auto max-w-6xl">
+          <h2 className="text-3xl font-extrabold text-foreground md:text-4xl">
+            {dict.Gallery.Title}
+          </h2>
+
+          <p className="mt-4 text-muted-foreground">
+            {dict.Gallery.Description}
+          </p>
+
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {["_MG_7950.jpg","_MG_7953.jpg","_MG_8038.jpg","_MG_8102.jpg","_MG_8061.jpg","_MG_7574.jpg","_MG_7755.jpg","_MG_7931.jpg"].map((name, index) => (
+              <a
+                key={name}
+                href={`/images/graduates/${name}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative block aspect-[4/3] overflow-hidden rounded-2xl border border-border bg-primary/5"
+              >
+                <Image
+                  src={`/images/graduates/${name}`}
+                  alt={`${dict.Gallery.ImageAlt} ${index + 1}`}
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  className="object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+              </a>
+            ))}
           </div>
         </div>
       </section>

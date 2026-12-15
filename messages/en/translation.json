@@ -1,19 +1,19 @@
 {
   "meta": {
-    "title": "BIU University",
-    "description": "Bishkek International University offers world-class medical education and training programs in Bishkek, Kyrgyzstan.",
-    "keywords": "University, BIU, medical education, healthcare training, Bishkek, Kyrgyzstan"
+    "title": "Bishkek International University",
+    "description": "Today the University is developing education in medicine, management, tourism and information technology.",
+    "keywords": "BIU, Bishkek International University, medicine, management, tourism, information technology"
   },
   "meta-home": {
-    "title": "Home - BIU University | Excellence in Medical Education",
-    "description": "Discover BIU University: Leading medical education in Bishkek. Explore programs for students, applicants, and research opportunities.",
-    "keywords": "University Bishkek, BIU home, medical education programs, student life, applicant guide"
+    "title": "Bishkek International University",
+    "description": "Today the University is developing education in medicine, management, tourism and information technology.",
+    "keywords": "BIU, Bishkek International University, medicine, management, tourism, information technology"
   },
   "Header": {
     "HeaderTitle1": "BISHKEK INTERNATIONAL",
     "HeaderTitle2": "University",
     "HeaderList": {
-      "ListTitle1": "Institute",
+      "ListTitle1": "University",
       "List1": {
         "Item1": "Normative documents",
         "Item2": "Administration",
@@ -85,7 +85,7 @@
           "Item3": "Graduate employment analysis"
         },
         "Clinic": {
-          "Title": "BIU Clinic",
+          "Title": "BMMI Clinic",
           "Item1": "About the clinic",
           "Item2": "Licenses",
           "Item3": "ISO"
@@ -153,17 +153,17 @@
     "Upper": {
       "List": {
         "Item1": "BIU",
-        "Item2": "ABITURIENTS",
+        "Item2": "For applicants",
         "Item3": "KSV",
         "Item4": "AIS eBilim"
       }
     },
     "Middle": {
-      "Title": "About BIU",
-      "Text1": "The Bishkek International University (BIU) was founded in 2019.",
-      "Text2": "BIU offers the opportunity to study in one of the modern educational medical centers in Kyrgyzstan and Central Asia. The students encouraged to build their knowledge based on the high qualified teaching staff and excellent teaching base on the practical skills within BIU medical clinics.",
-      "Text3": "BIU offers education, based on the authors technologies teaching by highly qualified academic staff teachers; a lot of attention is paid to developing practical skills for future doctors; up to day well equipped modern computer simulation center; and other modern educational technologies.",
-      "Text4": "For further developing students’ practical skills BIU offers computer simulation and co-curation of patients together with clinic doctor with the help of modern clinic equipment. Our BIU teachers have necessary and useful practical and technical skills for on line teaching."
+      "Title": "About the University",
+      "Text1": "BIU traces its history back to 2019.",
+      "Text2": "Today the University is developing education in medicine, management, tourism and information technology.",
+      "Text3": "Its development focuses on foundational education, practical training and modern educational technologies.",
+      "Text4": "Explore the program catalog for study options and admission information."
     },
     "Info": {
       "Title1": "Faculty “General Medicine” – for our students – 5 years.",
@@ -225,6 +225,34 @@
       "Title1": "Admission",
       "Title2": "to BIU",
       "More": "More about enrollment"
+    },
+    "Visual": {
+      "Eyebrow": "BIU",
+      "Previous": "Previous slide",
+      "Next": "Next slide",
+      "GoToSlide": "Go to slide {{index}}",
+      "Slides": [
+        {
+          "Title": "Bishkek International University",
+          "Description": "International education. New opportunities.",
+          "Button": "About the University"
+        },
+        {
+          "Title": "Choose your path. Create your future.",
+          "Description": "Medicine, management, tourism and information technology.",
+          "Button": "Study programs"
+        },
+        {
+          "Title": "Student life",
+          "Description": "Learning, friendships, activities and new experiences.",
+          "Button": "Student life"
+        },
+        {
+          "Title": "Our graduates",
+          "Description": "Education is the beginning of a professional journey.",
+          "Button": "For graduates"
+        }
+      ]
     }
   },
   "Footer": {
@@ -267,14 +295,14 @@
         "Class Schedule",
         "Exam Schedule",
         "Academic Calendar",
-        "Elective Courses",
+        "Elective Courses (Syllabi)",
         "Point-Rating System",
         "Student Memo"
       ],
       "ClassSchedule": {
         "Title": "Class Schedule",
         "Subtitle": "Stay informed about your academic schedule at any time.",
-        "Description": "The current class schedule is available on the institute’s educational portal and is also displayed on the information board “Class Schedule”.",
+        "Description": "The current class schedule is available on the University’s educational portal and is also displayed on the information board “Class Schedule”.",
         "HowToTitle": "How to view the schedule",
         "Steps": [
           "Go to the Aiebilim educational portal",
@@ -287,14 +315,15 @@
           "The schedule is updated regularly — we recommend checking for updates"
         ],
         "Button": "Open portal",
-        "Href": "https://ebilim.BIU.edu.kg/"
+        "Href": "https://ebilim.bimi.edu.kg/"
       },
       "ExamSchedule": {
         "Title": "Exam Schedule",
         "Subtitle": "Get ready for your exams in advance — calmly and without unnecessary stress.",
-        "Description": "The latest exam session schedule is available in PDF format — easy to view, download, and print.",
+        "Description": "Examination session schedule. Previously published materials are available through the link below. Individual semester files will be added when provided.",
         "Button": "Open Exam Schedule",
-        "Href": "https://drive.google.com/drive/folders/1htp9k7BDb-wPw8EYzg_JzJX2nPf8mNiE?usp=sharing"
+        "Href": "/students/academic-process/exam-schedule/",
+        "ArchiveHref": "https://drive.google.com/drive/folders/1htp9k7BDb-wPw8EYzg_JzJX2nPf8mNiE?usp=sharing"
       },
       "AcademicCalendar": {
         "Title": "Academic Calendar",
@@ -323,9 +352,10 @@
         ],
         "CoursesButton": "Explore the list of elective courses",
         "SurveyButton": "Take the survey",
-        "CoursesHref": "/students/academic-process/elective-courses",
+        "CoursesHref": "/students/academic-process/syllabi/",
         "CatalogButton": "Elective Courses Catalog",
-        "SurveyHref": "#"
+        "SurveyHref": "/students/academic-process/elective-courses/",
+        "CatalogHref": "https://drive.google.com/file/d/1ERikG7WAiCWTrr9EyzvP_piAV7LPj7JO/view?usp=drive_link"
       },
       "RatingSystem": {
         "Title": "Point-Rating System",
@@ -335,27 +365,27 @@
           {
             "Label": "Regulation on the Point-Rating System, 2025",
             "Description": "For students enrolled in the 2025–2026 academic year and later cohorts",
-            "Href": "/pdf/students/academic-process/Положение о БРС 2025 год.pdf"
+            "Href": "/pdf/Положение о БРС 2025 год.pdf"
           },
           {
             "Label": "Regulation on the Point-Rating System, 2023",
             "Description": "For students enrolled before the 2025–2026 academic year",
-            "Href": "/pdf/students/academic-process/Положение о БРС 2023 года.pdf"
+            "Href": "/pdf/Положение о Бально-рейтинговой системе 2023 года.pdf"
           },
           {
             "Label": "Student Guide on the Point-Rating System",
             "Description": "For students enrolled from the 2025–2026 academic year",
-            "Href": "/pdf/students/academic-process/Памятка по Положение о Бально-рейтинговой системе 2025  английский вариант.png"
+            "Href": "/pdf/Памятка студенту по БРС 2025  английский.pdf"
           },
           {
             "Label": "Guidelines on the Point-Rating System",
             "Description": "For students enrolled before the 2025–2026 academic year",
-            "Href": "/pdf/students/academic-process/Памятка по БРС 2023 английский .png"
+            "Href": "/pdf/Памятка студенту по БРС -2023 английский.pdf"
           }
         ]
       },
       "StudentMemo": {
-        "Title": "Student Memo (BMMI)",
+        "Title": "BIU Student Memo",
         "Subtitle": "Your safety is our priority.",
         "Description": "Kyrgyzstan is a safe and welcoming country. Following simple rules will help you feel confident and avoid unpleasant situations.",
         "RulesTitle": "Basic rules",
@@ -376,6 +406,20 @@
           "112 — Emergency Service"
         ],
         "Href": "/pdf/students/academic-process/Памятка студенту английском.png"
+      },
+      "DocumentsUnavailable": "Document will be uploaded later",
+      "DocumentPages": {
+        "ExamTitle": "Exam Schedule",
+        "ExamDescription": "Examination session schedule. Previously published materials are available through the link below. Individual semester files will be added when provided.",
+        "ExamLink": "Open the exam schedule folder",
+        "SyllabiTitle": "Elective Courses (Syllabi)",
+        "SyllabiDescription": "Explore the elective course catalog. Semester-specific syllabi will be published when the files are provided.",
+        "CatalogLink": "Open elective course catalog",
+        "Semester": "Semester",
+        "SemesterTitle": "Documents by semester",
+        "Empty": "Individual semester documents will be added later.",
+        "Back": "Back to Academic Process",
+        "Survey": "Take the survey"
       }
     },
     "AcademicQuestions": {
@@ -389,7 +433,7 @@
         "Description": "This section contains key regulations, guides, and programs related to the point-rating system, organization of the educational process, and final state attestation."
       },
       "OpenButton": "Open document",
-      "Note": "If the document does not open, please check your internet connection or contact the institute administration.",
+      "Note": "If the document does not open, please check your internet connection or contact the University administration.",
       "Sections": {
         "RatingSystem": {
           "Title": "Point-Rating System",
@@ -577,7 +621,7 @@
       "Actions": {
         "PortalButton": "Go to Aiebilim Portal",
         "GuideButton": "User Guide",
-        "PortalHref": "https://ebilim.BIU.edu.kg/Library/List",
+        "PortalHref": "https://ebilim.bimi.edu.kg/Library/List",
         "GuideHref": "#"
       },
       "OpenResourceButton": "Open database",
@@ -648,7 +692,7 @@
       },
       "AccessNote": {
         "Title": "How to get access",
-        "Description": "Research4Life resources and additional databases are available through BIU’s institutional account. To obtain login credentials, please contact the institute library or your research supervisor."
+        "Description": "Research4Life resources and additional databases are available through BIU’s institutional account. To obtain login credentials, please contact the University library or your research supervisor."
       }
     },
     "Practice": {
@@ -664,7 +708,7 @@
           "Description": "This section contains practice programs for BIU students. Select the required program and open the PDF document."
         },
         "DownloadButton": "Open",
-        "Note": "If the document does not open, please check your internet connection or contact the institute administration.",
+        "Note": "If the document does not open, please check your internet connection or contact the University administration.",
         "Items": {
           "JuniorMedicalStaff": {
             "Title": "Assistant to Junior Medical Staff",
@@ -700,7 +744,7 @@
           "Description": "This section contains cooperation agreements with medical organizations where students complete educational and clinical practice."
         },
         "DownloadButton": "Open",
-        "Note": "If the document does not open, please check your internet connection or contact the institute administration.",
+        "Note": "If the document does not open, please check your internet connection or contact the University administration.",
         "Items": {
           "Ncomid": {
             "Title": "National Center for Maternal and Child Health",
@@ -815,7 +859,7 @@
       },
       "Intro": {
         "Title": "Payment Terms",
-        "Description": "We offer flexible payment terms for the convenience of our students. Timely payment ensures continuous study and access to all opportunities at the institute."
+        "Description": "We offer flexible payment terms for the convenience of our students. Timely payment ensures continuous study and access to all opportunities at the University."
       },
       "Sections": {
         "Advance": {
@@ -871,7 +915,7 @@
       },
       "Intro": {
         "Title": "Student Medical Check-up",
-        "Description": "Health is the foundation of academic success, active living, and achieving goals. At BMMI, every student undergoes an annual preventive medical check-up."
+        "Description": "Health is the foundation of academic success, active living, and achieving goals. At BIU, every student undergoes an annual preventive medical check-up."
       },
       "Checkup": {
         "Eyebrow": "What the check-up includes",
@@ -929,7 +973,7 @@
         "Title": "Your words help us improve",
         "Description": "Every message matters. Your opinion helps improve the educational environment, comfort, and safety of students."
       },
-      "ImageAlt": "BMMI Trust Box"
+      "ImageAlt": "BIU Trust Box"
     },
     "Tabs": {
       "Schedule": "Schedule",
@@ -1027,7 +1071,7 @@
             },
             {
               "title": "Russian Language (B.1.1.2)",
-              "pdf": "/pdf/sillabuses/eng/first-semester/силлабус русский язык ENG.png",
+              "pdf": "/pdf/sillabuses/eng/first-semester/силлабус русский язык ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -1057,7 +1101,7 @@
             },
             {
               "title": "Latin Language (B.1.1.3)",
-              "pdf": "/pdf/sillabuses/eng/first-semester/силлабус латинский язык ENG.png",
+              "pdf": "/pdf/sillabuses/eng/first-semester/силлабус латинский язык ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -1087,7 +1131,7 @@
             },
             {
               "title": "Philosophy (B.1.1.5)",
-              "pdf": "/pdf/sillabuses/eng/first-semester/силлабус философия ENG.png",
+              "pdf": "/pdf/sillabuses/eng/first-semester/силлабус философия ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -1117,7 +1161,7 @@
             },
             {
               "title": "Physics (B.2.1.2)",
-              "pdf": "/pdf/sillabuses/eng/first-semester/физика силлабус ENG.png",
+              "pdf": "/pdf/sillabuses/eng/first-semester/физика силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -1139,7 +1183,7 @@
             },
             {
               "title": "Biology with elements of ecology (B.2.1.3)",
-              "pdf": "/pdf/sillabuses/eng/first-semester/Биология с элем экологии силлабус ENG.png",
+              "pdf": "/pdf/sillabuses/eng/first-semester/Биология с элем экологии силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -1169,7 +1213,7 @@
             },
             {
               "title": "Chemistry (B.2.1.4)",
-              "pdf": "/pdf/sillabuses/eng/first-semester/силлабус химия ENG (1).png",
+              "pdf": "/pdf/sillabuses/eng/first-semester/силлабус химия ENG (1).pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -1199,7 +1243,7 @@
             },
             {
               "title": "Normal anatomy (B.3.1.2)",
-              "pdf": "/pdf/sillabuses/eng/second-semester/Нормальная анатомия силлабус ENG.png",
+              "pdf": "/pdf/sillabuses/eng/second-semester/Нормальная анатомия силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -2081,7 +2125,7 @@
           "Sem5": [
             {
               "title": "Basic pharmacology (B.3.1.6)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -2111,7 +2155,7 @@
             },
             {
               "title": "Propediatrics (B.3.2.1)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -2141,7 +2185,7 @@
             },
             {
               "title": "Endocrynology (B.3.2.2)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/fifth-semester/Эндокринология силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2171,7 +2215,7 @@
             },
             {
               "title": "Childhood diseases (B.3.3.2)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/fifth-semester/Детские болезни силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -2201,7 +2245,7 @@
             },
             {
               "title": "Outpatient pediatrics (B.3.3.3)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/fifth-semester/Амбулаторная педиатрия силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2231,7 +2275,7 @@
             },
             {
               "title": "General hygiene (B.3.8.2)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/fifth-semester/Общая гигиена силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2261,7 +2305,7 @@
             },
             {
               "title": "Bioethics (CPV.3.8.12)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/fifth-semester/Биоэтика силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2291,7 +2335,7 @@
             },
             {
               "title": "Ophthalmology (КПВ.3.8.13)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/fifth-semester/Офтальмология силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2321,7 +2365,7 @@
             },
             {
               "title": "Otolaryngology diseases (CPV.3.8.14)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/fifth-semester/ЛОР болезни силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2351,7 +2395,7 @@
             },
             {
               "title": "Dentistry (CPV.3.8.17)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/fifth-semester/Стоматология силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2381,7 +2425,7 @@
             },
             {
               "title": "Topographic anatomy (CPV.3.8.19)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/fifth-semester/Топографическая анатомия силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2411,7 +2455,7 @@
             },
             {
               "title": "Medical parasitology (E.3.9.3)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/fifth-semester/Медицинская паразитология силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2441,7 +2485,7 @@
             },
             {
               "title": "Evidence-based medicine (E.3.9.4)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2473,7 +2517,7 @@
           "Sem6": [
             {
               "title": "Hematology (B.3.2.3)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/sixth-semester/1-Гематология силлабус ENG (1).pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -2503,7 +2547,7 @@
             },
             {
               "title": "Faculty therapy (B.3.2.5)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/sixth-semester/2-Факультетская терапия силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -2533,7 +2577,7 @@
             },
             {
               "title": "Hospital therapy (B.3.2.6)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/sixth-semester/3-Госпитальная терапия силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -2563,7 +2607,7 @@
             },
             {
               "title": "Childhood diseases (B.3.3.2)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/sixth-semester/4-Детские болезни силлабус ENG (1).pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -2593,7 +2637,7 @@
             },
             {
               "title": "Outpatient pediatrics (B.3.3.3)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/sixth-semester/5-Амбулаторная педиатрия силлабус ENG (1).pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2623,7 +2667,7 @@
             },
             {
               "title": "Surgical diseases (B.3.4.2)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/sixth-semester/6-хирургические болезни силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -2653,7 +2697,7 @@
             },
             {
               "title": "Pediatric surgery (KPV.3.8.12)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/sixth-semester/7-Детская хирургия силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2683,7 +2727,7 @@
             },
             {
               "title": "Operative surgery (B.3.4.5)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/sixth-semester/8-Оперативная хирургия силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2713,7 +2757,7 @@
             },
             {
               "title": "Obstetrics and gynecology (B.3.5)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/sixth-semester/9-Aкушерство и гинекология силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -2743,7 +2787,7 @@
             },
             {
               "title": "Dermatovenerology (CPV.3.8.6)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/sixth-semester/10-Дерматовенерология силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2773,7 +2817,7 @@
             },
             {
               "title": "Medical genetics (CPV.3.8.19)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/sixth-semester/11-Медицинская генетика силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Discipline description",
@@ -2803,7 +2847,7 @@
             },
             {
               "title": "Assistant paramedic of ambulance and emergency (B.5.2)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/sixth-semester/12-Помощник фельдшера силлабус ENG (1).pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2837,7 +2881,7 @@
           "Sem7": [
             {
               "title": "Professional diseases (B.3.2.4)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/seventh-semester/1-Профессиональные болезни силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -2867,7 +2911,7 @@
             },
             {
               "title": "Faculty therapy (B.3.2.5)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/seventh-semester/2-Факультетская терапия силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -2897,7 +2941,7 @@
             },
             {
               "title": "Hospital therapy (B.3.2.6)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/seventh-semester/3-Госпитальная терапия силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -2927,7 +2971,7 @@
             },
             {
               "title": "Childhood diseases (B.3.3.2)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/seventh-semester/4-Детские болезни силлабус ENG (1).pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -2957,7 +3001,7 @@
             },
             {
               "title": "Outpatient pediatrics (B.3.3.3)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/seventh-semester/5-Амбулаторная педиатрия силлабус ENG (1).pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -2987,7 +3031,7 @@
             },
             {
               "title": "Children’s infectious diseases (B.3.3.5)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/seventh-semester/6-Детские инфекционные болезни силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3017,7 +3061,7 @@
             },
             {
               "title": "Surgical diseases (B.3.4.2)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/seventh-semester/7-хирургические болезни силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3047,7 +3091,7 @@
             },
             {
               "title": "Traumatoogy and orthopedics, children’s trauma (B.3.4.6)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/seventh-semester/8-Травматология и ортопедия, детская травма силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3077,7 +3121,7 @@
             },
             {
               "title": "Obstetrics and gynecology (B.3.5)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/seventh-semester/10-Aкушерство и гинекология силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3107,7 +3151,7 @@
             },
             {
               "title": "Oncology (B.3.4.9)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/seventh-semester/9-Онкология силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3137,7 +3181,7 @@
             },
             {
               "title": "Assistant hospital doctor (B.5.3)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/seventh-semester/11-Помощник врача стационара силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -3169,7 +3213,7 @@
           "Sem8": [
             {
               "title": "Faculty therapy (B.3.2.5)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3199,7 +3243,7 @@
             },
             {
               "title": "Hospital therapy (B.3.2.6)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/eight-semester/2-Госпитальная терапия силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3229,7 +3273,7 @@
             },
             {
               "title": "Outpatient therapy (B.3.2.8)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/eight-semester/3-Амбулаторная терапия силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3259,7 +3303,7 @@
             },
             {
               "title": "Childhood diseases (B.3.3.2)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/eight-semester/4-Детские болезни силлабус ENG (1).pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3289,7 +3333,7 @@
             },
             {
               "title": "Surgical diseases (B.3.4.2)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/eight-semester/5-хирургические болезни силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3319,7 +3363,7 @@
             },
             {
               "title": "Urology (B.3.4.7)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/eight-semester/6-Урология силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3349,7 +3393,7 @@
             },
             {
               "title": "Obstetrics and gynecology (B.3.5)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/eight-semester/7-Aкушерство и гинекология силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3379,7 +3423,7 @@
             },
             {
               "title": "Family medicine (B.3.6)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/eight-semester/8-Семейная медицина силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -3409,7 +3453,7 @@
             },
             {
               "title": "Fundamentals of communication psychology and medical communication (E.3.9.10)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/eight-semester/Основы психологии общения и медицинской коммуникации силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -3439,7 +3483,7 @@
             },
             {
               "title": "Coronavirus (COVID-19): New challenges (E.3.9.17)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/eight-semester/Коронавирус силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -3469,7 +3513,7 @@
             },
             {
               "title": "Assistant hospital doctor (B.5.3)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/eight-semester/Помощник врача стационара силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -3499,7 +3543,7 @@
             },
             {
               "title": "Epidemiology (B.3.8.4)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/eight-semester/Эпидемиология силлабус ENG (1).pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3533,7 +3577,7 @@
           "Sem9": [
             {
               "title": "Outpatient surgery (Б.3.4.3)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/ninth-semester/1-Амбулаторная хирургия силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3563,7 +3607,7 @@
             },
             {
               "title": "Family medicine (B.3.6)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/ninth-semester/2-Семейная медицина силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -3593,7 +3637,7 @@
             },
             {
               "title": "Public health and healthcare (CPV.3.8.1)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/ninth-semester/3-Общественное здоровье и здравоохранение силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -3623,7 +3667,7 @@
             },
             {
               "title": "Epidemiology (B.3.8.4)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/ninth-semester/4-Эпидемиология силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3653,7 +3697,7 @@
             },
             {
               "title": "Clinical pharmacology (CPV.3.8.2)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/ninth-semester/5-Клиническая фармакология силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Discipline description",
@@ -3682,8 +3726,8 @@
               ]
             },
             {
-              "title": "Psychiatry and neurology (CPV.3.8.8)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "title": "Psychiatry and narcology (CPV.3.8.8)",
+              "pdf": "/pdf/sillabuses/eng/ninth-semester/6-Психиатрия и наркология силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -3713,7 +3757,7 @@
             },
             {
               "title": "Phthisiology (CPV.3.8.15)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/ninth-semester/7-Фтизиатрия силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Discipline description",
@@ -3743,7 +3787,7 @@
             },
             {
               "title": "Tropical medicine (E.3.9.6)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/ninth-semester/8-Тропическая медицина силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3773,7 +3817,7 @@
             },
             {
               "title": "Management in healthcare (E.3.9.8)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/ninth-semester/9-Менеджмент в здравоохранеии силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Discipline description:",
@@ -3803,7 +3847,7 @@
             },
             {
               "title": "Assistant physician of the family physician (CSM) (B.5.4)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/ninth-semester/10-Помощник врача ЦСМ силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -3835,7 +3879,7 @@
           "Sem10": [
             {
               "title": "Basics of clinical examinations in internal diseases (B.3.2.7)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/tenth-semester/1-Основы клинических обследований во внутренних болезнях силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3865,7 +3909,7 @@
             },
             {
               "title": "Basics of clinical examinations in pediatrics (B.3.3.4)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/tenth-semester/Клинические обследования в педиатрии силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3895,7 +3939,7 @@
             },
             {
               "title": "Anesthesiology, intensive care, emergencies (B.3.4.8)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/tenth-semester/3-Анестезиология силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -3925,7 +3969,7 @@
             },
             {
               "title": "Family medicine (B.3.6)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/tenth-semester/4-Семейная медицина силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -3955,7 +3999,7 @@
             },
             {
               "title": "Sectional course (CPV.3.8.5)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/tenth-semester/5-Секционный курс силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Discipline description",
@@ -3985,7 +4029,7 @@
             },
             {
               "title": "Neurology with the basics of neurosurgery (CPV.3.8.9)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/tenth-semester/6-Неврология с основами нейрохирургии силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Discipline description",
@@ -4015,7 +4059,7 @@
             },
             {
               "title": "Forensic medicine with jurisprudence (CPV.3.8.16)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "",
               "details": [
                 {
                   "title": "Discipline description",
@@ -4045,7 +4089,7 @@
             },
             {
               "title": "Infectious diseases (CPV.3.8.18)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/tenth-semester/8-Инфекционные болезни силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Discipline description",
@@ -4075,7 +4119,7 @@
             },
             {
               "title": "General physiotherapy, VKiLFK (E.3.9.7)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "",
               "details": [
                 {
                   "title": "Discipline description",
@@ -4105,7 +4149,7 @@
             },
             {
               "title": "Disaster medicine (E.3.9.15)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/tenth-semester/10-Медицина катастроф силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Discipline description",
@@ -4135,7 +4179,7 @@
             },
             {
               "title": "Therapy (B.6.2)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/tenth-semester/11-Терапия силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -4165,7 +4209,7 @@
             },
             {
               "title": "Pediatrics (B.6.3)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/tenth-semester/12-Педиатрия  силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of the discipline",
@@ -4195,7 +4239,7 @@
             },
             {
               "title": "Obstetrics and gynecology (B.3.5)",
-              "pdf": "/pdf/sillabuses/eng/.pdf",
+              "pdf": "/pdf/sillabuses/eng/tenth-semester/14-Aкушерство и гинекология силлабус ENG.pdf",
               "details": [
                 {
                   "title": "Description of discipline",
@@ -5129,7 +5173,7 @@
     "Rules": {
       "Title": "BIU admission rules",
       "List1": [
-        "Citizens of all foreign countries, without exception, have the right to receive an education at BMMI.",
+        "Citizens of all foreign countries, without exception, have the right to receive an education at BIU.",
         "Citizens of foreign countries, in the presence of (Certificate of 12 years of secondary education) have the right to study the specialty programs, and wishing to enter submit a set of documents directly to the Admissions Committee to participate in entrance examinations.",
         "Training of foreign nationals in the main educational programs of higher education is carried out on a full-time basis on a contractual basis, with tuition fees paid by individuals and (or) legal entities. Training conditions on a contractual basis are determined by the Agreement between the BMMI and the foreign citizen or his/her legal representatives.",
         "Foreign nationals who submit knowingly false documents are automatically removed from the entrance examinations and bear the responsibility stipulated by the legislation of the Kyrgyz Republic.",
@@ -5142,14 +5186,14 @@
         "Biology - 20 point",
         "English Language - 20 point"
       ],
-      "TextBlue": "Enrollment of foreign nationals is carried out within the terms and in the order established by the Rules of admission to BMMI and the Ministry of Education and Science of the Kyrgyz Republic, subject to the following conditions:",
+      "TextBlue": "Enrollment of foreign nationals is carried out within the terms and in the order established by the Rules of admission to BIU and the Ministry of Education and Science of the Kyrgyz Republic, subject to the following conditions:",
       "List3": [
         "- provision of all necessary documents;",
         "- successful passing of entrance examinations;",
         "- Registration of the Contract with physical and (or) legal entities",
         "- payment of the contract amount."
       ],
-      "TextBlack": "Enrollment of foreign citizens in BMMI is formalized by the order of the Rector"
+      "TextBlack": "Enrollment of foreign citizens in BIU is formalized by the order of the Rector"
     },
     "Docs": {
       "Upper": {
@@ -5202,7 +5246,7 @@
     },
     "Appl": {
       "Title": "APPLY FOR ADMISSION",
-      "Text": "BMMI is looking for candidates from around the world who want a quality medical education.Training in the specialty \"Medicine\" is conducted by the specialist programs and lasts 5 years.The graduate is awarded the qualification \"Physician\"",
+      "Text": "BIU is looking for candidates from around the world who want a quality medical education.Training in the specialty \"Medicine\" is conducted by the specialist programs and lasts 5 years.The graduate is awarded the qualification \"Physician\"",
       "TitleBot": "Consultation with the admissions committee"
     },
     "AdmissionOffice": {
@@ -5293,11 +5337,11 @@
       "Hero": {
         "Eyebrow": "Applicants",
         "Title": "Visa",
-        "Description": "Information for international students on obtaining and extending a student visa for studying at BMMI."
+        "Description": "Information for international students on obtaining and extending a student visa for studying at BIU."
       },
       "VisaType": {
         "Title": "Student Visa Type “S”",
-        "Description": "International students studying at BMMI must obtain a student visa type “S”. The student visa is issued for study purposes for up to 90 calendar days, with subsequent extension."
+        "Description": "International students studying at BIU must obtain a student visa type “S”. The student visa is issued for study purposes for up to 90 calendar days, with subsequent extension."
       },
       "PrimaryVisa": {
         "Title": "Documents for obtaining the initial visa",
@@ -5327,7 +5371,7 @@
         "Description": "The following documents must be submitted for visa extension.",
         "Items": [
           "Valid passport",
-          "Copy of the agreement between the student and BMMI",
+          "Copy of the agreement between the student and BIU",
           "Certificate of tuition payment",
           "Medical insurance",
           "Medical certificate 086/u",
@@ -5338,7 +5382,7 @@
       },
       "Deadline": {
         "Title": "Application deadline",
-        "Description": "The visa extension application should be submitted 30 days before the visa expiration date. In case of late submission, a violation protocol must be obtained at the police station and submitted to the BMMI International Department."
+        "Description": "The visa extension application should be submitted 30 days before the visa expiration date. In case of late submission, a violation protocol must be obtained at the police station and submitted to the BIU International Department."
       },
       "WorkWarning": {
         "Title": "Employment under a student visa is prohibited",
@@ -5346,7 +5390,7 @@
       },
       "Contact": {
         "Title": "Contact email",
-        "Description": "For all visa-related questions, please contact the BMMI International Relations Department."
+        "Description": "For all visa-related questions, please contact the BIU International Relations Department."
       }
     },
     "Rebuild": {
@@ -5421,6 +5465,15 @@
         "ContactText": "For questions about admission and educational programs, please use the university contact page.",
         "ContactButton": "University contacts",
         "ArchiveTitle": "Admissions Office reports"
+      },
+      "Photos": {
+        "Title": "Life at BIU",
+        "Description": "Explore the learning environment and student activities.",
+        "Campus": "University building",
+        "Library": "Library",
+        "Study": "Classes",
+        "Life": "Student events",
+        "More": "Explore student life"
       }
     }
   },
@@ -5962,7 +6015,7 @@
       "Department": {
         "Hero": {
           "Title": "Department of General Education and Medical Disciplines",
-          "Description": "The department brings together teachers of general education and medical disciplines involved in academic, methodological, and organizational work of the institute."
+          "Description": "The department brings together teachers of general education and medical disciplines involved in academic, methodological, and organizational work of the University."
         },
         "Unavailable": "Document will be added later",
         "Navigation": {
@@ -6319,9 +6372,9 @@
     "RegulatoryFramework": {
       "OpenButton": "Open",
       "Hero": {
-        "Eyebrow": "Institute",
+        "Eyebrow": "University",
         "Title": "Regulatory Framework",
-        "Description": "This section contains regulatory, organizational, and internal documents of BMMI."
+        "Description": "This section contains regulatory, organizational and internal documents of BIU."
       },
       "Section": {
         "Title": "List of documents",
@@ -6356,7 +6409,7 @@
       "Hero": {
         "Eyebrow": "Best Graduates",
         "Title": "Best Graduates of BIU",
-        "Description": "The pride of the institute and proof of the high quality of medical education.",
+        "Description": "Achievements of medical program graduates.",
         "ImageAlt": "Best graduates of BIU"
       },
       "Statement": {
@@ -6365,7 +6418,7 @@
       "Intro": {
         "Paragraphs": [
           "The best graduates of BIU are specialists who have demonstrated high academic results, strong professional competencies, and an active life position.",
-          "Their achievements, including successfully passing international qualifying examinations such as FMGE, BMDC, and others, confirm the high level of training and competitiveness of the institute’s graduates in the international arena."
+          "Their achievements, including successfully passing international qualifying examinations such as FMGE, BMDC, and others, confirm the high level of training and competitiveness of the University’s graduates in the international arena."
         ],
         "Highlight": "We are proud of our graduates!"
       },
@@ -6376,13 +6429,14 @@
       },
       "Cards": {
         "Title": "Our Graduates",
-        "Description": "Graduate photos are currently displayed. Personal information will be added later.",
+        "Description": "Congratulatory posters and qualifying examination results. Select a card to view the image.",
         "PlaceholderName": "Graduate",
         "PlaceholderDescription": "Graduate information will be added soon.",
         "ImageAlt": "Graduate photo",
         "Badge": "Profile updating",
         "ViewButton": "Open",
-        "Mark": "Marks obtained:"
+        "Mark": "Marks obtained:",
+        "Qualified": "Qualifying examination passed"
       }
     },
     "Questionnaire": {
@@ -6399,7 +6453,7 @@
       },
       "Intro": {
         "Title": "Feedback from graduates and employers",
-        "Description": "The questionnaire helps the institute analyze the quality of specialist training, maintain communication with graduates, and consider employers’ feedback."
+        "Description": "The questionnaire helps the University analyze the quality of specialist training, maintain communication with graduates, and consider employers’ feedback."
       },
       "Cards": {
         "Graduates": {
@@ -6439,7 +6493,7 @@
           "During 2024–2026, 185 students successfully completed their studies at Bishkek International University. Of them, 182 were citizens of the Republic of India, 2 were citizens of the Republic of Pakistan, and 1 was a citizen of the Republic of Bangladesh.",
           "For the 2024–2025 academic years, out of 156 graduates, 45 graduates who were citizens of the Republic of India successfully passed the national FMGE examination and received the relevant certificates.",
           "Additionally, 1 graduate who was a citizen of the Republic of Bangladesh successfully passed the national BMDC examination.",
-          "In 2026, 29 graduates completed their studies in the winter graduation cohort and are currently preparing documents for registration for the national FMGE examination scheduled for June 2026."
+          "The winter 2026 cohort comprised 29 graduates. The report stated that they were preparing documents for FMGE registration in June 2026. More recent results are not yet available."
         ],
         "Highlights": [
           {
@@ -6456,7 +6510,7 @@
           },
           {
             "Value": "29",
-            "Label": "winter 2026 graduates are preparing for FMGE registration"
+            "Label": "graduates in the winter 2026 cohort"
           }
         ]
       },
@@ -6469,7 +6523,7 @@
           "Completion of internship or practical training",
           "Subsequent employment in the specialty"
         ],
-        "Final": "The institute supports graduates at all stages of their professional development."
+        "Final": "The University supports graduates at all stages of their professional development."
       },
       "Statistics": {
         "Title": "Statistics",
@@ -6509,7 +6563,7 @@
             {
               "Year": "2026 — winter graduation",
               "Total": "29",
-              "Passed": "registration in June 2026",
+              "Passed": "No updated data",
               "Percent": "-"
             }
           ]
@@ -6545,7 +6599,7 @@
       "Eyebrow": "Professional path",
       "Title": "Graduate relations and education quality development",
       "Paragraphs": [
-        "This section brings together BIU graduates and supports ongoing interaction with the institute, reflecting their professional development and achievements.",
+        "This section brings together BIU graduates and supports ongoing interaction with the University, reflecting their professional development and achievements.",
         "Here you can find the best graduates, feedback forms, and employment analysis results aimed at improving the educational process and the quality of specialist training."
       ]
     },
@@ -6574,13 +6628,18 @@
     },
     "Gallery": {
       "Title": "We are proud of our graduates",
-      "Description": "The best BIU graduates are specialists who have demonstrated strong academic results, professional competencies, and an active life position.",
+      "Description": "Photographs of graduation events and diploma ceremonies.",
       "ImageAlt": "Photos of BIU graduates"
     },
     "BottomCta": {
       "Title": "Our graduates",
-      "Description": "Their achievements, including successful completion of international qualification exams such as FMGE, BMDC, and others, confirm the high level of training at the institute.",
+      "Description": "Their achievements, including successful completion of international qualification exams such as FMGE, BMDC, and others, confirm the high level of training at the University.",
       "Button": "Open section"
+    },
+    "Cohorts": {
+      "Title": "Five graduation cohorts",
+      "Description": "Data from the previously published 2024–2026 report.",
+      "CountLabel": "graduates"
     }
   },
   "Clinic": {
@@ -6619,7 +6678,7 @@
           "All types of clinical clerkships: educational, production, and pre-graduate practice.",
           "Bedside practical training in clinical disciplines.",
           "Internal academic mobility of students.",
-          "Complex surgical procedures performed with the participation of the institute’s teaching staff."
+          "Complex surgical procedures performed with the participation of the University’s teaching staff."
         ]
       },
       "BottomCards": {
@@ -6689,7 +6748,7 @@
       },
       "Intro": {
         "Title": "BIU Academic Mobility",
-        "Description": "Academic mobility is implemented in accordance with the institute’s strategic goals, internal regulatory documents, and cooperation agreements with medical organizations, universities, and foreign partners."
+        "Description": "Academic mobility is implemented in accordance with the University’s strategic goals, internal regulatory documents, and cooperation agreements with medical organizations, universities, and foreign partners."
       },
       "Blocks": {
         "Clinical": {
@@ -6751,7 +6810,7 @@
       },
       "Intro": {
         "Title": "BIU Educational Program",
-        "Description": "The institute implements an educational program in specialty 560001 “General Medicine”, aimed at training highly qualified specialists in the field of medicine."
+        "Description": "The University implements an educational program in specialty 560001 “General Medicine”, aimed at training highly qualified specialists in the field of medicine."
       },
       "Facts": {
         "Specialty": {
@@ -7027,8 +7086,8 @@
     "Main": {
       "Hero": {
         "Eyebrow": "International Cooperation",
-        "Title": "BMMI International Cooperation",
-        "Description": "BMMI actively develops international partnerships with leading foreign universities, clinics, research centers, and medical organizations worldwide."
+        "Title": "BIU International Cooperation",
+        "Description": "BIU actively develops international partnerships with leading foreign universities, clinics, research centers, and medical organizations worldwide."
       },
       "MoreButton": "Learn more",
       "Cards": {
@@ -7050,8 +7109,8 @@
         }
       },
       "Cta": {
-        "Title": "BMMI continues to expand the geography of international cooperation",
-        "Description": "The institute strengthens partnerships with educational and medical institutions in Europe, Asia, and other countries around the world.",
+        "Title": "BIU continues to expand the geography of international cooperation",
+        "Description": "The University strengthens partnerships with educational and medical institutions in Europe, Asia, and other countries around the world.",
         "Button": "View partners"
       }
     },
@@ -7114,13 +7173,13 @@
           "Result": "The cooperation strengthens scientific and educational ties between BMMI and Astrakhan State Medical University."
         }
       ],
-      "BottomText": "BMMI continues to expand the geography of its international cooperation by strengthening partnership relations with educational and medical institutions in Europe, Asia, and other countries around the world.",
+      "BottomText": "BIU continues to expand the geography of its international cooperation by strengthening partnership relations with educational and medical institutions in Europe, Asia, and other countries around the world.",
       "MedicalClinicalCooperation": {
         "BackButton": "Back to section",
         "Hero": {
           "Eyebrow": "International Cooperation",
           "Title": "Medical and Clinical Cooperation",
-          "Description": "BMMI develops cooperation with foreign clinics to exchange experience, implement joint projects, and expand opportunities for medical care."
+          "Description": "BIU develops cooperation with foreign clinics to exchange experience, implement joint projects, and expand opportunities for medical care."
         },
         "Partner": {
           "Label": "Partner",
@@ -7154,7 +7213,7 @@
         "Hero": {
           "Eyebrow": "International Cooperation",
           "Title": "Preparation for International Exams",
-          "Description": "BMMI, together with international partners, implements training programs for graduates preparing for licensing examinations for medical specialists."
+          "Description": "BIU, together with international partners, implements training programs for graduates preparing for licensing examinations for medical specialists."
         },
         "Partner": {
           "Label": "Partner",
@@ -7171,7 +7230,7 @@
             "Preparation for international medical licensing examinations",
             "Academic and methodological support for students"
           ],
-          "Result": "Cooperation with DBMCI increases the competitiveness of BMMI graduates in the international medical education market and expands opportunities for professional development abroad."
+          "Result": "Cooperation with DBMCI increases the competitiveness of BIU graduates in the international medical education market and expands opportunities for professional development abroad."
         }
       }
     },
@@ -7181,7 +7240,7 @@
       "Hero": {
         "Eyebrow": "International Cooperation",
         "Title": "Academic Mobility",
-        "Description": "Academic mobility is one of BMMI’s priority development areas and is aimed at integrating the institute into the international educational space."
+        "Description": "Academic mobility is one of BIU’s priority development areas and is aimed at integrating the University into the international educational space."
       },
       "Stats": [
         {
@@ -7199,7 +7258,7 @@
       ],
       "Faculty": {
         "Title": "Faculty Academic Mobility",
-        "Description": "BMMI provides outgoing academic mobility opportunities for its faculty members.",
+        "Description": "BIU provides outgoing academic mobility opportunities for its faculty members.",
         "ParticipationTitle": "Faculty members participate in:",
         "ParticipationItems": [
           "International scientific and practical conferences",
@@ -7233,16 +7292,16 @@
         "Cards": {
           "Clinical": {
             "Title": "Rotational / Clinical Mobility",
-            "Description": "BMMI students undergo clinical practice in 11 partner medical organizations in Bishkek.",
+            "Description": "BIU students undergo clinical practice in 11 partner medical organizations in Bishkek.",
             "Items": [
               "Chui-Bishkek Tuberculosis Control Center",
               "Republican Center for Psychiatry and Narcology",
-              "State and private partner medical organizations of BMMI"
+              "State and private partner medical organizations of BIU"
             ]
           },
           "Internal": {
             "Title": "Internal Academic Mobility",
-            "Description": "Internal mobility is implemented through practical training at BMMI’s own clinical departments.",
+            "Description": "Internal mobility is implemented through practical training at BIU’s own clinical departments.",
             "Items": [
               "BMMI Clinic",
               "Institute of Maternity Medical Center"
@@ -7250,11 +7309,11 @@
           },
           "ShortTerm": {
             "Title": "Short-Term Academic Mobility",
-            "Description": "BMMI students participate in international and republican olympiads, scientific and practical conferences, seminars, trainings, educational and research projects."
+            "Description": "BIU students participate in international and republican olympiads, scientific and practical conferences, seminars, trainings, educational and research projects."
           },
           "Online": {
             "Title": "Online and Blended Mobility",
-            "Description": "BMMI develops digital formats of international educational interaction, including webinars, online lectures, virtual conferences, and events with foreign experts."
+            "Description": "BIU develops digital formats of international educational interaction, including webinars, online lectures, virtual conferences, and events with foreign experts."
           }
         }
       },
@@ -7271,8 +7330,8 @@
     "Main": {
       "Hero": {
         "Eyebrow": "Student Life",
-        "Title": "BMMI is not only about studying, but also about an active student environment",
-        "Description": "Student life at BMMI brings together study, practice, research, sports, cultural activities, and student self-governance.",
+        "Title": "BIU is not only about studying, but also about an active student environment",
+        "Description": "Student life at BIU brings together study, practice, research, sports, cultural activities, and student self-governance.",
         "Button": "View sections"
       },
       "SectionsTitle": "Sections",
@@ -7301,7 +7360,7 @@
         },
         "StudentSenate": {
           "Title": "Student Senate",
-          "Description": "Student self-governance, initiatives, and active participation in institute life."
+          "Description": "Student self-governance, initiatives, and active participation in university life."
         }
       },
       "Stats": [
@@ -7327,7 +7386,7 @@
         }
       ],
       "Cta": {
-        "Title": "Student life at BMMI is an opportunity for everyone to unlock their potential!",
+        "Title": "Student life at BIU is an opportunity for everyone to unlock their potential!",
         "Button": "Learn more",
         "Href": "/student-life/study"
       }
@@ -7358,7 +7417,7 @@
       },
       "Gallery": {
         "Eyebrow": "Photo Gallery",
-        "Title": "Study at BMMI",
+        "Title": "Study at BIU",
         "VideoButton": "Watch video",
         "VideoHref": "#",
         "ShowMoreButton": "Show more",
@@ -7396,7 +7455,7 @@
         }
       ],
       "Cta": {
-        "Title": "Student life at BMMI is an opportunity for everyone to unlock their potential!",
+        "Title": "Student life at BIU is an opportunity for everyone to unlock their potential!",
         "Button": "Learn more",
         "Href": "/student-life",
         "Items": [
@@ -7433,7 +7492,7 @@
       "Hero": {
         "Eyebrow": "Student Life",
         "Title": "Student Senate",
-        "Description": "The Student Senate brings active students together, supports initiatives, and contributes to the development of student life at the institute."
+        "Description": "The Student Senate brings active students together, supports initiatives, and contributes to the development of student life at the University."
       },
       "Leaders": {
         "Eyebrow": "Senate Leadership",
@@ -7454,15 +7513,15 @@
       "Gallery": {
         "Eyebrow": "Photo Gallery",
         "Title": "Student Senate Members",
-        "Description": "Students who take part in institute life and help develop the student community."
+        "Description": "Students who take part in university life and help develop the student community."
       },
       "Cta": {
-        "Title": "The Student Senate is a space for initiative, leadership, and participation in BMMI life.",
+        "Title": "The Student Senate is a space for initiative, leadership, and participation in BIU life.",
         "Button": "Back to student life",
         "Href": "/student-life",
         "Items": [
           "Support for student initiatives",
-          "Participation in organizing events and institute life"
+          "Participation in organizing events and university life"
         ]
       }
     },
@@ -7471,7 +7530,7 @@
       "Hero": {
         "Eyebrow": "Student Life",
         "Title": "Sports",
-        "Description": "BMMI students participate in sports events, develop team spirit, support a healthy lifestyle, and represent the institute at interuniversity tournaments."
+        "Description": "BIU students participate in sports events, develop team spirit, support a healthy lifestyle, and represent the University at interuniversity tournaments."
       },
       "Stats": [
         {
@@ -7525,7 +7584,7 @@
       "Hero": {
         "Eyebrow": "Student Life",
         "Title": "Educational Guidance",
-        "Description": "This section contains plans, reports, and orders related to educational guidance and curator activities at BMMI."
+        "Description": "This section contains plans, reports, and orders related to educational guidance and curator activities at BIU."
       },
       "Stats": {
         "Sections": "sections",
@@ -7553,7 +7612,7 @@
       "Hero": {
         "Eyebrow": "Scientific Activities",
         "Title": "Clubs",
-        "Description": "As part of extracurricular activities, BMMI runs a Chess Club aimed at developing students’ intellectual abilities, logical and strategic thinking."
+        "Description": "As part of extracurricular activities, BIU runs a Chess Club aimed at developing students’ intellectual abilities, logical and strategic thinking."
       },
       "Goal": {
         "Title": "Club goal",
@@ -7637,7 +7696,7 @@
   },
   "Contacts": {
     "Title": "Contact Information",
-    "SubTitle": "Institute location:",
+    "SubTitle": "University location:",
     "Address": "Shabdan Baatyra 128, Bishkek, Kyrgyzstan",
     "MainMapURL": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d786.8781508343724!2d74.63966360206808!3d42.874687990738906!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x389eb7a7fce4c685%3A0x31149def953060d4!2zNCDQv9GA0L7RgdC_LiDQp9GD0LksINCR0LjRiNC60LXQug!5e0!3m2!1sen!2skg!4v1660304344761!5m2!1sen!2skg",
     "PartnersTitle": "Official India officess",
@@ -7704,6 +7763,147 @@
     "Tabs": {
       "Main": "Main page",
       "Presentations": "Presentations"
+    }
+  },
+  "AuditPages": {
+    "students/documents": {
+      "title": "Student documents",
+      "description": "Academic documents, syllabi, regulations and practice programs are available in the relevant sections.",
+      "links": [
+        {
+          "href": "/students/academic-questions/",
+          "label": "Academic issues"
+        },
+        {
+          "href": "/students/academic-process/",
+          "label": "Academic process"
+        },
+        {
+          "href": "/students/curriculum/",
+          "label": "5-year curriculum"
+        },
+        {
+          "href": "/students/practice/",
+          "label": "Internship"
+        }
+      ],
+      "more": "Learn more"
+    },
+    "students/dormitory": {
+      "title": "Dormitory",
+      "description": "Please contact the University for room availability, accommodation conditions and check-in details.",
+      "links": [
+        {
+          "href": "/contacts/",
+          "label": "Contacts"
+        }
+      ],
+      "more": "Learn more"
+    },
+    "students/practice/stages": {
+      "title": "Practice Stages",
+      "description": "The program is structured step-by-step — from basic medical skills to full participation in a doctor’s work, ensuring consistent development of professional competencies at every stage.",
+      "links": [
+        {
+          "href": "/students/practice/programs/",
+          "label": "Practice Programs"
+        },
+        {
+          "href": "/students/practice/",
+          "label": "Internship"
+        }
+      ],
+      "more": "Learn more"
+    },
+    "students/practice/bases": {
+      "title": "Practice Bases",
+      "description": "Educational and clinical practice is conducted at BIU simulation labs and at clinical bases of partner medical institutions.",
+      "links": [
+        {
+          "href": "/students/practice/agreements/",
+          "label": "Agreement"
+        },
+        {
+          "href": "/students/practice/",
+          "label": "Internship"
+        }
+      ],
+      "more": "Learn more"
+    },
+    "scientific-activities/conferences": {
+      "title": "Conferences",
+      "description": "Additional materials will be published when available.",
+      "links": [
+        {
+          "href": "/scientific-activities/research-work/",
+          "label": "Research work"
+        },
+        {
+          "href": "/scientific-activities/publications/",
+          "label": "Publications"
+        }
+      ],
+      "more": "Learn more"
+    },
+    "scientific-activities/grants": {
+      "title": "Grants",
+      "description": "Additional materials will be published when available.",
+      "links": [
+        {
+          "href": "/scientific-activities/research-work/",
+          "label": "Research work"
+        },
+        {
+          "href": "/contacts/",
+          "label": "Contacts"
+        }
+      ],
+      "more": "Learn more"
+    },
+    "international/joint-programs": {
+      "title": "Joint programs",
+      "description": "Additional materials will be published when available.",
+      "links": [
+        {
+          "href": "/international/partner-universities/",
+          "label": "Partner universities"
+        },
+        {
+          "href": "/international/academic-mobility/",
+          "label": "Academic mobility"
+        }
+      ],
+      "more": "Learn more"
+    },
+    "student-life/student-research-project": {
+      "title": "Student Research Project",
+      "description": "Student participation in conferences, projects, and research initiatives.",
+      "links": [
+        {
+          "href": "/scientific-activities/research-work/",
+          "label": "Research work"
+        },
+        {
+          "href": "/scientific-activities/publications/",
+          "label": "Publications"
+        },
+        {
+          "href": "/scientific-activities/conferences/",
+          "label": "Conferences"
+        }
+      ],
+      "more": "Learn more"
+    },
+    "student-life/cultural-events": {
+      "title": "Cultural events",
+      "description": "Celebrations, creative meetings, and events that bring students together.",
+      "links": [
+        {
+          "href": "/student-life/",
+          "label": "Student life"
+        }
+      ],
+      "more": "Learn more"
     }
   }
 }

@@ -41,9 +41,7 @@ export async function generateMetadata({
       description: t("description"),
       images: [
         {
-          url: `${baseUrl}/images/og-image.jpg`,
-          width: 1200,
-          height: 630,
+          url: `${baseUrl}/images/home-page/car2.png`,
           alt: t("title"),
         },
       ],
@@ -53,7 +51,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: t("title"),
       description: t("description"),
-      images: [`${baseUrl}/images/og-image.jpg`],
+      images: [`${baseUrl}/images/home-page/car2.png`],
     },
     robots: {
       index: true,

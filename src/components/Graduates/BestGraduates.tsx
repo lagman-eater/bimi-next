@@ -64,11 +64,6 @@ export default function BestGraduates({ messages, lang }: BestGraduatesProps) {
       image: "/images/graduates/WhatsApp Image 2026-05-05 at 12.26.36 (3).jpeg",
     },
     {
-      name: "Riya Chaudhary",
-      description: "151",
-      image: "/images/graduates/WhatsApp Image 2026-05-05 at 12.26.36 (4).jpeg",
-    },
-    {
       name: "Dr. Kuldeep",
       description: "196",
       image: "/images/graduates/WhatsApp Image 2026-05-05 at 12.26.36 (5).jpeg",
@@ -83,71 +78,6 @@ export default function BestGraduates({ messages, lang }: BestGraduatesProps) {
       description: "-",
       image: "/images/graduates/WhatsApp Image 2026-05-05 at 12.26.36 (7).jpeg",
     },
-    // {
-    //   name: "BMMI Graduate",
-    //   description: "не указаны",
-    //   image: "/images/graduates/WhatsApp Image 2026-05-05 at 12.26.36 (8).jpeg",
-    // },
-    {
-      name: "Ganeshank",
-      description: "162",
-      image: "/images/graduates/WhatsApp Image 2026-05-05 at 09.42.06.jpeg",
-    },
-    {
-      name: "Gulam Moiuddin",
-      description: "158",
-      image: "/images/graduates/ВЫПУСК1.png",
-    },
-    // {
-    //   name: "Dr. Akash Singh",
-    //   description: "не указаны",
-    //   image: "/images/graduates/WhatsApp Image 2026-05-05 at 09.40.49 (1).jpeg",
-    // },
-    // {
-    //   name: "Dr. Abhishek Sharma",
-    //   description: "не указаны",
-    //   image: "/images/graduates/WhatsApp Image 2026-05-05 at 09.40.49 (2).jpeg",
-    // },
-    {
-      name: "Anil Kumar Samota",
-      description: "162",
-      image: "/images/graduates/WhatsApp Image 2026-05-05 at 09.40.49 (3).jpeg",
-    },
-    // {
-    //   name: "Kiran Kumar",
-    //   description: "не указаны",
-    //   image: "/images/graduates/WhatsApp Image 2026-05-05 at 09.40.49.jpeg",
-    // },
-    {
-      name: "Aditya Kumar",
-      description: "223",
-      image: "/images/graduates/WhatsApp Image 2026-05-05 at 09.40.50 (1).jpeg",
-    },
-    {
-      name: "Harsh Gautam",
-      description: "210",
-      image: "/images/graduates/WhatsApp Image 2026-05-05 at 09.40.50 (2).jpeg",
-    },
-    // {
-    //   name: "Shakil Hosen",
-    //   description: "-",
-    //   image: "/images/graduates/WhatsApp Image 2026-05-05 at 09.40.50 (3).jpeg",
-    // },
-    {
-      name: "Aashish",
-      description: "156",
-      image: "/images/graduates/WhatsApp Image 2026-05-05 at 09.40.50 (4).jpeg",
-    },
-    {
-      name: "Ritvik Jain",
-      description: "164",
-      image: "/images/graduates/WhatsApp Image 2026-05-05 at 09.40.50 (5).jpeg",
-    },
-    {
-      name: "Madireddy Pooja Sri",
-      description: "161",
-      image: "/images/graduates/WhatsApp Image 2026-05-05 at 09.40.50.jpeg",
-    },
     {
       name: "Dr. Ujjawal Kumar",
       description: "161",
@@ -159,7 +89,7 @@ export default function BestGraduates({ messages, lang }: BestGraduatesProps) {
     id: index + 1,
     image: encodeURI(graduate.image),
     name: graduate.name,
-    description: dict.Cards.Mark + ' ' + graduate.description,
+    description: graduate.description === "-" ? dict.Cards.Qualified : `${dict.Cards.Mark} ${graduate.description}`,
   }));
 
   const galleryImages = galleryImagesRaw.map((src) => encodeURI(src));
@@ -328,12 +258,12 @@ export default function BestGraduates({ messages, lang }: BestGraduatesProps) {
                 className="group rounded-[1.75rem] border border-border bg-background p-6 text-center shadow-sm transition-all duration-200 hover:-translate-y-1 hover:border-primary/30 hover:bg-primary/5 hover:shadow-md"
               >
                 <div className="mb-5 flex justify-center">
-                  <div className="relative h-28 w-28 overflow-hidden rounded-full border-4 border-primary/10 bg-primary/5 shadow-sm">
+                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-xl bg-primary/5">
                     <Image
                       src={graduate.image}
                       alt={graduate.name}
                       fill
-                      className="object-cover object-center transition-transform duration-300 group-hover:scale-105"
+                      className="object-contain transition-transform duration-300 group-hover:scale-105"
                     />
                   </div>
                 </div>

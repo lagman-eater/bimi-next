@@ -1,12 +1,11 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
+import Link from "next/link";
+import ProgramsCatalog from "../Abiturients/ProgramsCatalog";
 import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Autoplay } from "swiper/modules";
-import dynamic from "next/dynamic";
-import AOS from "aos";
-import { PlayCircle } from "lucide-react";
+import { Navigation, Pagination, A11y } from "swiper/modules";
 import NewsList from "../News/NewsList";
 
 import "swiper/css";
@@ -14,12 +13,6 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 import "aos/dist/aos.css";
 
-import styles from "./HomePageMain.module.css";
-
-const GeneralMedicineCarousel = dynamic(
-  () => import("./GeneralMedicineCarousel"),
-  { ssr: false }
-);
 
 export default function HomePageMain({
   messages,
@@ -28,11 +21,8 @@ export default function HomePageMain({
   messages: any;
   lang: "en" | "ru" | "kg";
 }) {
-  const prevRef = useRef<HTMLDivElement>(null);
-  const nextRef = useRef<HTMLDivElement>(null);
 
   const dict = messages.HomePageMain;
-  const slideSuffix = lang === "en" ? "Eng" : "Ru";
 
   const mainVideoSrc =
     lang === "ru"
@@ -104,7 +94,7 @@ export default function HomePageMain({
     },
     {
       label: dict.Upper.List.Item2,
-      href: `/${lang}/abiturients/rules-for-docs`,
+      href: `/${lang}/abiturients/`,
     },
     {
       label: dict.Upper.List.Item3,
@@ -137,95 +127,91 @@ export default function HomePageMain({
 
   return (
     <>
-      <div className="relative lg:min-h-[300px]">
-        <Swiper
-          className={`${styles.mySwiper} swiper`}
-          modules={[Navigation, Autoplay]}
-          speed={1000}
-          slidesPerView={1}
-          spaceBetween={0}
-          loop={true}
-          autoplay={{
-            delay: 4000,
-            disableOnInteraction: false,
-          }}
-          navigation={{
-            prevEl: prevRef.current,
-            nextEl: nextRef.current,
-          }}
-          onBeforeInit={(swiper) => {
-            if (
-              typeof swiper.params.navigation === "object" &&
-              swiper.params.navigation !== null
-            ) {
-              swiper.params.navigation.prevEl = prevRef.current;
-              swiper.params.navigation.nextEl = nextRef.current;
-            }
-          }}
-          data-aos="fade-down"
-          data-aos-duration="500"
-          data-aos-delay="200"
-        >
-          <SwiperSlide>
-            <Image
-              src={`/images/1Slide${slideSuffix}.png`}
-              alt="BIU slide"
-              width={1200}
-              height={500}
-              className="h-full w-full object-cover transition-opacity duration-200"
-              priority
-            />
-          </SwiperSlide>     
-
-          <SwiperSlide>
-            <Image
-              src={`/images/3Slide${slideSuffix}.png`}
-              alt="BIU admission slide"
-              width={1200}
-              height={500}
-              className="h-full w-full object-cover transition-opacity duration-200"
-              priority
-            />
-          </SwiperSlide>
-
-          <div ref={nextRef} className="swiper-button-next">
-            <Image
-              src="/images/slider-btn-right.png"
-              alt="Next"
-              width={27}
-              height={44}
-            />
-          </div>
-
-          <div ref={prevRef} className="swiper-button-prev">
-            <Image
-              src="/images/slider-btn-left.png"
-              alt="Previous"
-              width={27}
-              height={44}
-            />
-          </div>
-        </Swiper>
-
-        <div
-          className="absolute bottom-[-52px] left-0 z-10 hidden w-full justify-center lg:flex"
-          data-aos="fade-down"
-          data-aos-duration="500"
-          data-aos-delay="300"
-        >
+      <section className="bg-[#0F2149]">
+          <Swiper
+            modules={[Navigation, Pagination, A11y]}
+            navigation
+            pagination={{ clickable: true }}
+            a11y={{
+              prevSlideMessage: dict.Visual.Previous,
+              nextSlideMessage: dict.Visual.Next,
+              paginationBulletMessage: dict.Visual.GoToSlide,
+            }}
+            className="[--swiper-navigation-color:white] [--swiper-pagination-color:white] [--swiper-pagination-bullet-inactive-color:white]"
+          >
+            {[
+              {
+                src: "/images/home-page/car2.png",
+                href: "/university/about/",
+              },
+              {
+                src: "/images/home-page/car1.png",
+                href: "/abiturients/programs/",
+              },
+              {
+                src: "/images/home-page/insNewsGrid1.png",
+                href: "/student-life/",
+              },
+              {
+                src: "/images/graduates/_MG_7953.jpg",
+                href: "/graduates/",
+              },
+            ].map(({ src, href }, index) => {
+              const slide = dict.Visual.Slides[index];
+              const Heading = index === 0 ? "h1" : "h2";
+  
+              return (
+                <SwiperSlide key={href}>
+                  <div className="relative isolate grid min-h-[520px] items-center overflow-hidden px-12 py-16 text-white sm:px-20 lg:min-h-[580px]">
+                    <Image
+                      src={src}
+                      alt=""
+                      fill
+                      priority={index === 0}
+                      sizes="100vw"
+                      className="object-cover"
+                    />
+  
+                    <div className="absolute inset-0 bg-gradient-to-r from-[#0F2149]/95 via-[#0F2149]/80 to-[#0F2149]/40" />
+  
+                    <div className="relative mx-auto w-full max-w-7xl">
+                      <p className="mb-5 text-sm font-semibold uppercase tracking-widest text-blue-100">
+                        {dict.Visual.Eyebrow}
+                      </p>
+  
+                      <Heading className="max-w-3xl text-3xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">
+                        {slide.Title}
+                      </Heading>
+  
+                      <p className="mt-5 max-w-2xl text-base leading-8 text-white/90 sm:text-xl">
+                        {slide.Description}
+                      </p>
+  
+                      <Link
+                        href={"/" + lang + href}
+                        className="mt-8 inline-flex rounded-xl bg-white px-6 py-3 font-bold text-[#304C9C] hover:bg-blue-50"
+                      >
+                        {slide.Button}
+                      </Link>
+                    </div>
+                  </div>
+                </SwiperSlide>
+              );
+            })}
+          </Swiper>
+        </section>
+  
+        <div className="bg-[#F3F7FD] py-6">
           {renderButtons()}
         </div>
-      </div>
-
-      <section className="bg-gradient-to-b from-primary/5 via-background to-background px-4 py-16 md:py-20">
+  
+        <section className="bg-gradient-to-b from-primary/5 via-background to-background px-4 py-16 md:py-20">
         <div className="container mx-auto">
           <div className="grid items-center gap-10 lg:grid-cols-[0.95fr_1.05fr]">
             <div className="order-2 lg:order-1">
-              <div className="block lg:hidden">{renderButtons()}</div>
-
-              <h1 className="text-4xl font-extrabold tracking-tight text-foreground md:text-5xl">
+              <h2 className="text-4xl font-extrabold tracking-tight text-foreground md:text-5xl">
                 {dict.Middle.Title}
-              </h1>
+              </h2>
 
               <div className="mt-6 space-y-5 text-base leading-8 text-muted-foreground">
                 <p>{dict.Middle.Text1}</p>
@@ -294,82 +280,14 @@ export default function HomePageMain({
         </div>
       </section> */}
 
-      <section className="w-full bg-[#F0F4FA] bg-[url('/images/third-slide-bg.png')] bg-center bg-no-repeat bg-[length:20%_24%] py-10">
-        <div className="px-4 sm:px-10">
-          <div
-            className="col-12 mb-8"
-            data-aos="fade-down"
-            data-aos-duration="500"
-            data-aos-delay="300"
-          >
-            <h1 className="ml-2 font-[PT_Serif] text-[30px] font-bold text-[#023072] sm:ml-6 sm:text-[36px]">
-              {dict.Info.Title1}
-              <br className="hidden sm:block" />
-              {dict.Info.Title2}
-            </h1>
-          </div>
-
-          <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
-            <div
-              data-aos="fade-down"
-              data-aos-duration="500"
-              data-aos-delay="200"
-            >
-              <img
-                src="/images/car1.png"
-                alt="BIMI"
-                className="h-auto w-full rounded-[2rem] shadow-md"
-              />
-            </div>
-
-            <div
-              className="space-y-4 text-justify font-[PT_Sans] text-[16px] leading-7 text-[#3F3F3F] sm:text-[20px]"
-              data-aos="fade-down"
-              data-aos-duration="500"
-              data-aos-delay="200"
-            >
-              <p>{dict.Info.Text1}</p>
-              <p>{dict.Info.Text2}</p>
-              <p>{dict.Info.Text3}</p>
-            </div>
-
-            <div
-              className="space-y-4 text-justify font-[PT_Sans] text-[16px] leading-7 text-[#3F3F3F] sm:text-[20px]"
-              data-aos="fade-down"
-              data-aos-duration="500"
-              data-aos-delay="0"
-            >
-              <p>{dict.Info.Text4}</p>
-              <p>{dict.Info.Text5}</p>
-            </div>
-
-            <div
-              data-aos="fade-down"
-              data-aos-duration="500"
-              data-aos-delay="0"
-            >
-              <img
-                src="/images/car3.png"
-                alt="BIMI"
-                className="h-auto w-full rounded-[2rem] shadow-md"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section
-        className="w-full bg-[#F0F4FA] py-12"
-        data-aos="fade-down"
-        data-aos-duration="500"
-        data-aos-delay="300"
-      >
-        <div className="mx-auto px-4 sm:px-10">
-          <GeneralMedicineCarousel />
-        </div>
-      </section>
-
-      <section
+      <section className="bg-[#F3F7FD] px-4 py-16 sm:px-6 lg:py-20">
+          <ProgramsCatalog
+            lang={lang}
+            data={messages.Abiturients.Rebuild.Programs}
+          />
+        </section>
+  
+        <section
         className="w-full bg-white"
         data-aos="fade-up"
         data-aos-duration="500"
@@ -402,7 +320,7 @@ export default function HomePageMain({
             </p>
 
             <a
-              href={`/${lang}/abiturients/rules-for-docs`}
+              href={`/${lang}/abiturients/`}
               className="inline-flex h-[50px] w-[220px] items-center justify-center rounded-[15px] bg-white text-[16px] font-semibold text-[#1C41B0] shadow-[0_4px_20px_rgba(107,139,175,0.25)] transition-all duration-300 hover:bg-[#1C41B0] hover:text-white sm:h-[55px]"
             >
               {dict.Enrollment.More}

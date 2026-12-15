@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import {
   ArrowRight,
   BriefcaseBusiness,
@@ -96,7 +97,27 @@ export default function ProgramsCatalog({
               <span className="pointer-events-none absolute -bottom-7 -right-6 select-none text-[9rem] font-black leading-none text-[#304C9C]/[0.035]">
                 {index}
               </span>
-              <div className="relative flex items-start gap-4">
+              <div
+                  data-program-cover
+                  className={"relative mb-5 flex aspect-[16/7] items-center justify-center overflow-hidden rounded-2xl " + tint}
+                >
+                  {key === "Medicine" ? (
+                    <Image
+                      src={"/images/home-page/car1.png"}
+                      alt={program.Title}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                      className="object-cover"
+                    />
+                  ) : (
+                    <Icon
+                      className="h-16 w-16 opacity-70"
+                      aria-hidden="true"
+                    />
+                  )}
+                </div>
+  
+                <div className="relative flex items-start gap-4">
                 <span
                   className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl ${tint}`}
                 >

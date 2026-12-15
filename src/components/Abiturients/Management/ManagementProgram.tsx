@@ -19,7 +19,7 @@ import {
   WalletCards,
 } from "lucide-react";
 import DocumentPlaceholder from "./DocumentPlaceholder";
-import { Lang, ManagementContent, ManagementProfileSlug } from "../../../../data/management";
+import { Lang, ManagementContent, ManagementProfileSlug } from "@/data/management";
 
 const tabs = ["overview", "profiles", "documents", "resources"] as const;
 type Tab = (typeof tabs)[number];

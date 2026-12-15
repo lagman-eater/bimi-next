@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, BookOpen, BriefcaseBusiness, CheckCircle2, GraduationCap } from "lucide-react";
-import type { Lang, ManagementContent, ManagementProfileSlug } from "@/data/management";
 import DocumentPlaceholder from "./DocumentPlaceholder";
+import { Lang, ManagementContent, ManagementProfileSlug } from "@/data/management";
 
 function ItemList({ items }: { items: string[] }) {
   return (

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ManagementProfile from "@/components/Abiturients/Management/ManagementProfile";
-import { getManagementContent, Lang, ManagementProfileSlug, managementProfileSlugs } from "../../../../../../../data/management";
+import { getManagementContent, Lang, ManagementProfileSlug, managementProfileSlugs } from "@/data/management";
 
 type Params = { lang: Lang; profile: string };
 

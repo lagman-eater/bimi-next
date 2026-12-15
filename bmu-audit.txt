@@ -1,0 +1,365 @@
+Проверено маршрутов: 86
+Проверено исходников: 197
+ВОЗМОЖНЫЕ БИТЫЕ МАРШРУТЫ: 0
+НЕ НАЙДЕНЫ ФАЙЛЫ / РЕГИСТР: 0
+СТАРЫЕ МАРШРУТЫ INSTITUTE: 0
+ДОМЕНЫ — НЕ ЗАМЕНЯТЬ АВТОМАТИЧЕСКИ: 2
+КОНТАКТЫ В КОДЕ: 13
+ТЕКСТЫ ДЛЯ РУЧНОЙ ПРОВЕРКИ: 144
+
+
+=== ВОЗМОЖНЫЕ БИТЫЕ МАРШРУТЫ (0) ===
+
+=== НЕ НАЙДЕНЫ ФАЙЛЫ / РЕГИСТР (0) ===
+
+=== СТАРЫЕ МАРШРУТЫ INSTITUTE (0) ===
+
+=== ДОМЕНЫ — НЕ ЗАМЕНЯТЬ АВТОМАТИЧЕСКИ (2) ===
+bimi.edu.kg
+  src/app/layout.tsx:9
+  src/app/[lang]/layout.tsx:19
+  src/app/[lang]/page.tsx:19
+  src/components/Footer.tsx:70
+  src/components/Footer.tsx:176
+  src/components/Footer.tsx:184
+  src/components/Institute/Administration/Management.tsx:20
+  src/components/Students/TrustBox.tsx:98
+  src/components/Students/TrustBox.tsx:101
+  src/components/Students/TrustBox.tsx:105
+  src/components/Students/TrustBox.tsx:108
+ebilim.bimi.edu.kg
+  src/components/HomePageMain/HomePageMain.tsx:105
+  messages/ru/translation.json:Students.AcademicProcess.ClassSchedule.Href
+  messages/ru/translation.json:Students.ElectronicEducationalResources.Actions.PortalHref
+  messages/en/translation.json:Students.AcademicProcess.ClassSchedule.Href
+  messages/en/translation.json:Students.ElectronicEducationalResources.Actions.PortalHref
+  messages/kg/translation.json:Students.AcademicProcess.ClassSchedule.Href
+  messages/kg/translation.json:Students.ElectronicEducationalResources.Actions.PortalHref
+
+=== КОНТАКТЫ В КОДЕ (13) ===
+tel:${contacts.phone.replace(/[^\d+]/g,
+  src/components/Abiturients/AdmissionOffice.tsx:97
+mailto:${contacts.email}
+  src/components/Abiturients/AdmissionOffice.tsx:105
+tel:${person.phone.replace(/[^\d+]/g,
+  src/components/Abiturients/AdmissionOffice.tsx:300
+mailto:${person.email}
+  src/components/Abiturients/AdmissionOffice.tsx:309
+mailto:${contactEmail}
+  src/components/Abiturients/Visa.tsx:221
+tel:+919870406867
+  src/components/Contacts/Contacts.tsx:62
+  src/components/Contacts/Contacts.tsx:81
+tel:+996997887887
+  src/components/Footer.tsx:138
+tel:+996559905080
+  src/components/Footer.tsx:151
+mailto:bimi.edu.kg@gmail.com
+  src/components/Footer.tsx:176
+  src/components/Students/TrustBox.tsx:98
+mailto:${member.email}
+  src/components/Institute/Administration/Management.tsx:72
+mailto:|tel:)/i.test(href))
+  src/components/StudentLife/StudentLifeStudy.tsx:498
+mailto:|tel:)/i.test(href);
+  src/components/StudentLife/StudentLifeStudy.tsx:506
+mailto:bimi@bimi.edu.kg
+  src/components/Students/TrustBox.tsx:105
+
+=== ТЕКСТЫ ДЛЯ РУЧНОЙ ПРОВЕРКИ (144) ===
+Клиника БММИ
+  messages/ru/translation.json:HeaderNew.HeaderList.Top.Clinic.Title
+Родильный дом «Институт материнства»
+  messages/ru/translation.json:Students.Practice.PracticeAgreements.Items.MotherhoodInstitute.Title
+Договор с Родильным домом «Институт материнства».
+  messages/ru/translation.json:Students.Practice.PracticeAgreements.Items.MotherhoodInstitute.Description
+Учебная дисциплина «Английский язык» является частью основной профессиональной образовательной программы в соответствии с ГОС ВПО КР по специальности Лечебное дело. Обучение иностр
+  messages/ru/translation.json:Students.Curriculum.Content.first.Sem2.7.details.0.description
+Доступна ранее опубликованная схема, файл которой содержит прежнее название БММИ. Обновлённый документ будет размещён после предоставления.
+  messages/ru/translation.json:Institute.InstituteStructure.Document.Description
+Лицензия клиники БММИ
+  messages/ru/translation.json:Institute.TitleDocuments.Items.ClinicLicense.Title
+Лицензия клиники Бишкекского международного медицинского института. Название клиники пока сохраняется.
+  messages/ru/translation.json:Institute.TitleDocuments.Items.ClinicLicense.Description
+Ранее опубликованная стратегия развития БММИ (2024–2028)
+  messages/ru/translation.json:Institute.QualityAssurancePolicy.TopCards.StrategyPdf.Title
+Документы системы менеджмента качества, включая материалы, принятые под прежним названием БММИ.
+  messages/ru/translation.json:Institute.QualityAssurancePolicy.Sections.QualityManagementSystem.Description
+Приказ БММИ о внедрении СМК и стандартов ISO
+  messages/ru/translation.json:Institute.QualityAssurancePolicy.Sections.QualityManagementSystem.Items.ImplementationOrder.Title
+Ранее изданный приказ о внедрении системы менеджмента качества и стандартов ISO в БММИ.
+  messages/ru/translation.json:Institute.QualityAssurancePolicy.Sections.QualityManagementSystem.Items.ImplementationOrder.Description
+Процессная модель СМК БММИ
+  messages/ru/translation.json:Institute.QualityAssurancePolicy.Sections.QualityManagementSystem.Items.ProcessModel.Title
+Ранее опубликованная процессная модель системы менеджмента качества БММИ.
+  messages/ru/translation.json:Institute.QualityAssurancePolicy.Sections.QualityManagementSystem.Items.ProcessModel.Description
+Институт
+  messages/ru/translation.json:Institute.BIU.Main.Title
+  messages/kg/translation.json:Institute.BIU.Main.Title
+Видение Института
+  messages/ru/translation.json:Institute.BIU.Section.Top.Title
+Бишкекского международного медицинского института заключается в подготовке врачей, адаптированных к вызовам меняющегося мира, формирующих ответственное отношение людей к своему здо
+  messages/ru/translation.json:Institute.BIU.Section.Top.Left
+За период 2024–2026 годы в Бишкекском международном медицинском институте успешно завершили обучение 185 студентов, из них 182 — граждане Республики Индии, 2 — граждане Республики 
+  messages/ru/translation.json:Graduates.EmploymentAnalysis.Report.Paragraphs.0
+Собственная учебно-клиническая база Бишкекского международного медицинского института, совмещающая медицинскую помощь населению и практическую подготовку студентов.
+  messages/ru/translation.json:Clinic.About.Hero.Description
+Студенты проходят подготовку на базах собственных клиник института: «Институт материнства» и «Клиника БМУ».
+  messages/ru/translation.json:Education.AcademicMobility.Blocks.Internal.Description
+Преподаватели БМУ проводили занятия в Кыргызском медико-стоматологическом институте, способствуя обмену опытом и повышению качества преподавания.
+  messages/ru/translation.json:Education.AcademicMobility.Blocks.Teachers.Description
+DBMCI — Dr. Bhatia Medical Coaching Institute
+  messages/ru/translation.json:International.PartnerUniversities.InternationalExams.Partner.Title
+  messages/en/translation.json:International.PartnerUniversities.InternationalExams.Partner.Title
+  messages/kg/translation.json:International.PartnerUniversities.InternationalExams.Partner.Title
+Кыргызский медико-стоматологический институт
+  messages/ru/translation.json:International.AcademicMobility.KMSI.Title
+Меморандум о взаимопонимании между БМУ и Кыргызским медико-стоматологическим институтом подписан 6 октября 2025 года. Сотрудничество осуществляется в сфере медицинского образования
+  messages/ru/translation.json:International.AcademicMobility.KMSI.Description
+Медицинский центр «Институт материнства»
+  messages/ru/translation.json:International.AcademicMobility.Students.Cards.Internal.Items.1
+Сектор медико-социального мониторинга Центра анализа и управления рисками общественного здравоохранения Национального института общественного здоровья Министерства здравоохранения 
+  messages/ru/translation.json:HRC.Presentations.Analysis.Paragraphs.0
+BMMI Clinic
+  messages/en/translation.json:HeaderNew.HeaderList.Top.Clinic.Title
+  messages/en/translation.json:International.AcademicMobility.Students.Cards.Internal.Items.0
+Institute of Motherhood Maternity Hospital
+  messages/en/translation.json:Students.Practice.PracticeAgreements.Items.MotherhoodInstitute.Title
+Agreement with the Institute of Motherhood Maternity Hospital.
+  messages/en/translation.json:Students.Practice.PracticeAgreements.Items.MotherhoodInstitute.Description
+Bishkek International University offers a 5-year program. The curriculum The curriculum is designed to provide students with an appropriate foundation for to complete the General M
+  messages/en/translation.json:Students.Curriculum.Text
+Training of foreign nationals in the main educational programs of higher education is carried out on a full-time basis on a contractual basis, with tuition fees paid by individuals
+  messages/en/translation.json:Abiturients.Rules.List1.2
+The previously published document is available for reference. Its filename uses the former institution name, BMMI. An updated version will be published when provided.
+  messages/en/translation.json:Institute.InstituteStructure.Document.Description
+BMMI Clinic License
+  messages/en/translation.json:Institute.TitleDocuments.Items.ClinicLicense.Title
+License of the Bishkek International Medical Institute clinic. The clinic retains its existing name.
+  messages/en/translation.json:Institute.TitleDocuments.Items.ClinicLicense.Description
+Previously published BMMI Development Strategy (2024–2028)
+  messages/en/translation.json:Institute.QualityAssurancePolicy.TopCards.StrategyPdf.Title
+BMMI Work Plan for the 2023–2024 Academic Year
+  messages/en/translation.json:Institute.QualityAssurancePolicy.Sections.StrategyPlansReports.Items.StrategyPlan2024.Title
+BMMI Work Plan for the 2024–2025 Academic Year
+  messages/en/translation.json:Institute.QualityAssurancePolicy.Sections.StrategyPlansReports.Items.StrategyPlan2025.Title
+Quality management system documents, including materials adopted under the former name BMMI.
+  messages/en/translation.json:Institute.QualityAssurancePolicy.Sections.QualityManagementSystem.Description
+BMMI Order on QMS and ISO Standards Implementation
+  messages/en/translation.json:Institute.QualityAssurancePolicy.Sections.QualityManagementSystem.Items.ImplementationOrder.Title
+Previously issued order on the implementation of a quality management system and ISO standards at BMMI.
+  messages/en/translation.json:Institute.QualityAssurancePolicy.Sections.QualityManagementSystem.Items.ImplementationOrder.Description
+BMMI QMS Process Model
+  messages/en/translation.json:Institute.QualityAssurancePolicy.Sections.QualityManagementSystem.Items.ProcessModel.Title
+Previously published process model for the BMMI quality management system.
+  messages/en/translation.json:Institute.QualityAssurancePolicy.Sections.QualityManagementSystem.Items.ProcessModel.Description
+Institute
+  messages/en/translation.json:Institute.BIU.Main.Title
+Institute vision
+  messages/en/translation.json:Institute.BIU.Section.Top.Title
+BMMI Students Successfully Pass First Semester Exams
+  messages/en/translation.json:Institute.News.ListMain.Item2.Text
+Opening of the BMMI Library
+  messages/en/translation.json:Institute.News.ListMain.Item3.Title
+BMMI students welcomed Noruz Spring Festival
+  messages/en/translation.json:Institute.News.ListNews.Item1.Title
+Students train at the institute’s own clinical bases: the Institute of Motherhood and BIU Clinic.
+  messages/en/translation.json:Education.AcademicMobility.Blocks.Internal.Description
+BIU teachers conducted classes at the Kyrgyz Medical and Dental Institute, contributing to experience exchange and improvement of teaching quality.
+  messages/en/translation.json:Education.AcademicMobility.Blocks.Teachers.Description
+Cooperation with Kyonggi University expands opportunities for the professional and scientific growth of BMMI students and faculty members.
+  messages/en/translation.json:International.PartnerUniversities.Partners.0.Result
+The partnership contributes to BMMI’s integration into the international educational space and the development of academic mobility.
+  messages/en/translation.json:International.PartnerUniversities.Partners.1.Result
+On June 26, 2025, Professor S.P. Sinkhichin delivered a lecture for BMMI staff, faculty members, and students.
+  messages/en/translation.json:International.PartnerUniversities.Partners.2.Events.0
+The cooperation strengthens scientific and educational ties between BMMI and Astrakhan State Medical University.
+  messages/en/translation.json:International.PartnerUniversities.Partners.2.Result
+BMMI’s own funds
+  messages/en/translation.json:International.AcademicMobility.Faculty.FundingItems.0
+Kyrgyz Medical and Dental Institute
+  messages/en/translation.json:International.AcademicMobility.KMSI.Title
+A Memorandum of Understanding between BMMI and the Kyrgyz Medical and Dental Institute was signed on October 6, 2025. Cooperation is carried out in medical education, research acti
+  messages/en/translation.json:International.AcademicMobility.KMSI.Description
+The cooperation strengthens interuniversity interaction, supports the development of medical education and science, and expands opportunities for the professional growth of BMMI st
+  messages/en/translation.json:International.AcademicMobility.KMSI.Result
+Student academic mobility at BMMI is regulated by the Regulation on Academic Mobility of BMMI Students and is implemented in various educational formats.
+  messages/en/translation.json:International.AcademicMobility.Students.Description
+Institute of Maternity Medical Center
+  messages/en/translation.json:International.AcademicMobility.Students.Cards.Internal.Items.1
+The document regulates academic mobility of BMMI students.
+  messages/en/translation.json:International.AcademicMobility.Document.Description
+Regulation on Academic Mobility of BMMI Students
+  messages/en/translation.json:International.AcademicMobility.Document.CardTitle
+BMMI team members
+  messages/en/translation.json:StudentLife.Sport.Stats.2.Label
+On November 16, 2025, the Embassy of Pakistan organized an international football tournament among students of higher educational institutions in Bishkek. The competition took plac
+  messages/en/translation.json:StudentLife.Sport.Tournament.Description
+BMMI Football Team
+  messages/en/translation.json:StudentLife.Sport.Team.Title
+Chess Tournament at BMMI
+  messages/en/translation.json:ScientificActivities.Clubs.Events.Internal.Title
+From April 8 to 9, 2026, BMMI hosted a chess tournament that brought together students passionate about the intellectual game.
+  messages/en/translation.json:ScientificActivities.Clubs.Events.Internal.Description
+On April 10, 2026, BMMI students participated in an international chess tournament organized at the Embassy of Pakistan.
+  messages/en/translation.json:ScientificActivities.Clubs.Events.Pakistan.Description
+List of scientific publications by BMMI staff for the 2023–2026 academic years.
+  messages/en/translation.json:ScientificActivities.Publications.Hero.Description
+Scientific publications by BMMI staff for the 2023–2024 academic year.
+  messages/en/translation.json:ScientificActivities.Publications.Groups.Year2023.Description
+Scientific publications by BMMI staff for the 2024–2025 academic year.
+  messages/en/translation.json:ScientificActivities.Publications.Groups.Year2024.Description
+Scientific publications by BMMI staff for the 2025–2026 academic year.
+  messages/en/translation.json:ScientificActivities.Publications.Groups.Year2025.Description
+The study was conducted by the Center for Public Health Risk Analysis and Management and Prevention of Noncommunicable Diseases of the National Institute of Public Health of the Mi
+  messages/en/translation.json:HRC.Presentations.Hero.Description
+The Medical and Social Monitoring Sector of the Center for Public Health Risk Analysis and Management of the National Institute of Public Health of the Ministry of Health of the Ky
+  messages/en/translation.json:HRC.Presentations.Analysis.Paragraphs.0
+Study by the Center for Public Health Risk Analysis and Management and Prevention of Noncommunicable Diseases of the National Institute of Public Health of the Ministry of Health o
+  messages/en/translation.json:HRC.Presentations.Document.Description
+БЭМИ клиникасы
+  messages/kg/translation.json:HeaderNew.HeaderList.Top.Clinic.Title
+Бишкек Медициналык Институту ар кандай изилдөө долбоорлорун ишке ашыруу үчүн заманбап инфраструктурага ээ. Биз Индия, Пакистан, Бангладеш жана башка өлкөлөрдөн келген студенттерди 
+  messages/kg/translation.json:HomePageMain.Section.Text
+БЭМИ
+  messages/kg/translation.json:HomePageMain.Section.Block1.Title
+  messages/kg/translation.json:HomePageMain.News.News1.Title
+Бишкек Эл аралык Медициналык Институту
+  messages/kg/translation.json:HomePageMain.Section.Block1.Text
+  messages/kg/translation.json:Students.Ques.TitleBlack
+БЭМИ китепканасы зарыл болгон атайын окуу китептерин, электрондук китепкананы, бардык керектүү окуу материалдары менен жабдылган компьютердик класстарды камсыз кылат. Ар бир студен
+  messages/kg/translation.json:HomePageMain.Section.Block2.Text
+БЭМИде студенттер үчүн 750 орундуу 2 жатакана бар. Бул жатаканаларда ыңгайлуу жашоо бөлмөлөрү, окуу залдары, чоң ашкана, ашканалар, кир жуучу жай, ванна жана душ бөлмөлөрү, эс алуу
+  messages/kg/translation.json:HomePageMain.Section.Block3.Text
+БЭМИ китепканасынын ачылышы
+  messages/kg/translation.json:HomePageMain.News.News1.MainTitle
+  messages/kg/translation.json:Institute.News.ListMain.Item3.Title
+БЭМИ студенттери Нооруз элдик майрамы менен таанышты
+  messages/kg/translation.json:HomePageMain.Events.Event3.Text
+БЭАУ жана практика өтүүчү клиникалык базалардын ортосундагы келишимдер менен таанышыңыз.
+  messages/kg/translation.json:Students.Practice.PracticeAgreements.Hero.Description
+БЭАУ жана BIU Clinic ортосундагы келишим.
+  messages/kg/translation.json:Students.Practice.PracticeAgreements.Items.BIUClinic.Description
+«Эне жана бала институту» төрөт үйү
+  messages/kg/translation.json:Students.Practice.PracticeAgreements.Items.MotherhoodInstitute.Title
+«Эне жана бала институту» төрөт үйү менен келишим.
+  messages/kg/translation.json:Students.Practice.PracticeAgreements.Items.MotherhoodInstitute.Description
+БЭАУнин студенттери, анын ичинде жаңы кабыл алынгандар, окуу жылы башталганга чейин жылдык төлөмдүн кеминде 50 пайызын аванс катары төлөөгө милдеттүү.
+  messages/kg/translation.json:Students.FinancialInformation.Sections.Advance.Description
+БЭАУге кабыл алуу же которуу
+  messages/kg/translation.json:Students.FinancialInformation.Sections.Admission.Title
+Эгерде Контракттын шарттары БЭАУнин күнөөсүнөн эмес себептер менен токтотулса, төлөнгөн сумма кайтарылбайт.
+  messages/kg/translation.json:Students.FinancialInformation.Sections.Refunds.Description
+Бишкек Эл аралык Медициналык Институту 5 жылдык программаны сунуштайт. Окуу планы студенттерди БЭМИдеги “Лечебное дело” багыты боюнча программаны аяктоо үчүн ылайыктуу негиз менен 
+  messages/kg/translation.json:Students.Curriculum.Text
+«Англис тили» окуу дисциплинасы Лечебное дело адистиги боюнча КР ЖОЖ ГОСуна ылайык негизги профессионалдык билим берүү программасынын бөлүгү болуп саналат. Чет тилин окутуу студент
+  messages/kg/translation.json:Students.Curriculum.Content.first.Sem2.7.details.0.description
+Чет өлкөлүк жарандарды жогорку билим берүүнүн негизги билим берүү программалары боюнча окутуу келишимдик негизде, жеке жана (же) юридикалык жактар тарабынан окуу акысынын төлөнүшү 
+  messages/kg/translation.json:Abiturients.Rules.List1.2
+Мурда жарыяланган схема таанышуу үчүн жеткиликтүү. Файлдын аталышында мурдагы БЭМИ аталышы колдонулган. Жаңыртылган документ берилгенден кийин жарыяланат.
+  messages/kg/translation.json:Institute.InstituteStructure.Document.Description
+БЭМИ клиникасынын лицензиясы
+  messages/kg/translation.json:Institute.TitleDocuments.Items.ClinicLicense.Title
+Бишкек эл аралык медициналык институтунун клиникасынын лицензиясы. Клиниканын аталышы азырынча өзгөртүлгөн эмес.
+  messages/kg/translation.json:Institute.TitleDocuments.Items.ClinicLicense.Description
+БЭМИнин мурда жарыяланган өнүгүү стратегиясы (2024–2028)
+  messages/kg/translation.json:Institute.QualityAssurancePolicy.TopCards.StrategyPdf.Title
+Сапат менеджмент системасынын документтери, анын ичинде БЭМИ аталышы менен кабыл алынган материалдар.
+  messages/kg/translation.json:Institute.QualityAssurancePolicy.Sections.QualityManagementSystem.Description
+БЭМИде СМС жана ISO стандарттарын киргизүү жөнүндө буйрук
+  messages/kg/translation.json:Institute.QualityAssurancePolicy.Sections.QualityManagementSystem.Items.ImplementationOrder.Title
+БЭМИде сапат менеджмент системасын жана ISO стандарттарын киргизүү боюнча мурда чыгарылган буйрук.
+  messages/kg/translation.json:Institute.QualityAssurancePolicy.Sections.QualityManagementSystem.Items.ImplementationOrder.Description
+БЭМИнин СМС процесс модели
+  messages/kg/translation.json:Institute.QualityAssurancePolicy.Sections.QualityManagementSystem.Items.ProcessModel.Title
+БЭМИнин сапат менеджмент системасынын мурда жарыяланган процесс модели.
+  messages/kg/translation.json:Institute.QualityAssurancePolicy.Sections.QualityManagementSystem.Items.ProcessModel.Description
+Бишкек Эл аралык Медициналык Институту (БЭМИ) 2019-жылы негизделген. БЭМИ Кыргызстандагы жана Борбордук Азиядагы заманбап медициналык билим берүү борборлорунун биринде окуу мүмкүнч
+  messages/kg/translation.json:Institute.BIU.Main.Text1
+Студенттерге жогорку квалификациялуу окутуучулар курамынын жана БЭМИнин медициналык клиникаларындагы практикалык көндүмдөрдүн негизинде мыкты окуу базасынын жардамы менен билимдери
+  messages/kg/translation.json:Institute.BIU.Main.Text2
+БЭМИ жогорку квалификациялуу академиялык окутуучулар тарабынан автордук технологияларга негизделген билим берүүнү сунуштайт; келечектеги дарыгерлердин практикалык көндүмдөрүн өнүкт
+  messages/kg/translation.json:Institute.BIU.Main.Text3
+Институттун көз карашы
+  messages/kg/translation.json:Institute.BIU.Section.Top.Title
+ООП ВПОну ишке ашыруунун натыйжасында Бишкек Эл аралык Медициналык Институту эл аралык таанууга ээ болгон, өзгөчө ишкердик репутацияга ээ, медицина жана медициналык изилдөөлөр чөйр
+  messages/kg/translation.json:Institute.BIU.Section.Top.Text
+Бишкек Эл аралык Медициналык Институтунун миссиясы – өзгөрүп жаткан дүйнөнүн чакырыктарына ыңгайлашкан, адамдардын өз ден соолугуна жоопкерчиликтүү мамилесин калыптандырган дарыгер
+  messages/kg/translation.json:Institute.BIU.Section.Top.Left
+«Лечебное дело» адистиги боюнча негизги билим берүү программасынын (5 жылдык билим берүү) өзгөчөлүгү – БЭМИ Пакистан, Индия, Бангладеш жана башка өлкөлөр үчүн билим берүү кызматтар
+  messages/kg/translation.json:Institute.BIU.Section.Bot.Text2
+БЭМИнин миссиясына жана ООП ВПОнун максаттарына ылайык, күтүлгөн окуу жыйынтыктары (ОЖ) алты чөйрөгө топтоштурулган:
+  messages/kg/translation.json:Institute.BIU.Bot.Text
+БЭМИ студенттери жазгы Нооруз майрамын тосуп алышты
+  messages/kg/translation.json:Institute.News.ListMain.Item1.Text
+  messages/kg/translation.json:Institute.News.ListNews.Item1.Title
+БЭМИ студенттери биринчи семестрдин экзамендерин ийгиликтүү тапшырышты
+  messages/kg/translation.json:Institute.News.ListMain.Item2.Text
+БЭМИ студенттери
+  messages/kg/translation.json:Institute.News.ListNews.Item1.TitleBread
+2024–2026-жылдар аралыгында Бишкек Эл аралык Медициналык Институтунда 185 студент окуусун ийгиликтүү аяктаган. Алардын ичинен 182си Индия Республикасынын жарандары, 2си Пакистан Ре
+  messages/kg/translation.json:Graduates.EmploymentAnalysis.Report.Paragraphs.0
+Бишкек эл аралык медициналык институтунун өздүк окуу-клиникалык базасы, калкка медициналык жардам көрсөтүү менен студенттердин практикалык даярдыгын айкалыштырат.
+  messages/kg/translation.json:Clinic.About.Hero.Description
+Студенттер институттун өз клиникалык базаларында даярдыктан өтүшөт: «Эне жана бала институту» жана «BIU Clinic».
+  messages/kg/translation.json:Education.AcademicMobility.Blocks.Internal.Description
+БЭАУ окутуучулары Кыргыз медициналык-стоматологиялык институтунда сабак өтүп, тажрыйба алмашууга жана окутуунун сапатын жогорулатууга салым кошушкан.
+  messages/kg/translation.json:Education.AcademicMobility.Blocks.Teachers.Description
+БЭАУнин өнүгүү стратегиясы жана стратегиялык планы.
+  messages/kg/translation.json:Education.AcademicMobility.Documents.Items.StrategicPlan.Description
+БЭАУ студенттеринин академиялык мобилдүүлүгү жөнүндө жобо.
+  messages/kg/translation.json:Education.AcademicMobility.Documents.Items.AcademicMobilityRegulation.Description
+БЭАУнин максаттары жана окуу натыйжалары
+  messages/kg/translation.json:Education.ExpectedResults.Document.Title
+«КЁНГИ» университети менен кызматташтык БЭАУ студенттери жана окутуучулары үчүн кесиптик жана илимий өсүү мүмкүнчүлүктөрүн кеңейтет.
+  messages/kg/translation.json:International.PartnerUniversities.Partners.0.Result
+Өнөктөштүк БЭАУнин эл аралык билим берүү мейкиндигине интеграциялануусуна жана академиялык мобилдүүлүктү өнүктүрүүгө өбөлгө түзөт.
+  messages/kg/translation.json:International.PartnerUniversities.Partners.1.Result
+2025-жылдын 26-июнунда профессор С.П. Синчихин БЭАУнин кызматкерлери, окутуучулары жана студенттери үчүн лекция өткөрдү.
+  messages/kg/translation.json:International.PartnerUniversities.Partners.2.Events.0
+Кызматташтык БЭАУ менен Астрахан мамлекеттик медициналык университетинин ортосундагы илимий жана билим берүү байланыштарын чыңдайт.
+  messages/kg/translation.json:International.PartnerUniversities.Partners.2.Result
+БЭАУнин өз каражаттары
+  messages/kg/translation.json:International.AcademicMobility.Faculty.FundingItems.0
+Кыргыз медициналык-стоматологиялык институту
+  messages/kg/translation.json:International.AcademicMobility.KMSI.Title
+БЭАУ менен Кыргыз медициналык-стоматологиялык институтунун ортосундагы өз ара түшүнүшүү жөнүндө меморандум 2025-жылдын 6-октябрында кол коюлган. Кызматташтык медициналык билим берү
+  messages/kg/translation.json:International.AcademicMobility.KMSI.Description
+Кызматташтык жогорку окуу жайлар аралык өз ара аракеттенүүнү чыңдоого, медициналык билим берүүнү жана илимди өнүктүрүүгө, ошондой эле БЭАУ студенттери жана окутуучулары үчүн кесипт
+  messages/kg/translation.json:International.AcademicMobility.KMSI.Result
+БЭАУ студенттеринин академиялык мобилдүүлүгү БЭАУ студенттеринин академиялык мобилдүүлүгү жөнүндө жобо менен жөнгө салынат жана ар түрдүү билим берүү форматтарында ишке ашырылат.
+  messages/kg/translation.json:International.AcademicMobility.Students.Description
+ОсОО УПК «Клиника БЭАУ»
+  messages/kg/translation.json:International.AcademicMobility.Students.Cards.Internal.Items.0
+«Эне болуу институту» медициналык борбору
+  messages/kg/translation.json:International.AcademicMobility.Students.Cards.Internal.Items.1
+Документ БЭАУ студенттеринин академиялык мобилдүүлүгүн жөнгө салат.
+  messages/kg/translation.json:International.AcademicMobility.Document.Description
+БЭАУ студенттеринин академиялык мобилдүүлүгү жөнүндө жобо
+  messages/kg/translation.json:International.AcademicMobility.Document.CardTitle
+БЭАУ командасынын катышуучулары
+  messages/kg/translation.json:StudentLife.Sport.Stats.2.Label
+2025-жылдын 16-ноябрында Пакистан элчилиги Бишкек шаарындагы жогорку окуу жайлардын студенттери арасында эл аралык футбол турнирин уюштурду. Мелдеш Bilimkana Stadium стадионунда өт
+  messages/kg/translation.json:StudentLife.Sport.Tournament.Description
+БЭАУнин футбол командасынын курамы
+  messages/kg/translation.json:StudentLife.Sport.Team.Title
+БЭАУдеги шахмат турнири
+  messages/kg/translation.json:ScientificActivities.Clubs.Events.Internal.Title
+2026-жылдын 8–9-апрелинде БЭАУ базасында шахматка кызыккан студенттерди бириктирген шахмат турнири өттү.
+  messages/kg/translation.json:ScientificActivities.Clubs.Events.Internal.Description
+2026-жылдын 10-апрелинде БЭАУ студенттери Пакистан элчилигинде уюштурулган эл аралык шахмат турниринде катышты.
+  messages/kg/translation.json:ScientificActivities.Clubs.Events.Pakistan.Description
+БЭАУ кызматкерлеринин 2023–2026-окуу жылдарындагы илимий публикацияларынын тизмеси.
+  messages/kg/translation.json:ScientificActivities.Publications.Hero.Description
+БЭАУ кызматкерлеринин 2023–2024-окуу жылындагы илимий публикациялары.
+  messages/kg/translation.json:ScientificActivities.Publications.Groups.Year2023.Description
+БЭАУ кызматкерлеринин 2024–2025-окуу жылындагы илимий публикациялары.
+  messages/kg/translation.json:ScientificActivities.Publications.Groups.Year2024.Description
+БЭАУ кызматкерлеринин 2025–2026-окуу жылындагы илимий публикациялары.
+  messages/kg/translation.json:ScientificActivities.Publications.Groups.Year2025.Description
+Изилдөө Кыргыз Республикасынын Саламаттык сактоо министрлигинин Коомдук саламаттык сактоо улуттук институтунун коомдук саламаттык тобокелдиктерин талдоо жана башкаруу, жугуштуу эме
+  messages/kg/translation.json:HRC.Presentations.Hero.Description
+Кыргыз Республикасынын Саламаттык сактоо министрлигинин Коомдук саламаттык сактоо улуттук институтунун коомдук саламаттык тобокелдиктерин талдоо жана башкаруу борборунун медициналы
+  messages/kg/translation.json:HRC.Presentations.Analysis.Paragraphs.0
+Кыргыз Республикасынын Саламаттык сактоо министрлигинин Коомдук саламаттык сактоо улуттук институтунун коомдук саламаттык тобокелдиктерин талдоо жана башкаруу, жугуштуу эмес оорула
+  messages/kg/translation.json:HRC.Presentations.Document.Description

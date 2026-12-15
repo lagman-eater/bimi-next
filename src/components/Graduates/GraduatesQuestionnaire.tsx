@@ -16,9 +16,9 @@ type GraduatesQuestionnaireProps = {
 
 const questionnaireLinks = {
   graduates:
-    "https://docs.google.com/forms/d/1U8Nzcw-EvAuhURrMejgQV6Gnlx9LHNzXt5FYNUmKc24/edit",
+    "https://docs.google.com/forms/d/1U8Nzcw-EvAuhURrMejgQV6Gnlx9LHNzXt5FYNUmKc24/viewform",
   employers:
-    "https://docs.google.com/forms/d/1YdQqCfAsc9EHW8ZUIsCPJqwWA-hfVw_4MG-i4x5GukQ/edit",
+    "https://docs.google.com/forms/d/1YdQqCfAsc9EHW8ZUIsCPJqwWA-hfVw_4MG-i4x5GukQ/viewform",
 };
 
 export default function GraduatesQuestionnaire({

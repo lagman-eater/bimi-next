@@ -29,12 +29,12 @@ export async function generateMetadata({
       title: t("title"),
       description: t("description"),
       url: `${baseUrl}/${lang}`,
-      images: [`${baseUrl}/images/og-image.jpg`],
+      images: [`${baseUrl}/images/home-page/car2.png`],
     },
     twitter: {
       title: t("title"),
       description: t("description"),
-      images: [`${baseUrl}/images/og-image.jpg`],
+      images: [`${baseUrl}/images/home-page/car2.png`],
     },
   };
 }

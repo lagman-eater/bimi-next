@@ -7,8 +7,15 @@ interface ManagementProps {
   lang: "en" | "ru" | "kg";
 }
 
-export default function Management({ messages, lang }: ManagementProps) {
-  const members = [
+interface ManagementMember {
+  name: string;
+  title: string;
+  img: string;
+  email?: string;
+}
+
+export default function Management({ messages }: ManagementProps) {
+  const members: ManagementMember[] = [
     {
       name: messages.Institute.Org.Man.List.Item1.Name,
       title: messages.Institute.Org.Man.List.Item1.Text,
@@ -76,15 +83,6 @@ export default function Management({ messages, lang }: ManagementProps) {
                     {member.email}
                   </a>
                 </p>
-              )}
-
-              {member.moreLink && (
-                <a
-                  href={member.moreLink}
-                  className="text-bimi-blue hover:text-red-700 font-[PT_Sans] text-sm underline"
-                >
-                  More
-                </a>
               )}
             </div>
           </div>

@@ -274,18 +274,13 @@ export default function AcademicProcess({
       href: dict.AcademicCalendar.SpringHref,
       variant: "secondary" as const,
     },
-  ].filter((item) => !isEmptyHref(item.href));
+  ];
 
   const electiveActions = [
     {
       label: dict.ElectiveCourses.CoursesButton,
       href: dict.ElectiveCourses.CoursesHref,
       variant: "primary" as const,
-    },
-    {
-      label: dict.ElectiveCourses.CatalogButton,
-      href:  "https://drive.google.com/file/d/1ERikG7WAiCWTrr9EyzvP_piAV7LPj7JO/view?usp=drive_link",
-      variant: "secondary" as const,
     },
     {
       label: dict.ElectiveCourses.SurveyButton,
@@ -414,7 +409,20 @@ export default function AcademicProcess({
 
             {calendarActions.length > 0 && (
               <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                {calendarActions.map((action) => (
+                {calendarActions.map((action) => isEmptyHref(action.href) ? (
+                  <div
+                    key={action.label}
+                    className="flex flex-col gap-1 rounded-2xl border border-dashed border-border bg-muted/30 p-4"
+                  >
+                    <span className="font-semibold text-foreground">
+                      {action.label}
+                    </span>
+
+                    <span className="text-sm text-muted-foreground">
+                      {dict.DocumentsUnavailable}
+                    </span>
+                  </div>
+                ) : (
                   <ActionButton
                     key={action.label}
                     href={action.href}

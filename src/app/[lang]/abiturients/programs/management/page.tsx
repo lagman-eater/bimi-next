@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import ManagementProgram from "@/components/Abiturients/Management/ManagementProgram";
-import { getManagementContent, Lang } from "../../../../../../data/management";
+import { getManagementContent, Lang } from "@/data/management";
 
 export function generateMetadata({ params }: { params: { lang: Lang } }): Metadata {
   const content = getManagementContent(params.lang);

@@ -59,7 +59,7 @@ export default function Contacts({ messages }: { messages: any }) {
                 📍B-16 Ground Floor, Mayfield Garden, Sector 50, Gurugram,
                 Haryana 122018
                 <br />
-                Contact: <a href="tel:919870406867">+919870406867</a>
+                Contact: <a href="tel:+919870406867">+919870406867</a>
               </p>
               <iframe
                 src={data.Partner1Map}
@@ -78,7 +78,7 @@ export default function Contacts({ messages }: { messages: any }) {
                 📍58, Veerabadran Street, Thirumoorthy Nagar, Nungambakkam,
                 Chennai - India 600034
                 <br />
-                Contact: <a href="tel:919870406867">+91-9870406867</a>
+                Contact: <a href="tel:+919870406867">+91-9870406867</a>
               </p>
               <iframe
                 src={data.Partner2Map}
